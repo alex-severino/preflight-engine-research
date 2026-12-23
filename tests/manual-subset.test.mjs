@@ -32,3 +32,16 @@ test("manual matching scores only reviewed cases and includes the hybrid inspect
   assert.equal(result.hybridWorkflow.manual.latencyMs.median, 20000);
   assert.throws(() => compareManualSample([manual], [local], [{ ...hybrid, fixtureSha256: "other" }]));
 });
+
+test("round-2 sampling excludes round-1 cases and keeps the route mix", async () => {
+  const { roundTwoDesign, roundTwoSeed } = await import("../scripts/phase2/manual-subset.mjs");
+  const manifest = JSON.parse(await readFile(new URL("../data/held-out-v2.json", import.meta.url), "utf8"));
+  const first = sample(manifest);
+  const exclude = new Set(first.map(item => item.id));
+  const second = sample(manifest, { plan: roundTwoDesign, seed: roundTwoSeed, exclude });
+  assert.equal(second.length, 20);
+  assert.ok(second.every(item => !exclude.has(item.id)));
+  assert.deepEqual(second, sample(manifest, { plan: roundTwoDesign, seed: roundTwoSeed, exclude }));
+  assert.deepEqual(Object.fromEntries(Object.entries(Object.groupBy(second, item => item.stratum))
+    .map(([stratum, rows]) => [stratum, rows.length])), { review: 5, blocking: 9, valid: 6 });
+});

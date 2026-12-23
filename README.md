@@ -9,7 +9,7 @@ An offline research lab that exercises the existing Giclée Club print preflight
 
 ## Reproduce
 
-Use Node.js 24 or later and a local Giclée Club Git checkout containing commit `780fb76db07baa8b3f91c783b0385975b569ea00`. The runner checks that the relevant engine files match that revision, so a different checkout HEAD is fine when those files agree. The default path assumes this research clone lives inside `lovelace-brief`, with `gicleeclub` beside it. For any other layout, set `GICLEECLUB_REPO` to the local source path.
+Use Node.js 24 or later and a local Giclée Club Git checkout containing commit `780fb76db07baa8b3f91c783b0385975b569ea00`. The runner checks that the relevant engine files match that revision, so a different checkout HEAD is fine when those files agree. The default path assumes this research clone and `gicleeclub` are sibling folders. For any other layout, set `GICLEECLUB_REPO` to the local source path.
 
 ```sh
 npm test

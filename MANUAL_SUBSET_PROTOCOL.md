@@ -17,3 +17,7 @@ node scripts/phase2/manual-subset.mjs score .local/submitted-manual-review-20.cs
   .local/manual-20-private/key.json .local/manual-20-private/freeze.json \
   .local/manual-20-private/comparison.json
 ```
+
+## Round 2
+
+Round 1 was completed by a non-specialist and is reported as such. Round 2 samples 20 cases from the 60 not used in round 1 (`prepare ... PREVIOUS_FREEZE`), with seed `preflight-manual20-v2`, aliases `N001`–`N020` and a fresh assignment order. Both isolated missing-profile cases were in round 1, so that review slot is filled by two further compressed TIFFs, preserving the 6 pass / 9 fail / 5 needs-review mix; round 2 therefore has no case whose only finding is a missing profile. The packet adds [written decision rules](data/MANUAL_SUBSET_GUIDE_R2.md) that clarify the unchanged rubric and exports `manual-review-20-round2.csv`. Score it with the round-2 key and freeze in `.local/manual-20-r2-private/`.

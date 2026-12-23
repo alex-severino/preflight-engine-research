@@ -1,0 +1,131 @@
+{
+  "manifestHash": "20199ace97f65083c128aa72defdb81f23f35d73645bbc15a96bbcaa5da01ee4",
+  "selectionSeed": "preflight-manual20-v1",
+  "frozenAt": "2026-12-23T12:31:24.641Z",
+  "selected": [
+    {
+      "id": "H043",
+      "stratum": "review",
+      "transformation": "missing-profile",
+      "sourceGroup": "art-25"
+    },
+    {
+      "id": "H003",
+      "stratum": "review",
+      "transformation": "missing-profile",
+      "sourceGroup": "art-17"
+    },
+    {
+      "id": "H013",
+      "stratum": "blocking",
+      "transformation": "sixteen-bit",
+      "sourceGroup": "art-19"
+    },
+    {
+      "id": "H008",
+      "stratum": "blocking",
+      "transformation": "alpha-tiff",
+      "sourceGroup": "art-18"
+    },
+    {
+      "id": "H058",
+      "stratum": "blocking",
+      "transformation": "png-export",
+      "sourceGroup": "art-28"
+    },
+    {
+      "id": "H063",
+      "stratum": "blocking",
+      "transformation": "greyscale-tiff",
+      "sourceGroup": "art-29"
+    },
+    {
+      "id": "H028",
+      "stratum": "blocking",
+      "transformation": "invalid-profile",
+      "sourceGroup": "art-22"
+    },
+    {
+      "id": "H073",
+      "stratum": "review",
+      "transformation": "truncated-tiff",
+      "sourceGroup": "art-31"
+    },
+    {
+      "id": "H038",
+      "stratum": "review",
+      "transformation": "unsupported-ppm",
+      "sourceGroup": "art-24"
+    },
+    {
+      "id": "H022",
+      "stratum": "valid",
+      "transformation": "clean-fit",
+      "sourceGroup": "art-21"
+    },
+    {
+      "id": "H067",
+      "stratum": "valid",
+      "transformation": "clean-fill",
+      "sourceGroup": "art-30"
+    },
+    {
+      "id": "H049",
+      "stratum": "blocking",
+      "transformation": "misleading-600-ppi",
+      "sourceGroup": "art-26"
+    },
+    {
+      "id": "H034",
+      "stratum": "blocking",
+      "transformation": "exact-ratio-mismatch",
+      "sourceGroup": "art-23"
+    },
+    {
+      "id": "H019",
+      "stratum": "blocking",
+      "transformation": "fill-density-failure",
+      "sourceGroup": "art-20"
+    },
+    {
+      "id": "H055",
+      "stratum": "blocking",
+      "transformation": "alpha-missing-profile",
+      "sourceGroup": "art-27"
+    },
+    {
+      "id": "H080",
+      "stratum": "review",
+      "transformation": "compressed-tiff",
+      "sourceGroup": "art-32"
+    },
+    {
+      "id": "H032",
+      "stratum": "valid",
+      "transformation": "clean-threshold",
+      "sourceGroup": "art-23"
+    },
+    {
+      "id": "H037",
+      "stratum": "valid",
+      "transformation": "clean-threshold",
+      "sourceGroup": "art-24"
+    },
+    {
+      "id": "H046",
+      "stratum": "valid",
+      "transformation": "clean-exact",
+      "sourceGroup": "art-26"
+    },
+    {
+      "id": "H051",
+      "stratum": "valid",
+      "transformation": "clean-exact",
+      "sourceGroup": "art-27"
+    }
+  ],
+  "assignmentSeed": "1365453364ed4619c326985dc09332dfd79c61c35b9db392",
+  "assignmentHash": "01a1489a394fc9385516ce9d05b46afbde075eacd4715db1897a6ef23fb03dc1",
+  "deterministicArchiveHash": "06a65d5d5208a94c8b7cb2e93f1ccf4fc7429679f640ddc35d3920ccbdcf600e",
+  "hybridArchiveHash": "14a109bb426e4020d5a0ed8ff8ae0dd5367f583bca14bd3a113e8568a4036622"
+}

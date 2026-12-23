@@ -17,9 +17,16 @@ export const design = [
   ["review", "truncated-tiff", 1], ["review", "unsupported-ppm", 1],
 ];
 export const selectionSeed = "preflight-manual20-v1";
-export function sample(manifest) {
-  const pools = design.map(([stratum, kind, count]) => ({
-    stratum, kind, count, items: manifest.cases.filter(item => item.transformation === kind),
+// Round 2 excludes every round-1 case. Both isolated missing-profile cases were in round 1,
+// so that review slot moves to compressed TIFFs and the route mix stays 6 pass, 9 fail, 5 review.
+export const roundTwoDesign = design
+  .filter(([, kind]) => kind !== "missing-profile")
+  .map(([stratum, kind, count]) => [stratum, kind, kind === "compressed-tiff" ? count + 2 : count]);
+export const roundTwoSeed = "preflight-manual20-v2";
+export function sample(manifest, { plan = design, seed = selectionSeed, exclude = new Set() } = {}) {
+  const pools = plan.map(([stratum, kind, count]) => ({
+    stratum, kind, count,
+    items: manifest.cases.filter(item => item.transformation === kind && !exclude.has(item.id)),
   })).sort((a, b) => a.items.length - a.count - (b.items.length - b.count));
   const groups = new Map(), selected = [];
   const used = item => groups.get(item.sourceGroup) ?? 0;
@@ -28,7 +35,7 @@ export function sample(manifest) {
     const pool = [...items];
     for (let index = 0; index < count; index++) {
       pool.sort((a, b) => used(a) - used(b) ||
-        sha256(`${selectionSeed}:${a.id}`).localeCompare(sha256(`${selectionSeed}:${b.id}`)));
+        sha256(`${seed}:${a.id}`).localeCompare(sha256(`${seed}:${b.id}`)));
       const chosen = pool.shift();
       groups.set(chosen.sourceGroup, used(chosen) + 1);
       selected.push({ id: chosen.id, stratum, transformation: kind, sourceGroup: chosen.sourceGroup });
@@ -44,15 +51,21 @@ const write = (path, value) => writeFile(path, JSON.stringify(value, null, 2) + 
 const deterministicPath = new URL("results/held-out-v2-deterministic/cases.json", root);
 const hybridPath = new URL("results/held-out-v2-hybrid/cases.json", root);
 
-async function prepare(directory, keyPath, freezePath) {
+async function prepare(directory, keyPath, freezePath, previousFreezePath) {
   const { manifest, manifestHash } = await loadBenchmark();
-  const selected = sample(manifest);
-  await create(directory, keyPath, { ids: selected.map(row => row.id), prefix: "M" });
+  const previous = previousFreezePath ? await json(previousFreezePath) : null;
+  const round = previous ? 2 : 1;
+  const exclude = new Set(previous?.selected.map(item => item.id) ?? []);
+  const options = previous ? { plan: roundTwoDesign, seed: roundTwoSeed, exclude } : {};
+  const selected = sample(manifest, options);
+  assert.ok(selected.every(item => !exclude.has(item.id)));
+  await create(directory, keyPath, { ids: selected.map(row => row.id), prefix: previous ? "N" : "M" });
   const key = await json(keyPath);
   const assignments = readCsv(await readFile(resolve(directory, "worksheet.csv"), "utf8"));
   const template = await readFile(new URL("scripts/phase2/manual-recorder.html", root), "utf8");
   const review = JSON.stringify({ packet: sha256(JSON.stringify(assignments)), assignments }).replaceAll("<", "\\u003c");
-  const html = template.replace("/* PACKET */", () => review);
+  const html = template.replace("/* PACKET */", () => review)
+    .replace('"manual-review-20.csv"', previous ? '"manual-review-20-round2.csv"' : '"manual-review-20.csv"');
   await writeFile(resolve(directory, "REVIEW.html"), html, { flag: "wx" });
   const archives = await Promise.all([deterministicPath, hybridPath].map(async path => {
     const bytes = await readFile(path);
@@ -63,13 +76,14 @@ async function prepare(directory, keyPath, freezePath) {
     const indexed = new Map(archive.cases.map(row => [row.id, row]));
     for (const row of Object.values(key.rows)) assert.equal(indexed.get(row.id)?.fixtureSha256, row.fixtureSha256);
   }
-  const guide = await readFile(new URL("data/MANUAL_SUBSET_GUIDE.md", root), "utf8");
+  const guide = await readFile(new URL(previous ? "data/MANUAL_SUBSET_GUIDE_R2.md" : "data/MANUAL_SUBSET_GUIDE.md", root), "utf8");
   await writeFile(resolve(directory, "REVIEW_FIRST.md"), guide, { flag: "wx" });
   await write(freezePath, {
-    manifestHash, selectionSeed, frozenAt: new Date().toISOString(), selected,
+    round, manifestHash, selectionSeed: options.seed ?? selectionSeed, frozenAt: new Date().toISOString(), selected,
     assignmentSeed: process.env.PREFLIGHT_MANUAL_SEED,
     assignmentHash: sha256(await readFile(keyPath)),
     deterministicArchiveHash: archives[0].sha256, hybridArchiveHash: archives[1].sha256,
+    ...(previous && { excludedCases: [...exclude].sort(), previousFreezeHash: sha256(await readFile(previousFreezePath)) }),
   });
 }
 
@@ -123,7 +137,7 @@ async function evaluate(worksheet, key, freeze, output) {
 
 if (import.meta.main) {
   const [command, ...args] = process.argv.slice(2);
-  if (command === "prepare" && args.length === 3) await prepare(...args);
+  if (command === "prepare" && (args.length === 3 || args.length === 4)) await prepare(...args);
   else if (command === "score" && args.length === 4) await evaluate(...args);
-  else throw new Error("Use manual-subset.mjs prepare DIRECTORY KEY FREEZE or score WORKSHEET KEY FREEZE OUTPUT.");
+  else throw new Error("Use manual-subset.mjs prepare DIRECTORY KEY FREEZE [PREVIOUS_FREEZE] or score WORKSHEET KEY FREEZE OUTPUT.");
 }

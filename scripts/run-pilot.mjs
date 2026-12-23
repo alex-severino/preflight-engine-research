@@ -6,7 +6,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { decisions, evaluate } from "./evaluate.mjs";
 
 const engineRevision = "780fb76db07baa8b3f91c783b0385975b569ea00";
-const engine = resolve(process.env.GICLEECLUB_REPO ?? fileURLToPath(new URL("../../../gicleeclub", import.meta.url)));
+const engine = resolve(process.env.GICLEECLUB_REPO ?? fileURLToPath(new URL("../../gicleeclub", import.meta.url)));
 const engineFiles = ["src/lib/preflight", "src/lib/pricing.ts"];
 const git = (...args) => execFileSync("git", ["-C", engine, ...args], { encoding: "utf8" }).trim();
 if (git("diff", engineRevision, "--", ...engineFiles) ||

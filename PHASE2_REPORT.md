@@ -1,6 +1,6 @@
 # Preflight Lab phase 2 technical report
 
-The existing deterministic and GPT-6 Luna-assisted Giclée Club workflows produced **the same objective decisions on all 80 frozen synthetic cases**, including the four files that could not enter model inference. The hybrid made guidance available, asked for more information on 22 cases, and added about **1.92 seconds to median processing time**. A timed manual baseline remains pending.
+The existing deterministic and GPT-6 Luna-assisted Giclée Club workflows produced **the same objective decisions on all 80 frozen synthetic cases**, including the four files that could not enter model inference. The hybrid made guidance available, asked for more information on 22 cases, and added about **1.92 seconds to median processing time**. A first timed manual round, completed by a non-specialist reviewer on a stratified 20-case subset, routed 6 of 20 cases correctly; a second blinded round with clarified decision rules is pending.
 
 ## Matched comparison
 
@@ -41,11 +41,28 @@ Verified access to `gpt-6-luna` before inference. The three-case smoke test prod
 
 The provider reported no cached-input reads and returned the default service tier on all requests. The cost uses actual token counts, including reported cache writes, at published rates. It excludes invoice-level billing adjustments and taxes. The engine's input/output-only estimate for the full run was USD 0.030004. Adding the cache-write premium yields USD 0.034280, or USD 0.000451 per model-eligible case. The conservative budget ledger accounted for USD 0.082262 across both runs. [GPT-6 Luna pricing](https://developers.openai.com/api/docs/models/gpt-6-luna)
 
+## Manual baseline, round 1 (non-specialist)
+
+One reviewer completed the blinded 20-case subset ([protocol](MANUAL_SUBSET_PROTOCOL.md)) in Adobe Photoshop. The reviewer does not normally perform studio file intake, so **this round measures a non-specialist applying the written rubric, not expert studio practice**. Both automated arms are scored on the same 20 files and print requests.
+
+| Measure (20 cases) | Manual, non-specialist | Deterministic | Hybrid |
+| --- | --- | --- | --- |
+| Correct route | 6/20 | 20/20 | 20/20 |
+| Clean files rejected | 4/6 | 0/6 | 0/6 |
+| Blocking files passed | 2/9 | 0/9 | 0/9 |
+| Finding precision / recall (micro) | 11/26 / 11/16 | 16/16 / 16/16 | 16/16 / 16/16 |
+| Effective PPI established (of 17) | 9, mean absolute error 25.7 | 17, exact | 17, exact |
+| Median / nearest-rank p95 time | 24.7 s / 68.0 s | 1.8 ms / 4.6 ms | 1.46 s / 2.81 s |
+
+Errors were concentrated rather than random. `geometry:fail` was recorded on 8 cases and correct on 1, apparently read as "not 300 PPI" rather than an aspect-ratio mismatch; this caused most clean-file rejections. Bit depth, non-TIFF format and the invalid ICC profile were missed, consistent with Photoshop converting or accepting those files on open. Unreadable and unsupported inputs were routed to fail where the rubric routes unresolved file access to needs-review.
+
+The worksheet has data-quality problems that are reported, not corrected: five rows pair a route with codes that contradict it, two active times (1.07 s and 1.15 s) are too short to include opening the file, and the tool field gives no version. With 20 cases one decision moves accuracy by five percentage points. The round should not be read as an estimate of expert manual accuracy or labour cost. A second round on 20 unseen cases, with written decision rules that clarify but do not change the rubric, is prepared; because the reviewer saw round-1 feedback, round 2 measures a guided non-specialist and is not independent of round 1.
+
 ## Evidence integrity and limitations
 
 The original 12-case pilot reproduced apart from timing and run metadata. Its missing PSD ICC label was corrected in an explicit audit, with the raw result preserved. The first expansion exposed eight reference PPI errors, four of which changed routing labels and accounted for its 76/80 agreement. The primary set uses 16 fresh source groups and was frozen before execution. A second deterministic run reproduced the primary fixtures and normalized observations.
 
-The 80 synthetic variants or print requests represent 16 related artwork groups. Labels follow known encodings and print geometry. The set provides no test of perceptual quality or real customer workflows. The deterministic and model-backed timings are local processing measurements without human review time. The hybrid model was measured once across the held-out set, plus the separately archived smoke test. The blinded manual packet is ready with 80 artworks, print requests and a timing worksheet. No reviewer observations are included.
+The 80 synthetic variants or print requests represent 16 related artwork groups. Labels follow known encodings and print geometry. The set provides no test of perceptual quality or real customer workflows. The deterministic and model-backed timings are local processing measurements without human review time. The hybrid model was measured once across the held-out set, plus the separately archived smoke test. Manual observations cover one non-specialist reviewer on a 20-case subset; see the round-1 section above.
 
 ## Evidence
 
@@ -53,4 +70,5 @@ The 80 synthetic variants or print requests represent 16 related artwork groups.
 - [Deterministic case observations](results/held-out-v2-deterministic/cases.json), [metrics](results/held-out-v2-deterministic/summary.json) and [run metadata](results/held-out-v2-deterministic/metadata.json)
 - [Hybrid case observations](results/held-out-v2-hybrid/cases.json), [paired metrics](results/held-out-v2-hybrid/paired.json), [comparison CSV](results/held-out-v2-hybrid/comparison.csv) and [run metadata](results/held-out-v2-hybrid/metadata.json)
 - [Smoke observations](results/held-out-v2-smoke/cases.json), [projection](results/held-out-v2-smoke/projection.json), [provider usage ledger](results/held-out-v2-hybrid/provider-usage.jsonl) and [spend summary](results/held-out-v2-hybrid/usage-and-budget.json)
+- [Manual round 1 worksheet](results/manual-subset-r1/worksheet.csv), [matched comparison](results/manual-subset-r1/comparison.json) and [subset freeze](results/manual-subset-r1/freeze.json)
 - [Pilot label audit](data/PILOT_LABEL_AUDIT.md), [first expansion audit](data/EXPANSION_LABEL_AUDIT.md) and [manual review instructions](data/MANUAL_REVIEW_GUIDE.md)
