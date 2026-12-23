@@ -1,0 +1,155 @@
+{
+  "round": 2,
+  "manifestHash": "20199ace97f65083c128aa72defdb81f23f35d73645bbc15a96bbcaa5da01ee4",
+  "selectionSeed": "preflight-manual20-v2",
+  "frozenAt": "2026-12-23T21:02:00.205Z",
+  "selected": [
+    {
+      "id": "H053",
+      "stratum": "blocking",
+      "transformation": "sixteen-bit",
+      "sourceGroup": "art-27"
+    },
+    {
+      "id": "H048",
+      "stratum": "blocking",
+      "transformation": "alpha-tiff",
+      "sourceGroup": "art-26"
+    },
+    {
+      "id": "H018",
+      "stratum": "blocking",
+      "transformation": "png-export",
+      "sourceGroup": "art-20"
+    },
+    {
+      "id": "H023",
+      "stratum": "blocking",
+      "transformation": "greyscale-tiff",
+      "sourceGroup": "art-21"
+    },
+    {
+      "id": "H068",
+      "stratum": "blocking",
+      "transformation": "invalid-profile",
+      "sourceGroup": "art-30"
+    },
+    {
+      "id": "H060",
+      "stratum": "review",
+      "transformation": "compressed-tiff",
+      "sourceGroup": "art-28"
+    },
+    {
+      "id": "H040",
+      "stratum": "review",
+      "transformation": "compressed-tiff",
+      "sourceGroup": "art-24"
+    },
+    {
+      "id": "H020",
+      "stratum": "review",
+      "transformation": "compressed-tiff",
+      "sourceGroup": "art-20"
+    },
+    {
+      "id": "H033",
+      "stratum": "review",
+      "transformation": "truncated-tiff",
+      "sourceGroup": "art-23"
+    },
+    {
+      "id": "H078",
+      "stratum": "review",
+      "transformation": "unsupported-ppm",
+      "sourceGroup": "art-32"
+    },
+    {
+      "id": "H002",
+      "stratum": "valid",
+      "transformation": "clean-fit",
+      "sourceGroup": "art-17"
+    },
+    {
+      "id": "H027",
+      "stratum": "valid",
+      "transformation": "clean-fill",
+      "sourceGroup": "art-22"
+    },
+    {
+      "id": "H009",
+      "stratum": "blocking",
+      "transformation": "misleading-600-ppi",
+      "sourceGroup": "art-18"
+    },
+    {
+      "id": "H074",
+      "stratum": "blocking",
+      "transformation": "exact-ratio-mismatch",
+      "sourceGroup": "art-31"
+    },
+    {
+      "id": "H079",
+      "stratum": "blocking",
+      "transformation": "fill-density-failure",
+      "sourceGroup": "art-32"
+    },
+    {
+      "id": "H015",
+      "stratum": "blocking",
+      "transformation": "alpha-missing-profile",
+      "sourceGroup": "art-19"
+    },
+    {
+      "id": "H057",
+      "stratum": "valid",
+      "transformation": "clean-threshold",
+      "sourceGroup": "art-28"
+    },
+    {
+      "id": "H052",
+      "stratum": "valid",
+      "transformation": "clean-threshold",
+      "sourceGroup": "art-27"
+    },
+    {
+      "id": "H041",
+      "stratum": "valid",
+      "transformation": "clean-exact",
+      "sourceGroup": "art-25"
+    },
+    {
+      "id": "H061",
+      "stratum": "valid",
+      "transformation": "clean-exact",
+      "sourceGroup": "art-29"
+    }
+  ],
+  "assignmentSeed": "06d0c7105ee6c067cfd0a73654e776b5",
+  "assignmentHash": "46d6ebd28fe326f65b0fdd7b1d7c313987f2963a051a72c0ffa808e34d4a8501",
+  "deterministicArchiveHash": "06a65d5d5208a94c8b7cb2e93f1ccf4fc7429679f640ddc35d3920ccbdcf600e",
+  "hybridArchiveHash": "14a109bb426e4020d5a0ed8ff8ae0dd5367f583bca14bd3a113e8568a4036622",
+  "excludedCases": [
+    "H003",
+    "H008",
+    "H013",
+    "H019",
+    "H022",
+    "H028",
+    "H032",
+    "H034",
+    "H037",
+    "H038",
+    "H043",
+    "H046",
+    "H049",
+    "H051",
+    "H055",
+    "H058",
+    "H063",
+    "H067",
+    "H073",
+    "H080"
+  ],
+  "previousFreezeHash": "3b80618e5878f6f0e365dd467756f7f8c30a51f3103ce9266b7918eda4fa3cae"
+}

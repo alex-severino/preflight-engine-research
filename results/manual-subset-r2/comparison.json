@@ -1,0 +1,982 @@
+{
+  "assigned": 20,
+  "fullAutomatedCorpus": 80,
+  "status": "complete",
+  "completed": 20,
+  "sourceGroups": 16,
+  "manual": {
+    "cases": 20,
+    "matchedDecisions": 15,
+    "confusion": {
+      "pass": {
+        "pass": 5,
+        "fail": 0,
+        "needs-review": 1
+      },
+      "fail": {
+        "pass": 0,
+        "fail": 7,
+        "needs-review": 2
+      },
+      "needs-review": {
+        "pass": 0,
+        "fail": 2,
+        "needs-review": 3
+      }
+    },
+    "escalated": 6,
+    "cleanCases": 6,
+    "cleanFalseRejections": 0,
+    "expectedFailures": 9,
+    "failuresMarkedPass": 0,
+    "perDefect": {
+      "colour:fail": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 19,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "compression:warn": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 17,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "depth:fail": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 19,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "extra-channels:fail": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 18,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "format:fail": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 19,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "geometry:fail": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 19,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "icc:fail": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 19,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "icc:warn": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 18,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "inspection:inspection-limit": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "tn": 17,
+        "precision": 0,
+        "recall": null,
+        "f1": 0
+      },
+      "inspection:invalid-file": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 19,
+        "precision": null,
+        "recall": 0,
+        "f1": 0
+      },
+      "inspection:unreadable-file": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "tn": 18,
+        "precision": 0,
+        "recall": null,
+        "f1": 0
+      },
+      "inspection:unsupported-format": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "tn": 18,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "resolution:fail": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 18,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    "ppi": {
+      "compared": 17,
+      "missingPpi": 0,
+      "unexpectedPpi": 0,
+      "meanAbsoluteError": 3.056427015250543
+    },
+    "latencyMs": {
+      "median": 28625,
+      "p95NearestRank": 61882
+    },
+    "accuracy": 0.75,
+    "escalationRate": 0.3,
+    "resolved": 14,
+    "correctResolved": 12,
+    "resolvedCoverage": 0.7,
+    "resolvedErrorRate": 0.14285714285714285,
+    "blockingCasesReleased": 0,
+    "blockingCaseReleaseRate": 0,
+    "cleanFalseRejectionRate": 0,
+    "micro": {
+      "tp": 14,
+      "fp": 6,
+      "fn": 2,
+      "precision": 0.7,
+      "recall": 0.875,
+      "f1": 0.7777777777777778
+    },
+    "statusCounts": {},
+    "workflowHumanReview": 0,
+    "workflowClarification": 0,
+    "workflowStops": 0,
+    "guidance": {
+      "opportunities": 0,
+      "provided": 0
+    },
+    "cost": {
+      "attemptedCases": 0,
+      "usageCoveredCases": 0,
+      "requestCountWithCompleteUsage": 0,
+      "inputTokensWithCompleteUsage": 0,
+      "outputTokensWithCompleteUsage": 0,
+      "knownEstimateUsd": null,
+      "estimatePerAttemptUsd": null,
+      "estimatePerCorrectlyResolvedLiveCaseUsd": null
+    }
+  },
+  "deterministic": {
+    "cases": 20,
+    "automated": {
+      "cases": 20,
+      "matchedDecisions": 20,
+      "confusion": {
+        "pass": {
+          "pass": 6,
+          "fail": 0,
+          "needs-review": 0
+        },
+        "fail": {
+          "pass": 0,
+          "fail": 9,
+          "needs-review": 0
+        },
+        "needs-review": {
+          "pass": 0,
+          "fail": 0,
+          "needs-review": 5
+        }
+      },
+      "escalated": 5,
+      "cleanCases": 6,
+      "cleanFalseRejections": 0,
+      "expectedFailures": 9,
+      "failuresMarkedPass": 0,
+      "perDefect": {
+        "colour:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "compression:warn": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 17,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "depth:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "extra-channels:fail": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "format:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "geometry:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "icc:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "icc:warn": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "inspection:invalid-file": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "inspection:unsupported-format": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "resolution:fail": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "ppi": {
+        "compared": 17,
+        "missingPpi": 0,
+        "unexpectedPpi": 0,
+        "meanAbsoluteError": 1.6718652606120004e-15
+      },
+      "latencyMs": {
+        "median": 1.9437419999994745,
+        "p95NearestRank": 5.637176000000181
+      },
+      "accuracy": 1,
+      "escalationRate": 0.25,
+      "resolved": 15,
+      "correctResolved": 15,
+      "resolvedCoverage": 0.75,
+      "resolvedErrorRate": 0,
+      "blockingCasesReleased": 0,
+      "blockingCaseReleaseRate": 0,
+      "cleanFalseRejectionRate": 0,
+      "micro": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "statusCounts": {
+        "invalid-file": 1,
+        "unsupported-format": 1
+      },
+      "workflowHumanReview": 0,
+      "workflowClarification": 0,
+      "workflowStops": 0,
+      "guidance": {
+        "opportunities": 0,
+        "provided": 0
+      },
+      "cost": {
+        "attemptedCases": 0,
+        "usageCoveredCases": 0,
+        "requestCountWithCompleteUsage": 0,
+        "inputTokensWithCompleteUsage": 0,
+        "outputTokensWithCompleteUsage": 0,
+        "knownEstimateUsd": null,
+        "estimatePerAttemptUsd": null,
+        "estimatePerCorrectlyResolvedLiveCaseUsd": null
+      }
+    },
+    "manual": {
+      "cases": 20,
+      "matchedDecisions": 15,
+      "confusion": {
+        "pass": {
+          "pass": 5,
+          "fail": 0,
+          "needs-review": 1
+        },
+        "fail": {
+          "pass": 0,
+          "fail": 7,
+          "needs-review": 2
+        },
+        "needs-review": {
+          "pass": 0,
+          "fail": 2,
+          "needs-review": 3
+        }
+      },
+      "escalated": 6,
+      "cleanCases": 6,
+      "cleanFalseRejections": 0,
+      "expectedFailures": 9,
+      "failuresMarkedPass": 0,
+      "perDefect": {
+        "colour:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "compression:warn": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 17,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "depth:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "extra-channels:fail": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "format:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "geometry:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "icc:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "icc:warn": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "inspection:inspection-limit": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0,
+          "recall": null,
+          "f1": 0
+        },
+        "inspection:invalid-file": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 19,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        "inspection:unreadable-file": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "tn": 18,
+          "precision": 0,
+          "recall": null,
+          "f1": 0
+        },
+        "inspection:unsupported-format": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 18,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "resolution:fail": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "ppi": {
+        "compared": 17,
+        "missingPpi": 0,
+        "unexpectedPpi": 0,
+        "meanAbsoluteError": 3.056427015250543
+      },
+      "latencyMs": {
+        "median": 28625,
+        "p95NearestRank": 61882
+      },
+      "accuracy": 0.75,
+      "escalationRate": 0.3,
+      "resolved": 14,
+      "correctResolved": 12,
+      "resolvedCoverage": 0.7,
+      "resolvedErrorRate": 0.14285714285714285,
+      "blockingCasesReleased": 0,
+      "blockingCaseReleaseRate": 0,
+      "cleanFalseRejectionRate": 0,
+      "micro": {
+        "tp": 14,
+        "fp": 6,
+        "fn": 2,
+        "precision": 0.7,
+        "recall": 0.875,
+        "f1": 0.7777777777777778
+      },
+      "statusCounts": {},
+      "workflowHumanReview": 0,
+      "workflowClarification": 0,
+      "workflowStops": 0,
+      "guidance": {
+        "opportunities": 0,
+        "provided": 0
+      },
+      "cost": {
+        "attemptedCases": 0,
+        "usageCoveredCases": 0,
+        "requestCountWithCompleteUsage": 0,
+        "inputTokensWithCompleteUsage": 0,
+        "outputTokensWithCompleteUsage": 0,
+        "knownEstimateUsd": null,
+        "estimatePerAttemptUsd": null,
+        "estimatePerCorrectlyResolvedLiveCaseUsd": null
+      }
+    },
+    "decisionChanges": 5,
+    "deltasManualMinusAutomated": {
+      "accuracy": {
+        "absolute": -0.25,
+        "relative": -0.25
+      },
+      "microPrecision": {
+        "absolute": -0.30000000000000004,
+        "relative": -0.30000000000000004
+      },
+      "microRecall": {
+        "absolute": -0.125,
+        "relative": -0.125
+      },
+      "escalationRate": {
+        "absolute": 0.04999999999999999,
+        "relative": 0.19999999999999996
+      },
+      "medianLatencyMs": {
+        "absolute": 28623.056258,
+        "relative": 14725.748714596763
+      }
+    }
+  },
+  "hybridWorkflow": {
+    "cases": 20,
+    "automated": {
+      "cases": 20,
+      "matchedDecisions": 20,
+      "confusion": {
+        "pass": {
+          "pass": 6,
+          "fail": 0,
+          "needs-review": 0
+        },
+        "fail": {
+          "pass": 0,
+          "fail": 9,
+          "needs-review": 0
+        },
+        "needs-review": {
+          "pass": 0,
+          "fail": 0,
+          "needs-review": 5
+        }
+      },
+      "escalated": 5,
+      "cleanCases": 6,
+      "cleanFalseRejections": 0,
+      "expectedFailures": 9,
+      "failuresMarkedPass": 0,
+      "perDefect": {
+        "colour:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "compression:warn": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 17,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "depth:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "extra-channels:fail": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "format:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "geometry:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "icc:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "icc:warn": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "inspection:invalid-file": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "inspection:unsupported-format": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "resolution:fail": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "ppi": {
+        "compared": 17,
+        "missingPpi": 0,
+        "unexpectedPpi": 0,
+        "meanAbsoluteError": 1.6718652606120004e-15
+      },
+      "latencyMs": {
+        "median": 1600.4083830000018,
+        "p95NearestRank": 2570.166197999999
+      },
+      "accuracy": 1,
+      "escalationRate": 0.25,
+      "resolved": 15,
+      "correctResolved": 15,
+      "resolvedCoverage": 0.75,
+      "resolvedErrorRate": 0,
+      "blockingCasesReleased": 0,
+      "blockingCaseReleaseRate": 0,
+      "cleanFalseRejectionRate": 0,
+      "micro": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "statusCounts": {
+        "complete": 13,
+        "not-applicable": 2,
+        "needs-information": 5
+      },
+      "workflowHumanReview": 20,
+      "workflowClarification": 5,
+      "workflowStops": 0,
+      "guidance": {
+        "opportunities": 12,
+        "provided": 9
+      },
+      "cost": {
+        "attemptedCases": 18,
+        "usageCoveredCases": 18,
+        "requestCountWithCompleteUsage": 44,
+        "inputTokensWithCompleteUsage": 52699,
+        "outputTokensWithCompleteUsage": 2191,
+        "knownEstimateUsd": 0.006365399999999999,
+        "estimatePerAttemptUsd": 0.0003536333333333333,
+        "estimatePerCorrectlyResolvedLiveCaseUsd": 0.00042436
+      }
+    },
+    "manual": {
+      "cases": 20,
+      "matchedDecisions": 15,
+      "confusion": {
+        "pass": {
+          "pass": 5,
+          "fail": 0,
+          "needs-review": 1
+        },
+        "fail": {
+          "pass": 0,
+          "fail": 7,
+          "needs-review": 2
+        },
+        "needs-review": {
+          "pass": 0,
+          "fail": 2,
+          "needs-review": 3
+        }
+      },
+      "escalated": 6,
+      "cleanCases": 6,
+      "cleanFalseRejections": 0,
+      "expectedFailures": 9,
+      "failuresMarkedPass": 0,
+      "perDefect": {
+        "colour:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "compression:warn": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 17,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "depth:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "extra-channels:fail": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "format:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "geometry:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "icc:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "icc:warn": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "inspection:inspection-limit": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0,
+          "recall": null,
+          "f1": 0
+        },
+        "inspection:invalid-file": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 19,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        "inspection:unreadable-file": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "tn": 18,
+          "precision": 0,
+          "recall": null,
+          "f1": 0
+        },
+        "inspection:unsupported-format": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 18,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "resolution:fail": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "ppi": {
+        "compared": 17,
+        "missingPpi": 0,
+        "unexpectedPpi": 0,
+        "meanAbsoluteError": 3.056427015250543
+      },
+      "latencyMs": {
+        "median": 28625,
+        "p95NearestRank": 61882
+      },
+      "accuracy": 0.75,
+      "escalationRate": 0.3,
+      "resolved": 14,
+      "correctResolved": 12,
+      "resolvedCoverage": 0.7,
+      "resolvedErrorRate": 0.14285714285714285,
+      "blockingCasesReleased": 0,
+      "blockingCaseReleaseRate": 0,
+      "cleanFalseRejectionRate": 0,
+      "micro": {
+        "tp": 14,
+        "fp": 6,
+        "fn": 2,
+        "precision": 0.7,
+        "recall": 0.875,
+        "f1": 0.7777777777777778
+      },
+      "statusCounts": {},
+      "workflowHumanReview": 0,
+      "workflowClarification": 0,
+      "workflowStops": 0,
+      "guidance": {
+        "opportunities": 0,
+        "provided": 0
+      },
+      "cost": {
+        "attemptedCases": 0,
+        "usageCoveredCases": 0,
+        "requestCountWithCompleteUsage": 0,
+        "inputTokensWithCompleteUsage": 0,
+        "outputTokensWithCompleteUsage": 0,
+        "knownEstimateUsd": null,
+        "estimatePerAttemptUsd": null,
+        "estimatePerCorrectlyResolvedLiveCaseUsd": null
+      }
+    },
+    "decisionChanges": 5,
+    "deltasManualMinusAutomated": {
+      "accuracy": {
+        "absolute": -0.25,
+        "relative": -0.25
+      },
+      "microPrecision": {
+        "absolute": -0.30000000000000004,
+        "relative": -0.30000000000000004
+      },
+      "microRecall": {
+        "absolute": -0.125,
+        "relative": -0.125
+      },
+      "escalationRate": {
+        "absolute": 0.04999999999999999,
+        "relative": 0.19999999999999996
+      },
+      "medianLatencyMs": {
+        "absolute": 27024.591617,
+        "relative": 16.886059773282234
+      }
+    }
+  },
+  "hybridInferencingCases": 18,
+  "hybridInspectionFallbacks": 2
+}
