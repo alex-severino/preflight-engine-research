@@ -1,0 +1,131 @@
+{
+  "cases": 7,
+  "matchedDecisions": 7,
+  "confusion": {
+    "pass": {
+      "pass": 1,
+      "fail": 0,
+      "needs-review": 0
+    },
+    "fail": {
+      "pass": 0,
+      "fail": 2,
+      "needs-review": 0
+    },
+    "needs-review": {
+      "pass": 0,
+      "fail": 0,
+      "needs-review": 4
+    }
+  },
+  "escalated": 4,
+  "cleanCases": 1,
+  "cleanFalseRejections": 0,
+  "expectedFailures": 2,
+  "failuresMarkedPass": 0,
+  "perDefect": {
+    "extra-channels:fail": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "format:fail": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "icc:warn": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "inspection:invalid-file": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "inspection:unsupported-format": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "resolution:fail": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    }
+  },
+  "ppi": {
+    "compared": 3,
+    "missingPpi": 0,
+    "unexpectedPpi": 0,
+    "meanAbsoluteError": 0
+  },
+  "latencyMs": {
+    "median": 0.8858459999992192,
+    "p95NearestRank": 4143.39379
+  },
+  "accuracy": 1,
+  "escalationRate": 0.5714285714285714,
+  "resolved": 3,
+  "correctResolved": 3,
+  "resolvedCoverage": 0.42857142857142855,
+  "resolvedErrorRate": 0,
+  "blockingCasesReleased": 0,
+  "blockingCaseReleaseRate": 0,
+  "cleanFalseRejectionRate": 0,
+  "micro": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "statusCounts": {
+    "complete": 2,
+    "needs-information": 1,
+    "not-applicable": 4
+  },
+  "workflowHumanReview": 7,
+  "workflowClarification": 1,
+  "workflowStops": 0,
+  "guidance": {
+    "opportunities": 3,
+    "provided": 2
+  },
+  "cost": {
+    "attemptedCases": 3,
+    "usageCoveredCases": 3,
+    "requestCountWithCompleteUsage": 7,
+    "inputTokensWithCompleteUsage": 8002,
+    "outputTokensWithCompleteUsage": 362,
+    "knownEstimateUsd": 0.0009812,
+    "estimatePerAttemptUsd": 0.0003270666666666667,
+    "estimatePerCorrectlyResolvedLiveCaseUsd": 0.0003270666666666667
+  }
+}

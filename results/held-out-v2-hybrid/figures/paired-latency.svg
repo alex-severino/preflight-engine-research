@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" role="img" aria-labelledby="title desc">
+<title id="title">Processing latency and hybrid outcomes</title><desc id="desc">Median and p95 in milliseconds on a log scale, followed by hybrid terminal status counts.</desc>
+<rect width="720" height="340" fill="white"/>
+<g font-family="system-ui,sans-serif" font-size="14" fill="#1b2e38">
+<text x="22" y="33" font-size="20" font-weight="650">Processing latency and hybrid outcomes</text>
+
+<text x="22" y="60">76 matched eligible cases. Milliseconds, log scale.</text>
+<line x1="235" x2="235" y1="88" y2="231" stroke="#d6dee2"/>
+<text x="235" y="250" text-anchor="middle">1</text>
+<line x1="322.5" x2="322.5" y1="88" y2="231" stroke="#d6dee2"/>
+<text x="322.5" y="250" text-anchor="middle">10</text>
+<line x1="410" x2="410" y1="88" y2="231" stroke="#d6dee2"/>
+<text x="410" y="250" text-anchor="middle">100</text>
+<line x1="497.5" x2="497.5" y1="88" y2="231" stroke="#d6dee2"/>
+<text x="497.5" y="250" text-anchor="middle">1000</text>
+<line x1="585" x2="585" y1="88" y2="231" stroke="#d6dee2"/>
+<text x="585" y="250" text-anchor="middle">10000</text>
+<text x="22" y="111">Deterministic median</text>
+<circle cx="260.19533249851105" cy="106" r="6" fill="#326f86"/>
+<text x="271.19533249851105" y="111">1.94</text>
+<text x="22" y="146">Deterministic p95</text>
+<circle cx="307.604232750146" cy="141" r="6" fill="#326f86"/>
+<text x="318.604232750146" y="146">6.76</text>
+<text x="22" y="181">Live hybrid median</text>
+<circle cx="522.344722078434" cy="176" r="6" fill="#28785c"/>
+<text x="533.344722078434" y="181">1922.82</text>
+<text x="22" y="216">Live hybrid p95</text>
+<circle cx="540.3622844188817" cy="211" r="6" fill="#28785c"/>
+<text x="551.3622844188817" y="216">3089.26</text>
+<text x="22" y="286" font-weight="650">Hybrid outcomes</text>
+<text x="22" y="314">complete 53  ·  needs information 22  ·  stopped 1</text>
+</g>
+</svg>

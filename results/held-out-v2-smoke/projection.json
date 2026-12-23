@@ -1,0 +1,14 @@
+{
+  "smokeCases": 3,
+  "smokeUsd": 0.0009812,
+  "maxPerCaseUsd": 0.00041320000000000007,
+  "fullEligible": 76,
+  "safetyFactor": 2,
+  "estimatedTotalUsd": 0.06378760000000001,
+  "limitUsd": 5,
+  "belowLimit": true,
+  "rates": {
+    "inputPerMillion": 0.1,
+    "outputPerMillion": 0.5
+  }
+}

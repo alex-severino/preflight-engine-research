@@ -1,0 +1,81 @@
+{
+  "projection": {
+    "smokeCases": 3,
+    "smokeUsd": 0.0009812,
+    "maxPerCaseUsd": 0.00041320000000000007,
+    "fullEligible": 76,
+    "safetyFactor": 2,
+    "estimatedTotalUsd": 0.06378760000000001,
+    "limitUsd": 5,
+    "belowLimit": true,
+    "rates": {
+      "inputPerMillion": 0.1,
+      "outputPerMillion": 0.5
+    }
+  },
+  "coverage": {
+    "corpusCases": 80,
+    "recordedCases": 80,
+    "modelEligibleObservations": 76,
+    "completed": 53,
+    "needsInformation": 22,
+    "stopped": 1,
+    "notApplicable": 4,
+    "mandatoryHumanReview": 80
+  },
+  "pricing": {
+    "basis": "Provider-reported usage at published rates. Billed amount, taxes and project-specific adjustments are not present in inference replies.",
+    "limitUsd": 5,
+    "budgetHeadroomUsd": 4.917738287,
+    "smokeUsage": {
+      "requests": 7,
+      "requestsWithUsage": 7,
+      "requestsWithoutUsage": 0,
+      "inputTokens": 8002,
+      "cachedInputTokens": 0,
+      "cacheWriteTokens": 5397,
+      "outputTokens": 362,
+      "tiers": {
+        "default": 7
+      },
+      "meteredPriceUsd": 0.001116125,
+      "unpricedReservationUsd": 0,
+      "guardAccountedUsd": 0.002598756,
+      "stopped": false
+    },
+    "liveUsage": {
+      "requests": 199,
+      "requestsWithUsage": 199,
+      "requestsWithoutUsage": 0,
+      "inputTokens": 248267,
+      "cachedInputTokens": 0,
+      "cacheWriteTokens": 171064,
+      "outputTokens": 10354,
+      "tiers": {
+        "default": 199
+      },
+      "meteredPriceUsd": 0.0342803,
+      "unpricedReservationUsd": 0,
+      "guardAccountedUsd": 0.079662957,
+      "stopped": false
+    },
+    "combinedUsage": {
+      "requests": 206,
+      "requestsWithUsage": 206,
+      "requestsWithoutUsage": 0,
+      "inputTokens": 256269,
+      "cachedInputTokens": 0,
+      "cacheWriteTokens": 176461,
+      "outputTokens": 10716,
+      "tiers": {
+        "default": 206
+      },
+      "meteredPriceUsd": 0.035396425,
+      "unpricedReservationUsd": 0,
+      "guardAccountedUsd": 0.082261713,
+      "stopped": false
+    },
+    "fullMeteredUsdPerEligibleCase": 0.0004510565789473684,
+    "fullMeteredUsdPerCorrectObjectiveResolution": 0.0004897185714285714
+  }
+}

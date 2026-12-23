@@ -1,46 +1,56 @@
 # Preflight Lab phase 2 technical report
 
-## Result
+The existing deterministic and GPT-6 Luna-assisted Giclée Club workflows produced **the same objective decisions on all 80 frozen synthetic cases**, including the four files that could not enter model inference. The hybrid made guidance available, asked for more information on 22 cases, and added about **1.92 seconds to median processing time**. A timed manual baseline remains pending.
 
-The existing deterministic Giclée Club engine matched **80/80** objective routing labels on the fresh synthetic set. It matched **62/62** annotated findings with **0 false positives**. Ten cases required a studio-review route. Final studio approval applies to all real artwork, independently of these lab routes.
+## Matched comparison
 
-| Measure | Deterministic validation | Live hybrid | Blinded manual |
-| --- | ---: | --- | --- |
-| Evaluated cases | 80 | 0 | 0 completed, 80 assigned |
-| Route accuracy | 80/80 (100%) | Pending local model access | Pending review |
-| Micro precision / recall / F1 | 100% / 100% / 100% | Pending | Pending |
-| Resolved automated coverage | 70/80 (87.5%) | Pending | Pending |
-| Errors among resolved cases | 0/70 | Pending | Pending |
-| Objective review routing | 10/80 (12.5%) | Pending | Pending |
-| Blocking cases routed to pass | 0/38 | Pending | Pending |
-| Clean false rejections | 0/32 | Pending | Pending |
-| Numeric effective-PPI matches | 72/72 to floating-point precision | Pending | Pending |
-| Local processing p50 / p95 | 1.91 ms / 5.64 ms | Pending | Pending |
-| Model API cost | No model calls | Unmeasured | No model calls in protocol |
+The primary paired comparison uses the 76 cases that could produce a metadata packet. Both arms used the existing engine and policy `2026-11-16`, pinned at source revision `780fb76db07baa8b3f91c783b0385975b569ea00`. The hybrid used the production model and tool configuration in a local research process.
 
-The resolution and geometry controls included eight 300 PPI threshold cases, misleading embedded density, fit and fill, and exact aspect-ratio mismatch. The ten review routes comprised four compressed TIFFs, two TIFFs with a missing ICC profile, two truncated TIFFs and two unsupported PPM files. Those last four cannot produce metadata packets for hybrid inference. The remaining review warnings on cases with blocking issues were separately scored as secondary findings.
+| Measure | Deterministic | Live hybrid |
+| --- | ---: | ---: |
+| Correct routing | 76/76 | 76/76 |
+| Findings (true positives / false positives / false negatives) | 58 / 0 / 0 | 58 / 0 / 0 |
+| Micro precision / recall / F1 | 100% / 100% / 100% | 100% / 100% / 100% |
+| Objective review routing | 6/76 (7.89%) | 6/76 (7.89%) |
+| Automated pass or fail | 70/76 | 70/76 |
+| Errors among automated pass or fail | 0/70 | 0/70 |
+| Effective PPI agreement | 72/72 | 72/72 |
+| Processing p50 / p95 | 1.94 ms / 6.76 ms | 1,922.82 ms / 3,089.26 ms |
 
-![Deterministic confusion matrix](results/held-out-v2-deterministic/figures/confusion.svg)
+On the full 80-case benchmark, each arm returned 32 passes, 38 failures and 10 objective review routes. Each matched 62/62 annotated findings with zero false positives or false negatives. The four extra review routes were two truncated TIFFs and two unsupported PPM files. The hybrid applied the same local inspection fallback on those files without calling the model.
 
-![Deterministic latency by band](results/held-out-v2-deterministic/figures/latency.svg)
+![Paired objective metrics](results/held-out-v2-hybrid/figures/paired-objective.svg)
 
-Latency covers one local in-memory execution per case with Node.js 26.7.0 on macOS x64. The engine used policy `2026-11-16` and the pinned production revision. Total model requests were zero. Cost and end-to-end manual effort need live usage and timed manual observations.
+![Paired processing latency and hybrid outcomes](results/held-out-v2-hybrid/figures/paired-latency.svg)
 
-## Evidence integrity
+## Hybrid workflow and escalation
 
-The original 12-case pilot reproduced, excluding variable timing and run metadata. Its missing PSD ICC label was corrected in an explicit audit, with the raw result preserved. The first expansion separately exposed eight reference PPI errors. Four of those errors changed a routing label and accounted for the first expansion's 76/80 agreement. This was an issue in case construction, with the reported engine output consistent with physical geometry. The primary set used 16 fresh source groups and independent reference tests, and was frozen before execution.
+Of 76 model-eligible cases, **53 completed without a question**, **22 asked for more information (28.95%)** and **one stopped on invalid model output (1.32%)**. The questions were 18 about the colour-profile workflow and four about placement. The stopped case retained the deterministic findings used for the objective comparison. Across the 38 predeclared guidance opportunities, the hybrid returned 31 expected actions or questions, including 12/12 profile confirmations, 4/4 placement questions and 15/22 TIFF re-export recommendations.
 
-The benchmark contains 80 variants or print requests from 16 original procedural source groups. Labels follow known encodings and physical print geometry. Related variants share sources, and the source groups contain no real artwork, perceptual labels or independently adjudicated studio judgement. The perfect agreement is the result for the selected deterministic policy and this corpus. It provides no estimate of general defect detection or operational adoption. The charts, raw observations, summary, configuration and metrics are regenerable from archived data. The private production engine is required for fresh end-to-end runs.
+Objective routing, agent clarification, and final studio approval measure different outcomes. The same deterministic code produced the measured findings and calculations in both arms. The investigation selected tools and guidance from those findings, with studio review required for all 80 cases. The 70 automated pass/fail outcomes are lab routes. Evidence that the extra guidance saves reviewer time or improves studio decisions requires a timed human comparison.
 
-## Hybrid and manual status
+## Usage and spending stop
 
-The local live command stopped at credential validation before making a network request. The checkout and shell had no configured local key. A git-ignored `.local/live.env` template is ready for the project's `PREFLIGHT_OPENAI_API_KEY`. Once the key is configured, the run will verify model access, execute a three-case smoke test and project the cost of the full run from provider-reported usage. The full run requires a projected total below USD 5 or separate approval. The hybrid comparison is designed to report objective agreement alongside tool completion, clarifications, actual guidance, token and USD usage estimates and the upstream human-review requirement. It cannot establish incremental value without actual model observations.
+Verified access to `gpt-6-luna` before inference. The three-case smoke test produced a conservative **USD 0.06379** projection including the smoke test, using twice the highest observed engine base-rate case cost for each of the 76 model-eligible cases. The full run reused the model settings and used a shared **USD 5** spending stop that reserved budget before every request and reconciled each reservation with reported usage. No request hit the stop, and no reservation remained unresolved.
 
-The randomized manual packet is ready with 80 artwork files, print requests and a worksheet. It carries no benchmark labels, automated predictions or alias-to-case mapping. The manual worksheet supplies active duration, routing, defects, effective PPI and tools. Timed manual review and later hybrid-escalation time are necessary to measure total human effort.
+| Run | Requests with usage | Input tokens | Of which cache writes | Output tokens | Cost at published rates |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Three-case smoke | 7/7 | 8,002 | 5,397 | 362 | USD 0.001116 |
+| Full hybrid | 199/199 | 248,267 | 171,064 | 10,354 | USD 0.034280 |
+| Combined | 206/206 | 256,269 | 176,461 | 10,716 | USD 0.035396 |
+
+The provider reported no cached-input reads and returned the default service tier on all requests. The cost uses actual token counts, including reported cache writes, at published rates. It excludes invoice-level billing adjustments and taxes. The engine's input/output-only estimate for the full run was USD 0.030004. Adding the cache-write premium yields USD 0.034280, or USD 0.000451 per model-eligible case. The conservative budget ledger accounted for USD 0.082262 across both runs. [GPT-6 Luna pricing](https://developers.openai.com/api/docs/models/gpt-6-luna)
+
+## Evidence integrity and limitations
+
+The original 12-case pilot reproduced apart from timing and run metadata. Its missing PSD ICC label was corrected in an explicit audit, with the raw result preserved. The first expansion exposed eight reference PPI errors, four of which changed routing labels and accounted for its 76/80 agreement. The primary set uses 16 fresh source groups and was frozen before execution. A second deterministic run reproduced the primary fixtures and normalized observations.
+
+The 80 synthetic variants or print requests represent 16 related artwork groups. Labels follow known encodings and print geometry. The set provides no test of perceptual quality or real customer workflows. The deterministic and model-backed timings are local processing measurements without human review time. The hybrid model was measured once across the held-out set, plus the separately archived smoke test. The blinded manual packet is ready with 80 artworks, print requests and a timing worksheet. No reviewer observations are included.
 
 ## Evidence
 
 - [Frozen dataset](data/held-out-v2.json), [freeze hashes](data/held-out-v2.freeze.json) and [protocol](PHASE2_PROTOCOL.md)
-- [Case observations](results/held-out-v2-deterministic/cases.json), [metrics](results/held-out-v2-deterministic/summary.json), [per-defect CSV](results/held-out-v2-deterministic/defects.csv) and [run metadata](results/held-out-v2-deterministic/metadata.json)
-- [Pilot label audit](data/PILOT_LABEL_AUDIT.md) and [first expansion audit](data/EXPANSION_LABEL_AUDIT.md)
-- [Local adapter contract](LOCAL_ADAPTER.md) and [manual review instructions](data/MANUAL_REVIEW_GUIDE.md)
+- [Deterministic case observations](results/held-out-v2-deterministic/cases.json), [metrics](results/held-out-v2-deterministic/summary.json) and [run metadata](results/held-out-v2-deterministic/metadata.json)
+- [Hybrid case observations](results/held-out-v2-hybrid/cases.json), [paired metrics](results/held-out-v2-hybrid/paired.json), [comparison CSV](results/held-out-v2-hybrid/comparison.csv) and [run metadata](results/held-out-v2-hybrid/metadata.json)
+- [Smoke observations](results/held-out-v2-smoke/cases.json), [projection](results/held-out-v2-smoke/projection.json), [provider usage ledger](results/held-out-v2-hybrid/provider-usage.jsonl) and [spend summary](results/held-out-v2-hybrid/usage-and-budget.json)
+- [Pilot label audit](data/PILOT_LABEL_AUDIT.md), [first expansion audit](data/EXPANSION_LABEL_AUDIT.md) and [manual review instructions](data/MANUAL_REVIEW_GUIDE.md)

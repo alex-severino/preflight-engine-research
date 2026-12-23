@@ -1,0 +1,6 @@
+measure,deterministic,hybrid,absolute_change,relative_change,paired_cases
+accuracy,1,1,0,0,76
+microPrecision,1,1,0,0,76
+microRecall,1,1,0,0,76
+escalationRate,0.07894736842105263,0.07894736842105263,0,0,76
+medianLatencyMs,1.9406475000000682,1922.824649499984,1920.8840019999839,989.8160289284459,76

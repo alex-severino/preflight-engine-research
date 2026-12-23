@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="342" viewBox="0 0 720 342" role="img" aria-labelledby="title desc">
+<title id="title">Objective routing and findings</title><desc id="desc">Side-by-side percentages for deterministic and live hybrid on matched cases.</desc>
+<rect width="720" height="342" fill="white"/>
+<g font-family="system-ui,sans-serif" font-size="14" fill="#1b2e38">
+<text x="22" y="33" font-size="20" font-weight="650">Objective routing and findings</text>
+
+<rect x="23" y="51" width="14" height="12" rx="2" fill="#326f86"/>
+<text x="43" y="62">Deterministic</text>
+<rect x="155" y="51" width="14" height="12" rx="2" fill="#28785c"/>
+<text x="175" y="62">Live hybrid · 76 matched cases</text>
+<text x="23" y="116">Routing accuracy</text>
+
+<rect x="196" y="102" width="390" height="12" rx="2" fill="#326f86"/>
+<text x="594" y="113">100.00%</text>
+<rect x="196" y="121" width="390" height="12" rx="2" fill="#28785c"/>
+<text x="594" y="132">100.00%</text>
+<text x="23" y="174">Micro precision</text>
+
+<rect x="196" y="160" width="390" height="12" rx="2" fill="#326f86"/>
+<text x="594" y="171">100.00%</text>
+<rect x="196" y="179" width="390" height="12" rx="2" fill="#28785c"/>
+<text x="594" y="190">100.00%</text>
+<text x="23" y="232">Micro recall</text>
+
+<rect x="196" y="218" width="390" height="12" rx="2" fill="#326f86"/>
+<text x="594" y="229">100.00%</text>
+<rect x="196" y="237" width="390" height="12" rx="2" fill="#28785c"/>
+<text x="594" y="248">100.00%</text>
+<text x="23" y="290">Objective review</text>
+
+<rect x="196" y="276" width="30.789473684210524" height="12" rx="2" fill="#326f86"/>
+<text x="234.78947368421052" y="287">7.89%</text>
+<rect x="196" y="295" width="30.789473684210524" height="12" rx="2" fill="#28785c"/>
+<text x="234.78947368421052" y="306">7.89%</text>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "arm": "live",
+  "manifestHash": "20199ace97f65083c128aa72defdb81f23f35d73645bbc15a96bbcaa5da01ee4",
+  "engine": {
+    "revision": "780fb76db07baa8b3f91c783b0385975b569ea00",
+    "checkout": "b79c792df7f6f2365a2bacd07e957336b384d4d0",
+    "model": "gpt-6-luna",
+    "limits": {
+      "maxSteps": 8,
+      "maxToolCalls": 8,
+      "maxDurationMs": 10000,
+      "maxModelBytes": 16384,
+      "maxToolBytes": 16384
+    },
+    "pricing": "Provider-reported usage and separate budget ledger",
+    "spending": {
+      "limitUsd": 5,
+      "reserveUsd": 0.6
+    }
+  },
+  "policy": "2026-11-16",
+  "time": "2026-12-23T11:53:08.810Z",
+  "node": "v26.7.0",
+  "zlib": "1.2.12",
+  "platform": "darwin",
+  "arch": "x64",
+  "liveCaseLimit": 80
+}

@@ -26,11 +26,13 @@ Choose a fresh output directory under `results/`, or supply an absolute path who
 - [Pilot label audit](data/PILOT_LABEL_AUDIT.md) and [first expansion audit](data/EXPANSION_LABEL_AUDIT.md)
 - [Local engine adapter contract](LOCAL_ADAPTER.md)
 
-Use the archived v2 observations to reproduce scores and charts without engine access.
+Use the archived v2 observations and provider ledger to reproduce scores, costs and charts without engine access.
 
 ```sh
 npm test
-node scripts/phase2/report-artifacts.mjs results/held-out-v2-deterministic
+node scripts/phase2/report-artifacts.mjs results/held-out-v2-deterministic results/held-out-v2-hybrid
+node scripts/phase2/live-artifacts.mjs results/held-out-v2-deterministic results/held-out-v2-hybrid \
+  results/held-out-v2-smoke results/held-out-v2-hybrid/provider-usage.jsonl
 ```
 
 To rerun the actual deterministic engine, point at a local adapter and use a fresh destination.
@@ -41,12 +43,30 @@ PREFLIGHT_ADAPTER=.local/giclee-adapter.mjs node --disable-warning=MODULE_TYPELE
 
 The public fixture generator needs the [ICC sRGB2014 profile](https://registry.color.org/rgb-registry/srgbprofiles) at `PREFLIGHT_ICC`. Use the February 2015 v2 version matching the manifest's SHA-256 digest. The artworks are original procedural patterns. The ICC keeps its own rights and copyright tags. For exact PNG compressed-byte reproduction use the recorded Node.js and zlib versions. The primary manifest was frozen before execution in commit `5df0185`. The first expansion's frozen code and results are at `e5ce0fc`.
 
-For an authorized local live run, first configure the credential described in the adapter contract. Keep live output in the ignored local directory.
+For an authorized local live run, configure the credential described in the adapter contract. The local wrapper verifies model access, keeps the secret out of command arguments and enforces the spending stop through a single ledger shared by smoke and full runs. Choose fresh output paths for a new experiment. Run these stages in order.
 
 ```sh
-PREFLIGHT_ADAPTER=.local/giclee-adapter.mjs PREFLIGHT_LIVE_EXPERIMENT=held-out-v2 \
-  node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/phase2/run.mjs live .local/live-v2 results/held-out-v2-deterministic/cases.json
-node scripts/phase2/report-artifacts.mjs results/held-out-v2-deterministic .local/live-v2
+GICLEECLUB_AUTH_ENV_FILE=.local/live.env node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON .local/live-preflight.mjs verify
+
+GICLEECLUB_AUTH_ENV_FILE=.local/live.env PREFLIGHT_ADAPTER=.local/live-preflight.mjs \
+  PREFLIGHT_BUDGET_LEDGER=.local/new-live-budget.jsonl PREFLIGHT_LIVE_EXPERIMENT=held-out-v2-smoke \
+  PREFLIGHT_MAX_LIVE_CASES=3 node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/phase2/run.mjs \
+  live .local/new-live-smoke results/held-out-v2-deterministic/cases.json
+
+node .local/live-preflight.mjs estimate .local/new-live-smoke/cases.json > .local/new-live-smoke/projection.json
+```
+
+Proceed after a successful projection below USD 5 or separate approval. Use the same ledger and preserve the smoke output.
+
+```sh
+GICLEECLUB_AUTH_ENV_FILE=.local/live.env PREFLIGHT_ADAPTER=.local/live-preflight.mjs \
+  PREFLIGHT_BUDGET_LEDGER=.local/new-live-budget.jsonl PREFLIGHT_LIVE_EXPERIMENT=held-out-v2-full \
+  node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/phase2/run.mjs \
+  live .local/new-live-full results/held-out-v2-deterministic/cases.json
+
+node scripts/phase2/report-artifacts.mjs results/held-out-v2-deterministic .local/new-live-full
+node scripts/phase2/live-artifacts.mjs results/held-out-v2-deterministic .local/new-live-full \
+  .local/new-live-smoke .local/new-live-budget.jsonl
 ```
 
 The reviewer receives only the artwork, worksheet and [manual instructions](data/MANUAL_REVIEW_GUIDE.md). Keep the assignment key and the completed worksheet local. Once the reviewer returns the CSV, the prepared evaluator joins it to the matched deterministic cases and scores both arms.
