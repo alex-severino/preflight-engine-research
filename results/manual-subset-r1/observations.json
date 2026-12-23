@@ -1,0 +1,1007 @@
+{
+  "assigned": 20,
+  "completed": 20,
+  "summary": {
+    "cases": 20,
+    "matchedDecisions": 6,
+    "confusion": {
+      "pass": {
+        "pass": 2,
+        "fail": 4,
+        "needs-review": 0
+      },
+      "fail": {
+        "pass": 2,
+        "fail": 3,
+        "needs-review": 4
+      },
+      "needs-review": {
+        "pass": 0,
+        "fail": 4,
+        "needs-review": 1
+      }
+    },
+    "escalated": 5,
+    "cleanCases": 6,
+    "cleanFalseRejections": 4,
+    "expectedFailures": 9,
+    "failuresMarkedPass": 2,
+    "perDefect": {
+      "colour:fail": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 19,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "compression:warn": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 19,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "depth:fail": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 19,
+        "precision": null,
+        "recall": 0,
+        "f1": 0
+      },
+      "extra-channels:fail": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "tn": 17,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1": 0.8
+      },
+      "format:fail": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 19,
+        "precision": null,
+        "recall": 0,
+        "f1": 0
+      },
+      "geometry:fail": {
+        "tp": 1,
+        "fp": 7,
+        "fn": 0,
+        "tn": 12,
+        "precision": 0.125,
+        "recall": 1,
+        "f1": 0.2222222222222222
+      },
+      "icc:fail": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 19,
+        "precision": null,
+        "recall": 0,
+        "f1": 0
+      },
+      "icc:warn": {
+        "tp": 4,
+        "fp": 3,
+        "fn": 0,
+        "tn": 13,
+        "precision": 0.5714285714285714,
+        "recall": 1,
+        "f1": 0.7272727272727273
+      },
+      "inspection:invalid-file": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 19,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "inspection:unreadable-file": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 19,
+        "precision": 0,
+        "recall": null,
+        "f1": 0
+      },
+      "inspection:unsupported-format": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "tn": 18,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "resolution:fail": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "tn": 16,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "f1": 0.4
+      }
+    },
+    "ppi": {
+      "compared": 9,
+      "missingPpi": 8,
+      "unexpectedPpi": 1,
+      "meanAbsoluteError": 25.748971193415642
+    },
+    "latencyMs": {
+      "median": 24724.5,
+      "p95NearestRank": 68049
+    },
+    "accuracy": 0.3,
+    "escalationRate": 0.25,
+    "resolved": 15,
+    "correctResolved": 5,
+    "resolvedCoverage": 0.75,
+    "resolvedErrorRate": 0.6666666666666666,
+    "blockingCasesReleased": 2,
+    "blockingCaseReleaseRate": 0.2222222222222222,
+    "cleanFalseRejectionRate": 0.6666666666666666,
+    "micro": {
+      "tp": 11,
+      "fp": 15,
+      "fn": 5,
+      "precision": 0.4230769230769231,
+      "recall": 0.6875,
+      "f1": 0.5238095238095238
+    },
+    "statusCounts": {},
+    "workflowHumanReview": 0,
+    "workflowClarification": 0,
+    "workflowStops": 0,
+    "guidance": {
+      "opportunities": 0,
+      "provided": 0
+    },
+    "cost": {
+      "attemptedCases": 0,
+      "usageCoveredCases": 0,
+      "requestCountWithCompleteUsage": 0,
+      "inputTokensWithCompleteUsage": 0,
+      "outputTokensWithCompleteUsage": 0,
+      "knownEstimateUsd": null,
+      "estimatePerAttemptUsd": null,
+      "estimatePerCorrectlyResolvedLiveCaseUsd": null
+    }
+  },
+  "pairs": {
+    "cases": 20,
+    "agreement": {
+      "pass": 2,
+      "fail": 3,
+      "needs-review": 1
+    },
+    "decisionChanges": 14,
+    "deterministic": {
+      "cases": 20,
+      "matchedDecisions": 20,
+      "confusion": {
+        "pass": {
+          "pass": 6,
+          "fail": 0,
+          "needs-review": 0
+        },
+        "fail": {
+          "pass": 0,
+          "fail": 9,
+          "needs-review": 0
+        },
+        "needs-review": {
+          "pass": 0,
+          "fail": 0,
+          "needs-review": 5
+        }
+      },
+      "escalated": 5,
+      "cleanCases": 6,
+      "cleanFalseRejections": 0,
+      "expectedFailures": 9,
+      "failuresMarkedPass": 0,
+      "perDefect": {
+        "colour:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "compression:warn": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "depth:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "extra-channels:fail": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "format:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "geometry:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "icc:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "icc:warn": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "inspection:invalid-file": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "inspection:unsupported-format": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "resolution:fail": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "ppi": {
+        "compared": 17,
+        "missingPpi": 0,
+        "unexpectedPpi": 0,
+        "meanAbsoluteError": 0
+      },
+      "latencyMs": {
+        "median": 1.849094500000092,
+        "p95NearestRank": 4.586064000000988
+      },
+      "accuracy": 1,
+      "escalationRate": 0.25,
+      "resolved": 15,
+      "correctResolved": 15,
+      "resolvedCoverage": 0.75,
+      "resolvedErrorRate": 0,
+      "blockingCasesReleased": 0,
+      "blockingCaseReleaseRate": 0,
+      "cleanFalseRejectionRate": 0,
+      "micro": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "statusCounts": {
+        "invalid-file": 1,
+        "unsupported-format": 1
+      },
+      "workflowHumanReview": 0,
+      "workflowClarification": 0,
+      "workflowStops": 0,
+      "guidance": {
+        "opportunities": 0,
+        "provided": 0
+      },
+      "cost": {
+        "attemptedCases": 0,
+        "usageCoveredCases": 0,
+        "requestCountWithCompleteUsage": 0,
+        "inputTokensWithCompleteUsage": 0,
+        "outputTokensWithCompleteUsage": 0,
+        "knownEstimateUsd": null,
+        "estimatePerAttemptUsd": null,
+        "estimatePerCorrectlyResolvedLiveCaseUsd": null
+      }
+    },
+    "comparison": {
+      "cases": 20,
+      "matchedDecisions": 6,
+      "confusion": {
+        "pass": {
+          "pass": 2,
+          "fail": 4,
+          "needs-review": 0
+        },
+        "fail": {
+          "pass": 2,
+          "fail": 3,
+          "needs-review": 4
+        },
+        "needs-review": {
+          "pass": 0,
+          "fail": 4,
+          "needs-review": 1
+        }
+      },
+      "escalated": 5,
+      "cleanCases": 6,
+      "cleanFalseRejections": 4,
+      "expectedFailures": 9,
+      "failuresMarkedPass": 2,
+      "perDefect": {
+        "colour:fail": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "compression:warn": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "depth:fail": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 19,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        "extra-channels:fail": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0.6666666666666666,
+          "recall": 1,
+          "f1": 0.8
+        },
+        "format:fail": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 19,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        "geometry:fail": {
+          "tp": 1,
+          "fp": 7,
+          "fn": 0,
+          "tn": 12,
+          "precision": 0.125,
+          "recall": 1,
+          "f1": 0.2222222222222222
+        },
+        "icc:fail": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 19,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        "icc:warn": {
+          "tp": 4,
+          "fp": 3,
+          "fn": 0,
+          "tn": 13,
+          "precision": 0.5714285714285714,
+          "recall": 1,
+          "f1": 0.7272727272727273
+        },
+        "inspection:invalid-file": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 19,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "inspection:unreadable-file": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 19,
+          "precision": 0,
+          "recall": null,
+          "f1": 0
+        },
+        "inspection:unsupported-format": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 18,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "resolution:fail": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 1,
+          "tn": 16,
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "f1": 0.4
+        }
+      },
+      "ppi": {
+        "compared": 9,
+        "missingPpi": 8,
+        "unexpectedPpi": 1,
+        "meanAbsoluteError": 25.748971193415642
+      },
+      "latencyMs": {
+        "median": 24724.5,
+        "p95NearestRank": 68049
+      },
+      "accuracy": 0.3,
+      "escalationRate": 0.25,
+      "resolved": 15,
+      "correctResolved": 5,
+      "resolvedCoverage": 0.75,
+      "resolvedErrorRate": 0.6666666666666666,
+      "blockingCasesReleased": 2,
+      "blockingCaseReleaseRate": 0.2222222222222222,
+      "cleanFalseRejectionRate": 0.6666666666666666,
+      "micro": {
+        "tp": 11,
+        "fp": 15,
+        "fn": 5,
+        "precision": 0.4230769230769231,
+        "recall": 0.6875,
+        "f1": 0.5238095238095238
+      },
+      "statusCounts": {},
+      "workflowHumanReview": 0,
+      "workflowClarification": 0,
+      "workflowStops": 0,
+      "guidance": {
+        "opportunities": 0,
+        "provided": 0
+      },
+      "cost": {
+        "attemptedCases": 0,
+        "usageCoveredCases": 0,
+        "requestCountWithCompleteUsage": 0,
+        "inputTokensWithCompleteUsage": 0,
+        "outputTokensWithCompleteUsage": 0,
+        "knownEstimateUsd": null,
+        "estimatePerAttemptUsd": null,
+        "estimatePerCorrectlyResolvedLiveCaseUsd": null
+      }
+    },
+    "deltas": {
+      "accuracy": {
+        "absolute": -0.7,
+        "relative": -0.7
+      },
+      "microPrecision": {
+        "absolute": -0.5769230769230769,
+        "relative": -0.5769230769230769
+      },
+      "microRecall": {
+        "absolute": -0.3125,
+        "relative": -0.3125
+      },
+      "escalationRate": {
+        "absolute": 0,
+        "relative": 0
+      },
+      "medianLatencyMs": {
+        "absolute": 24722.6509055,
+        "relative": 13370.139225171439
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "H019",
+      "group": "art-20",
+      "fixtureSha256": "65142de5d7e354c749cddd3577c6f98c130945b5c7eae7163f1669273e866bfe",
+      "expected": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 259.25925925925924,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 300
+      },
+      "elapsedMs": 56664
+    },
+    {
+      "id": "H034",
+      "group": "art-23",
+      "fixtureSha256": "ba8a0cf842617e5d17752558f181f552747f1c61d23994c1a97900421c242906",
+      "expected": {
+        "decision": "fail",
+        "defects": [
+          "geometry:fail"
+        ],
+        "ppi": null,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "pass",
+        "defects": [
+          "geometry:fail"
+        ],
+        "ppi": 300
+      },
+      "elapsedMs": 68049
+    },
+    {
+      "id": "H058",
+      "group": "art-28",
+      "fixtureSha256": "1a821802b5a478e9cb28b81a723014ae6dade23bf0b86853e5e4963800c3bcc4",
+      "expected": {
+        "decision": "fail",
+        "defects": [
+          "format:fail"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "needs-review",
+        "defects": [
+          "icc:warn",
+          "geometry:fail",
+          "resolution:fail"
+        ],
+        "ppi": null
+      },
+      "elapsedMs": 75750
+    },
+    {
+      "id": "H032",
+      "group": "art-23",
+      "fixtureSha256": "ba8a0cf842617e5d17752558f181f552747f1c61d23994c1a97900421c242906",
+      "expected": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 300,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": null
+      },
+      "elapsedMs": 26498
+    },
+    {
+      "id": "H055",
+      "group": "art-27",
+      "fixtureSha256": "1f518d29d400edeefc1895b0906bcfb7243bcbd6d678ebcd9774af635544274f",
+      "expected": {
+        "decision": "fail",
+        "defects": [
+          "extra-channels:fail",
+          "icc:warn"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "needs-review",
+        "defects": [
+          "extra-channels:fail",
+          "icc:warn",
+          "geometry:fail"
+        ],
+        "ppi": null
+      },
+      "elapsedMs": 47182
+    },
+    {
+      "id": "H067",
+      "group": "art-30",
+      "fixtureSha256": "9c0a450229b033f3c7e1a53c5e7255c73f2ed5fca09bed5ced94d5dd4c0efe54",
+      "expected": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 310,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "fail",
+        "defects": [
+          "extra-channels:fail",
+          "icc:warn",
+          "resolution:fail"
+        ],
+        "ppi": 120
+      },
+      "elapsedMs": 67999
+    },
+    {
+      "id": "H013",
+      "group": "art-19",
+      "fixtureSha256": "260960ea438e8e76e3b093f184dff3f5b1f5f1ec77a6710a9dfd612f5c4cbdf9",
+      "expected": {
+        "decision": "fail",
+        "defects": [
+          "depth:fail"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "fail",
+        "defects": [
+          "geometry:fail"
+        ],
+        "ppi": null
+      },
+      "elapsedMs": 6449
+    },
+    {
+      "id": "H043",
+      "group": "art-25",
+      "fixtureSha256": "32234ab275eaa53649f5e37dcf750c9788271632aefb65d5bffb44c278d8b732",
+      "expected": {
+        "decision": "needs-review",
+        "defects": [
+          "icc:warn"
+        ],
+        "ppi": 320,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "fail",
+        "defects": [
+          "icc:warn",
+          "geometry:fail"
+        ],
+        "ppi": null
+      },
+      "elapsedMs": 7866
+    },
+    {
+      "id": "H051",
+      "group": "art-27",
+      "fixtureSha256": "f63fa050d1289d0b3fc323a097189274e1db64aa4cfec3b4261766737550712d",
+      "expected": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "fail",
+        "defects": [
+          "geometry:fail"
+        ],
+        "ppi": null
+      },
+      "elapsedMs": 25783
+    },
+    {
+      "id": "H037",
+      "group": "art-24",
+      "fixtureSha256": "337309cad8eed807b8e03b2f289d7c17e6d48e179aeb598aefadd8a1da8eb08f",
+      "expected": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 300,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 301
+      },
+      "elapsedMs": 15982
+    },
+    {
+      "id": "H046",
+      "group": "art-26",
+      "fixtureSha256": "8c7d51fea89937a1371a4f71609e82e7e82f31f89bc708540c0529ae1c68ae12",
+      "expected": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "fail",
+        "defects": [
+          "geometry:fail"
+        ],
+        "ppi": null
+      },
+      "elapsedMs": 1149
+    },
+    {
+      "id": "H038",
+      "group": "art-24",
+      "fixtureSha256": "957bb57b64574cf449556896176b4a7665c715b9fcc1dfe8d73d9690141d75f5",
+      "expected": {
+        "decision": "needs-review",
+        "defects": [
+          "inspection:unsupported-format"
+        ],
+        "ppi": null,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "fail",
+        "defects": [
+          "inspection:unreadable-file"
+        ],
+        "ppi": null
+      },
+      "elapsedMs": 5032
+    },
+    {
+      "id": "H022",
+      "group": "art-21",
+      "fixtureSha256": "2f3e93fd8fbe0344f66edbad820c1b7620cdb128e5692093d9142a8e645d2b35",
+      "expected": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 310,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "fail",
+        "defects": [
+          "geometry:fail"
+        ],
+        "ppi": null
+      },
+      "elapsedMs": 44999
+    },
+    {
+      "id": "H028",
+      "group": "art-22",
+      "fixtureSha256": "a2317c4198127c8a0249e088168785bf2037741d319342bde9a8b3367b05d91a",
+      "expected": {
+        "decision": "fail",
+        "defects": [
+          "icc:fail"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "needs-review",
+        "defects": [
+          "icc:warn"
+        ],
+        "ppi": 320
+      },
+      "elapsedMs": 29398
+    },
+    {
+      "id": "H063",
+      "group": "art-29",
+      "fixtureSha256": "7c9f399a9f8acc4f199d16674ab4a851464a829774321d19e401463762e2eb92",
+      "expected": {
+        "decision": "fail",
+        "defects": [
+          "colour:fail",
+          "icc:warn"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "fail",
+        "defects": [
+          "colour:fail",
+          "icc:warn"
+        ],
+        "ppi": 320
+      },
+      "elapsedMs": 40215
+    },
+    {
+      "id": "H080",
+      "group": "art-32",
+      "fixtureSha256": "685f93093ec1c424a399acfa6111e78bdbe9295b419fd0319a7449db5491d2a4",
+      "expected": {
+        "decision": "needs-review",
+        "defects": [
+          "compression:warn"
+        ],
+        "ppi": 320,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "fail",
+        "defects": [
+          "compression:warn"
+        ],
+        "ppi": 320
+      },
+      "elapsedMs": 1066
+    },
+    {
+      "id": "H073",
+      "group": "art-31",
+      "fixtureSha256": "b67513ceb8564491be3dae0ac0a0cb23418a56530106fc04b262e5ecc9b44a25",
+      "expected": {
+        "decision": "needs-review",
+        "defects": [
+          "inspection:invalid-file"
+        ],
+        "ppi": null,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "fail",
+        "defects": [
+          "inspection:invalid-file",
+          "inspection:unsupported-format"
+        ],
+        "ppi": null
+      },
+      "elapsedMs": 20366
+    },
+    {
+      "id": "H008",
+      "group": "art-18",
+      "fixtureSha256": "c3eced2517d525684155576e4b5ba73e4087619b35b371704b290679427becbe",
+      "expected": {
+        "decision": "fail",
+        "defects": [
+          "extra-channels:fail"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "needs-review",
+        "defects": [
+          "extra-channels:fail"
+        ],
+        "ppi": 320
+      },
+      "elapsedMs": 23666
+    },
+    {
+      "id": "H049",
+      "group": "art-26",
+      "fixtureSha256": "0d89afdb2ef8c13ed80c97106f0eba4f740eb6350cdad6f6cbffac2e668ab5f5",
+      "expected": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 220,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 220
+      },
+      "elapsedMs": 23332
+    },
+    {
+      "id": "H003",
+      "group": "art-17",
+      "fixtureSha256": "5813b2decb7202023ca69afc7c37d989273622431595c042523ff7a73a1031ff",
+      "expected": {
+        "decision": "needs-review",
+        "defects": [
+          "icc:warn"
+        ],
+        "ppi": 320,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      },
+      "observed": {
+        "decision": "needs-review",
+        "defects": [
+          "icc:warn"
+        ],
+        "ppi": 320
+      },
+      "elapsedMs": 7733
+    }
+  ]
+}

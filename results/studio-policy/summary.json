@@ -1,0 +1,442 @@
+{
+  "policyVersion": "studio-routing-v1",
+  "note": "Reference routes are derived from the frozen reference findings under the studio policy.",
+  "fullBenchmark": {
+    "deterministic": {
+      "asEmitted": {
+        "cases": 80,
+        "matched": 72,
+        "accuracy": 0.9,
+        "clean": 32,
+        "cleanRejected": 0,
+        "blockingCases": 38,
+        "blockingReleased": 0,
+        "confusion": {
+          "pass": {
+            "pass": 32,
+            "fail": 0,
+            "needs-review": 0
+          },
+          "fail": {
+            "pass": 0,
+            "fail": 34,
+            "needs-review": 4
+          },
+          "needs-review": {
+            "pass": 0,
+            "fail": 4,
+            "needs-review": 6
+          }
+        }
+      },
+      "policyAppliedToFindings": {
+        "cases": 80,
+        "matched": 80,
+        "accuracy": 1,
+        "clean": 32,
+        "cleanRejected": 0,
+        "blockingCases": 38,
+        "blockingReleased": 0,
+        "confusion": {
+          "pass": {
+            "pass": 32,
+            "fail": 0,
+            "needs-review": 0
+          },
+          "fail": {
+            "pass": 0,
+            "fail": 38,
+            "needs-review": 0
+          },
+          "needs-review": {
+            "pass": 0,
+            "fail": 0,
+            "needs-review": 10
+          }
+        }
+      }
+    },
+    "hybrid": {
+      "asEmitted": {
+        "cases": 80,
+        "matched": 72,
+        "accuracy": 0.9,
+        "clean": 32,
+        "cleanRejected": 0,
+        "blockingCases": 38,
+        "blockingReleased": 0,
+        "confusion": {
+          "pass": {
+            "pass": 32,
+            "fail": 0,
+            "needs-review": 0
+          },
+          "fail": {
+            "pass": 0,
+            "fail": 34,
+            "needs-review": 4
+          },
+          "needs-review": {
+            "pass": 0,
+            "fail": 4,
+            "needs-review": 6
+          }
+        }
+      },
+      "policyAppliedToFindings": {
+        "cases": 80,
+        "matched": 80,
+        "accuracy": 1,
+        "clean": 32,
+        "cleanRejected": 0,
+        "blockingCases": 38,
+        "blockingReleased": 0,
+        "confusion": {
+          "pass": {
+            "pass": 32,
+            "fail": 0,
+            "needs-review": 0
+          },
+          "fail": {
+            "pass": 0,
+            "fail": 38,
+            "needs-review": 0
+          },
+          "needs-review": {
+            "pass": 0,
+            "fail": 0,
+            "needs-review": 10
+          }
+        }
+      }
+    }
+  },
+  "manualRounds": [
+    {
+      "round": 1,
+      "specialistAsRecorded": {
+        "cases": 20,
+        "matched": 8,
+        "accuracy": 0.4,
+        "clean": 6,
+        "cleanRejected": 4,
+        "blockingCases": 9,
+        "blockingReleased": 2,
+        "confusion": {
+          "pass": {
+            "pass": 2,
+            "fail": 4,
+            "needs-review": 0
+          },
+          "fail": {
+            "pass": 2,
+            "fail": 4,
+            "needs-review": 3
+          },
+          "needs-review": {
+            "pass": 0,
+            "fail": 3,
+            "needs-review": 2
+          }
+        }
+      },
+      "specialistPolicyAppliedToFindings": {
+        "cases": 20,
+        "matched": 12,
+        "accuracy": 0.6,
+        "clean": 6,
+        "cleanRejected": 4,
+        "blockingCases": 9,
+        "blockingReleased": 1,
+        "confusion": {
+          "pass": {
+            "pass": 2,
+            "fail": 4,
+            "needs-review": 0
+          },
+          "fail": {
+            "pass": 1,
+            "fail": 7,
+            "needs-review": 1
+          },
+          "needs-review": {
+            "pass": 0,
+            "fail": 2,
+            "needs-review": 3
+          }
+        }
+      },
+      "deterministic": {
+        "asEmitted": {
+          "cases": 20,
+          "matched": 16,
+          "accuracy": 0.8,
+          "clean": 6,
+          "cleanRejected": 0,
+          "blockingCases": 9,
+          "blockingReleased": 0,
+          "confusion": {
+            "pass": {
+              "pass": 6,
+              "fail": 0,
+              "needs-review": 0
+            },
+            "fail": {
+              "pass": 0,
+              "fail": 7,
+              "needs-review": 2
+            },
+            "needs-review": {
+              "pass": 0,
+              "fail": 2,
+              "needs-review": 3
+            }
+          }
+        },
+        "policyAppliedToFindings": {
+          "cases": 20,
+          "matched": 20,
+          "accuracy": 1,
+          "clean": 6,
+          "cleanRejected": 0,
+          "blockingCases": 9,
+          "blockingReleased": 0,
+          "confusion": {
+            "pass": {
+              "pass": 6,
+              "fail": 0,
+              "needs-review": 0
+            },
+            "fail": {
+              "pass": 0,
+              "fail": 9,
+              "needs-review": 0
+            },
+            "needs-review": {
+              "pass": 0,
+              "fail": 0,
+              "needs-review": 5
+            }
+          }
+        }
+      },
+      "hybrid": {
+        "asEmitted": {
+          "cases": 20,
+          "matched": 16,
+          "accuracy": 0.8,
+          "clean": 6,
+          "cleanRejected": 0,
+          "blockingCases": 9,
+          "blockingReleased": 0,
+          "confusion": {
+            "pass": {
+              "pass": 6,
+              "fail": 0,
+              "needs-review": 0
+            },
+            "fail": {
+              "pass": 0,
+              "fail": 7,
+              "needs-review": 2
+            },
+            "needs-review": {
+              "pass": 0,
+              "fail": 2,
+              "needs-review": 3
+            }
+          }
+        },
+        "policyAppliedToFindings": {
+          "cases": 20,
+          "matched": 20,
+          "accuracy": 1,
+          "clean": 6,
+          "cleanRejected": 0,
+          "blockingCases": 9,
+          "blockingReleased": 0,
+          "confusion": {
+            "pass": {
+              "pass": 6,
+              "fail": 0,
+              "needs-review": 0
+            },
+            "fail": {
+              "pass": 0,
+              "fail": 9,
+              "needs-review": 0
+            },
+            "needs-review": {
+              "pass": 0,
+              "fail": 0,
+              "needs-review": 5
+            }
+          }
+        }
+      }
+    },
+    {
+      "round": 2,
+      "specialistAsRecorded": {
+        "cases": 20,
+        "matched": 19,
+        "accuracy": 0.95,
+        "clean": 6,
+        "cleanRejected": 1,
+        "blockingCases": 9,
+        "blockingReleased": 0,
+        "confusion": {
+          "pass": {
+            "pass": 5,
+            "fail": 0,
+            "needs-review": 1
+          },
+          "fail": {
+            "pass": 0,
+            "fail": 9,
+            "needs-review": 0
+          },
+          "needs-review": {
+            "pass": 0,
+            "fail": 0,
+            "needs-review": 5
+          }
+        }
+      },
+      "specialistPolicyAppliedToFindings": {
+        "cases": 20,
+        "matched": 17,
+        "accuracy": 0.85,
+        "clean": 6,
+        "cleanRejected": 0,
+        "blockingCases": 9,
+        "blockingReleased": 0,
+        "confusion": {
+          "pass": {
+            "pass": 6,
+            "fail": 0,
+            "needs-review": 0
+          },
+          "fail": {
+            "pass": 0,
+            "fail": 9,
+            "needs-review": 0
+          },
+          "needs-review": {
+            "pass": 0,
+            "fail": 3,
+            "needs-review": 2
+          }
+        }
+      },
+      "deterministic": {
+        "asEmitted": {
+          "cases": 20,
+          "matched": 16,
+          "accuracy": 0.8,
+          "clean": 6,
+          "cleanRejected": 0,
+          "blockingCases": 9,
+          "blockingReleased": 0,
+          "confusion": {
+            "pass": {
+              "pass": 6,
+              "fail": 0,
+              "needs-review": 0
+            },
+            "fail": {
+              "pass": 0,
+              "fail": 7,
+              "needs-review": 2
+            },
+            "needs-review": {
+              "pass": 0,
+              "fail": 2,
+              "needs-review": 3
+            }
+          }
+        },
+        "policyAppliedToFindings": {
+          "cases": 20,
+          "matched": 20,
+          "accuracy": 1,
+          "clean": 6,
+          "cleanRejected": 0,
+          "blockingCases": 9,
+          "blockingReleased": 0,
+          "confusion": {
+            "pass": {
+              "pass": 6,
+              "fail": 0,
+              "needs-review": 0
+            },
+            "fail": {
+              "pass": 0,
+              "fail": 9,
+              "needs-review": 0
+            },
+            "needs-review": {
+              "pass": 0,
+              "fail": 0,
+              "needs-review": 5
+            }
+          }
+        }
+      },
+      "hybrid": {
+        "asEmitted": {
+          "cases": 20,
+          "matched": 16,
+          "accuracy": 0.8,
+          "clean": 6,
+          "cleanRejected": 0,
+          "blockingCases": 9,
+          "blockingReleased": 0,
+          "confusion": {
+            "pass": {
+              "pass": 6,
+              "fail": 0,
+              "needs-review": 0
+            },
+            "fail": {
+              "pass": 0,
+              "fail": 7,
+              "needs-review": 2
+            },
+            "needs-review": {
+              "pass": 0,
+              "fail": 2,
+              "needs-review": 3
+            }
+          }
+        },
+        "policyAppliedToFindings": {
+          "cases": 20,
+          "matched": 20,
+          "accuracy": 1,
+          "clean": 6,
+          "cleanRejected": 0,
+          "blockingCases": 9,
+          "blockingReleased": 0,
+          "confusion": {
+            "pass": {
+              "pass": 6,
+              "fail": 0,
+              "needs-review": 0
+            },
+            "fail": {
+              "pass": 0,
+              "fail": 9,
+              "needs-review": 0
+            },
+            "needs-review": {
+              "pass": 0,
+              "fail": 0,
+              "needs-review": 5
+            }
+          }
+        }
+      }
+    }
+  ]
+}

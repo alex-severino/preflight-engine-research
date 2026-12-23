@@ -1,6 +1,6 @@
 # Preflight Lab phase 2 technical report
 
-The existing deterministic and GPT-6 Luna-assisted Giclée Club workflows produced **the same objective decisions on all 80 frozen synthetic cases**, including the four files that could not enter model inference. The hybrid made guidance available, asked for more information on 22 cases, and added about **1.92 seconds to median processing time**. In a timed blinded review of 20 unseen cases, a studio specialist reached the same file findings as both automated arms on all 20. Routes differed on 5 cases, reflecting a different studio policy for fixable and unopenable files.
+The existing deterministic and GPT-6 Luna-assisted Giclée Club workflows produced **the same objective decisions on all 80 frozen synthetic cases**, including the four files that could not enter model inference. The hybrid made guidance available, asked for more information on 22 cases, and added about **1.92 seconds to median processing time**. In a timed blinded review of 20 unseen cases, a studio specialist reached the same file findings as both automated arms on all 20. Under the studio's own routing policy, confirmed afterwards, the specialist's routes agreed on 19 of 20 and the engine's findings on 80 of 80; the engine's current routing configuration agrees on 72 of 80.
 
 ## Matched comparison
 
@@ -73,6 +73,23 @@ The robust findings across both rounds:
 
 This is one reviewer on synthetic fixtures. It does not estimate labour savings. Tools were recorded without versions.
 
+## Studio routing policy
+
+After both rounds, the specialist confirmed the studio's routing policy (`studio-routing-v1`, [rule](scripts/phase2/studio-policy.mjs)):
+- **Fail:** wrong format, non-RGB, corrupt profile, insufficient density, exact-shape mismatch, an extra alpha channel combined with a missing profile, and any file that cannot be opened (returned to the customer).
+- **Studio review:** fixable 16-bit or single-extra-alpha files, a missing profile alone, and compressed TIFFs.
+- **Placement:** fit permits margins.
+
+Reference routes are derived from the unchanged frozen findings under this policy. The policy was set after the specialist had seen their own results, so it is a post-hoc secondary analysis; the research-rubric scores above remain the primary result.
+
+| Route agreement under studio policy | Specialist (as recorded) | Engine as currently configured | Engine findings with studio policy applied |
+| --- | --- | --- | --- |
+| Round 1 subset (20) | 8/20 | 16/20 | 20/20 |
+| Round 2 subset (20) | **19/20** | 16/20 | 20/20 |
+| Full benchmark (80) | n/a | 72/80 | 80/80 |
+
+Deterministic and hybrid results are identical in every cell. Under the studio's own policy, the specialist's round-2 routes agree on 19 of 20; the one difference is the fit case escalated with a note. The engine as currently configured differs on eight of 80 cases, all conservative: it rejects fixable 16-bit and alpha files and sends unopenable files to review. It released no blocking file and rejected no clean file. Because its findings were complete, applying the studio policy to them agrees on 80 of 80. Adopting the studio policy is therefore a routing-configuration change, not a detection change.
+
 ## Evidence integrity and limitations
 
 The original 12-case pilot reproduced apart from timing and run metadata. Its missing PSD ICC label was corrected in an explicit audit, with the raw result preserved. The first expansion exposed eight reference PPI errors, four of which changed routing labels and accounted for its 76/80 agreement. The primary set uses 16 fresh source groups and was frozen before execution. A second deterministic run reproduced the primary fixtures and normalized observations.
@@ -87,4 +104,5 @@ The 80 synthetic variants or print requests represent 16 related artwork groups.
 - [Smoke observations](results/held-out-v2-smoke/cases.json), [projection](results/held-out-v2-smoke/projection.json), [provider usage ledger](results/held-out-v2-hybrid/provider-usage.jsonl) and [spend summary](results/held-out-v2-hybrid/usage-and-budget.json)
 - [Manual round 1 worksheet](results/manual-subset-r1/worksheet.csv), [matched comparison](results/manual-subset-r1/comparison.json) and [subset freeze](results/manual-subset-r1/freeze.json)
 - [Manual round 2 worksheet](results/manual-subset-r2/worksheet.csv), [matched comparison](results/manual-subset-r2/comparison.json) and [subset freeze](results/manual-subset-r2/freeze.json)
+- [Studio routing policy rescoring](results/studio-policy/summary.json) and per-case manual observations ([round 1](results/manual-subset-r1/observations.json), [round 2](results/manual-subset-r2/observations.json))
 - [Pilot label audit](data/PILOT_LABEL_AUDIT.md), [first expansion audit](data/EXPANSION_LABEL_AUDIT.md) and [manual review instructions](data/MANUAL_REVIEW_GUIDE.md)
