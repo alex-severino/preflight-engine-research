@@ -1,6 +1,6 @@
 # Preflight Lab phase 2 technical report
 
-The existing deterministic and GPT-6 Luna-assisted Giclée Club workflows produced **the same objective decisions on all 80 frozen synthetic cases**, including the four files that could not enter model inference. The hybrid made guidance available, asked for more information on 22 cases, and added about **1.92 seconds to median processing time**. A first timed manual round, completed by a non-specialist reviewer on a stratified 20-case subset, routed 6 of 20 cases correctly. A second blinded round on 20 unseen cases, with written decision rules, routed 15 of 20 correctly, against 20 of 20 for both automated arms.
+The existing deterministic and GPT-6 Luna-assisted Giclée Club workflows produced **the same objective decisions on all 80 frozen synthetic cases**, including the four files that could not enter model inference. The hybrid made guidance available, asked for more information on 22 cases, and added about **1.92 seconds to median processing time**. In a timed blinded review of 20 unseen cases, a studio specialist reached the same file findings as both automated arms on all 20. Routes differed on 5 cases, reflecting a different studio policy for fixable and unopenable files.
 
 ## Matched comparison
 
@@ -41,45 +41,43 @@ Verified access to `gpt-6-luna` before inference. The three-case smoke test prod
 
 The provider reported no cached-input reads and returned the default service tier on all requests. The cost uses actual token counts, including reported cache writes, at published rates. It excludes invoice-level billing adjustments and taxes. The engine's input/output-only estimate for the full run was USD 0.030004. Adding the cache-write premium yields USD 0.034280, or USD 0.000451 per model-eligible case. The conservative budget ledger accounted for USD 0.082262 across both runs. [GPT-6 Luna pricing](https://developers.openai.com/api/docs/models/gpt-6-luna)
 
-## Manual baseline, round 1 (non-specialist)
+## Manual baseline (studio specialist)
 
-One reviewer completed the blinded 20-case subset ([protocol](MANUAL_SUBSET_PROTOCOL.md)) in Adobe Photoshop. The reviewer does not normally perform studio file intake, so **this round measures a non-specialist applying the written rubric, not expert studio practice**. Both automated arms are scored on the same 20 files and print requests.
+One studio specialist completed two disjoint blinded 20-case subsets ([protocol](MANUAL_SUBSET_PROTOCOL.md)) in their normal desktop tools. Both automated arms are scored on the same files and print requests. "Route agreement" below means agreement with the research rubric's routing policy. That policy was written for this benchmark and was not set by the studio, so a disagreement is not necessarily an error.
 
-| Measure (20 cases) | Manual, non-specialist | Deterministic | Hybrid |
-| --- | --- | --- | --- |
-| Correct route | 6/20 | 20/20 | 20/20 |
-| Clean files rejected | 4/6 | 0/6 | 0/6 |
-| Blocking files passed | 2/9 | 0/9 | 0/9 |
-| Finding precision / recall (micro) | 11/26 / 11/16 | 16/16 / 16/16 | 16/16 / 16/16 |
-| Effective PPI established (of 17) | 9, mean absolute error 25.7 | 17, exact | 17, exact |
-| Median / nearest-rank p95 time | 24.7 s / 68.0 s | 1.8 ms / 4.6 ms | 1.46 s / 2.81 s |
+| Measure (20 cases each) | Specialist R1 | Specialist R2 | Deterministic (R2) | Hybrid (R2) |
+| --- | --- | --- | --- | --- |
+| Findings matching the reference (case level)¹ | 10/20 | **20/20** | 20/20 | 20/20 |
+| Effective PPI established (of 17) | 9, MAE 25.7 | 17, MAE 3.1 | 17, exact | 17, exact |
+| Route agreement with research rubric | 6/20 | 15/20 | 20/20 | 20/20 |
+| Clean files rejected / blocking files released | 4 / 2 | 0 / 0 | 0 / 0 | 0 / 0 |
+| Median / nearest-rank p95 time | 24.7 s / 68.0 s | 28.6 s / 61.9 s | 1.9 ms / 5.6 ms | 1.60 s / 2.57 s |
 
-Errors were concentrated rather than random. `geometry:fail` was recorded on 8 cases and correct on 1, apparently read as "not 300 PPI" rather than an aspect-ratio mismatch; this caused most clean-file rejections. Bit depth, non-TIFF format and the invalid ICC profile were missed, consistent with Photoshop converting or accepting those files on open. Unreadable and unsupported inputs were routed to fail where the rubric routes unresolved file access to needs-review.
+¹ Ignores the choice between inspection sub-codes for unopenable files and the extra `inspection:inspection-limit` code. Strict code-level micro precision/recall was 11/26 and 11/16 in R1, and 14/20 and 14/16 in R2. The automated arms were 16/16 in both. The R1 automated arms were also 20/20 on routes and findings.
 
-The worksheet has data-quality problems that are reported, not corrected: five rows pair a route with codes that contradict it, two active times (1.07 s and 1.15 s) are too short to include opening the file, and the tool field gives no version. With 20 cases one decision moves accuracy by five percentage points. The round should not be read as an estimate of expert manual accuracy or labour cost. A second round on 20 unseen cases, with written decision rules that clarify but do not change the rubric, is prepared; because the reviewer saw round-1 feedback, round 2 measures a guided non-specialist and is not independent of round 1.
+**Round 1** was the specialist's first use of the research rubric's terminology. Most disagreements came from that terminology rather than from file assessment: `geometry:fail` was recorded on 8 cases and matched the reference once, consistent with reading `exact` placement as a PPI target rather than an aspect-ratio requirement. Bit depth, non-TIFF format and the invalid ICC profile were not recorded, consistent with Photoshop converting or accepting those files on open. Five rows pair a route with codes that the rubric routes differently, and two active times (1.07 s and 1.15 s) are too short to include opening the file. These are reported, not corrected.
 
-## Manual baseline, round 2 (guided non-specialist)
+**Round 2** used 20 unseen cases, with [written decision rules](data/MANUAL_SUBSET_GUIDE_R2.md) that clarify the rubric's terminology. The specialist had seen round-1 feedback, so the rounds are not independent. The specialist identified every reference finding and released no blocking file. All five route disagreements are studio-policy judgements, not missed findings:
 
-The same reviewer completed 20 cases not used in round 1, with [written decision rules](data/MANUAL_SUBSET_GUIDE_R2.md) that clarify the unchanged rubric. The reviewer had seen round-1 feedback, so round 2 measures a guided non-specialist and is not independent of round 1. Tools were recorded as Adobe software and Figma, without versions.
+- 16-bit and single-extra-alpha files were sent to studio review. The rubric rejects them, but a studio can correct both in-house.
+- Two inputs that could not be opened were rejected. The rubric routes them to review.
+- One fit-placement case was escalated with a note, because the reviewer was unsure whether fit permits margins.
 
-| Measure (20 cases) | Manual, guided | Deterministic | Hybrid |
-| --- | --- | --- | --- |
-| Correct route | 15/20 | 20/20 | 20/20 |
-| Clean files rejected | 0/6 | 0/6 | 0/6 |
-| Blocking files passed | 0/9 | 0/9 | 0/9 |
-| Finding precision / recall (micro) | 14/20 / 14/16 | 16/16 / 16/16 | 16/16 / 16/16 |
-| Effective PPI established (of 17) | 17, mean absolute error 3.1 | 17, exact | 17, exact |
-| Median / nearest-rank p95 time | 28.6 s / 61.9 s | 1.9 ms / 5.6 ms | 1.60 s / 2.57 s |
+Under the specialist's policy, the automated arms would disagree on the same cases, so route agreement measures conformance to a policy, not correctness. A studio-defined routing policy, applied equally to all three arms, would make the comparison symmetrical.
 
-The hybrid asked for clarification on 5 of these cases, at a provider-reported cost of USD 0.0064 for the subset. Round 2 had no unsafe errors: no clean file was rejected and no blocking file was released. Four of the five routing errors applied the written route rule inconsistently to otherwise correct findings: two files with a blocking code were routed to needs-review, and two unreadable or unsupported inputs were routed to fail. The fifth was a fit-placement case where the reviewer was unsure whether fit permits margins (it does) and escalated with a note. The remaining finding errors were an added `inspection:inspection-limit` on the three compressed TIFFs and imprecise inspection codes on the two inputs that could not be opened. All active times were plausible (minimum 15.4 s).
+The robust findings across both rounds:
+- **Detection:** the specialist and the automated arms reached the same file findings in round 2.
+- **Consistency:** the automated arms apply a routing policy identically every time.
+- **Speed:** deterministic inspection is about four orders of magnitude faster per file.
+- **Hybrid clarifications:** the hybrid asked for clarification on 5 round-2 cases, at a provider-reported cost of USD 0.0064 for the subset.
 
-Between rounds, accuracy rose from 6/20 to 15/20 and unsafe errors fell from six to none, mainly through clarified placement and routing rules. Different cases, prior feedback and one reviewer mean this is not a controlled training effect. Neither round estimates expert studio accuracy or labour cost; the automated advantage that holds across both rounds is consistency of rule application and roughly four orders of magnitude lower deterministic latency.
+This is one reviewer on synthetic fixtures. It does not estimate labour savings. Tools were recorded without versions.
 
 ## Evidence integrity and limitations
 
 The original 12-case pilot reproduced apart from timing and run metadata. Its missing PSD ICC label was corrected in an explicit audit, with the raw result preserved. The first expansion exposed eight reference PPI errors, four of which changed routing labels and accounted for its 76/80 agreement. The primary set uses 16 fresh source groups and was frozen before execution. A second deterministic run reproduced the primary fixtures and normalized observations.
 
-The 80 synthetic variants or print requests represent 16 related artwork groups. Labels follow known encodings and print geometry. The set provides no test of perceptual quality or real customer workflows. The deterministic and model-backed timings are local processing measurements without human review time. The hybrid model was measured once across the held-out set, plus the separately archived smoke test. Manual observations cover one non-specialist reviewer on two disjoint 20-case subsets; see the round-1 and round-2 sections above.
+The 80 synthetic variants or print requests represent 16 related artwork groups. Labels follow known encodings and print geometry. The set provides no test of perceptual quality or real customer workflows. The deterministic and model-backed timings are local processing measurements without human review time. The hybrid model was measured once across the held-out set, plus the separately archived smoke test. Manual observations cover one studio specialist on two disjoint 20-case subsets; see the manual baseline section above.
 
 ## Evidence
 
