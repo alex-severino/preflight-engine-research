@@ -34,7 +34,7 @@ The benchmark contains 80 variants or print requests from 16 original procedural
 
 ## Hybrid and manual status
 
-The local live command stopped at credential validation before making a network request. The current machine has no configured local key. The authorized model integration still needs an API key scoped to a billed project with access to `gpt-6-luna`. The hybrid comparison is designed to report objective agreement alongside tool completion, clarifications, actual guidance, token and USD usage estimates and the upstream human-review requirement. It cannot establish incremental value without actual model observations.
+The local live command stopped at credential validation before making a network request. The checkout and shell had no configured local key. A git-ignored `.local/live.env` template is ready for the project's `PREFLIGHT_OPENAI_API_KEY`. Once the key is configured, the run will verify model access, execute a three-case smoke test and project the cost of the full run from provider-reported usage. The full run requires a projected total below USD 5 or separate approval. The hybrid comparison is designed to report objective agreement alongside tool completion, clarifications, actual guidance, token and USD usage estimates and the upstream human-review requirement. It cannot establish incremental value without actual model observations.
 
 The randomized manual packet is ready with 80 artwork files, print requests and a worksheet. It carries no benchmark labels, automated predictions or alias-to-case mapping. The manual worksheet supplies active duration, routing, defects, effective PPI and tools. Timed manual review and later hybrid-escalation time are necessary to measure total human effort.
 
