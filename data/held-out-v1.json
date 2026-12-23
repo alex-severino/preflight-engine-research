@@ -1,0 +1,2442 @@
+{
+  "version": "held-out-v1",
+  "policyVersion": "2026-11-16",
+  "profile": {
+    "source": "https://registry.color.org/rgb-registry/profiles/sRGB2014.icc",
+    "sha256": "384b832de3412066743b52a75ee906b6fb9fb8d9e09e936fc2c43223815c6e0a"
+  },
+  "cases": [
+    {
+      "id": "H001",
+      "sourceGroup": "art-01",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 672,
+        "height": 560,
+        "group": 0
+      },
+      "intent": {
+        "widthMm": 53.339999999999996,
+        "heightMm": 44.45,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H002",
+      "sourceGroup": "art-01",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-fit",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 672,
+        "height": 560,
+        "group": 0
+      },
+      "intent": {
+        "widthMm": 45.883870967741935,
+        "heightMm": 45.883870967741935,
+        "mode": "fit"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 310,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H003",
+      "sourceGroup": "art-01",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "missing-profile",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "missing",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 672,
+        "height": 560,
+        "group": 0
+      },
+      "intent": {
+        "widthMm": 53.339999999999996,
+        "heightMm": 44.45,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "needs-review",
+        "defects": [
+          "icc:warn"
+        ],
+        "ppi": 320,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H004",
+      "sourceGroup": "art-01",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "low-density",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 672,
+        "height": 560,
+        "group": 0
+      },
+      "intent": {
+        "widthMm": 71.11999999999999,
+        "heightMm": 59.266666666666666,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 240,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H005",
+      "sourceGroup": "art-01",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "png-low-density",
+      "fixture": {
+        "format": "png",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 672,
+        "height": 560,
+        "group": 0
+      },
+      "intent": {
+        "widthMm": 68.2752,
+        "heightMm": 56.896,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "format:fail",
+          "resolution:fail"
+        ],
+        "ppi": 250,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H006",
+      "sourceGroup": "art-02",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 585,
+        "height": 819,
+        "group": 1
+      },
+      "intent": {
+        "widthMm": 46.434375,
+        "heightMm": 65.00812499999999,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H007",
+      "sourceGroup": "art-02",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-fill",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 585,
+        "height": 819,
+        "group": 1
+      },
+      "intent": {
+        "widthMm": 67.10516129032257,
+        "heightMm": 67.10516129032257,
+        "mode": "fill"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 310,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H008",
+      "sourceGroup": "art-02",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "alpha-tiff",
+      "fixture": {
+        "format": "tiff",
+        "channels": 4,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 585,
+        "height": 819,
+        "group": 1
+      },
+      "intent": {
+        "widthMm": 46.434375,
+        "heightMm": 65.00812499999999,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "extra-channels:fail"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H009",
+      "sourceGroup": "art-02",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "misleading-600-ppi",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 600,
+        "compression": "none",
+        "width": 585,
+        "height": 819,
+        "group": 1
+      },
+      "intent": {
+        "widthMm": 67.5409090909091,
+        "heightMm": 94.55727272727272,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 220,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H010",
+      "sourceGroup": "art-02",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "missing-profile-low-density",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "missing",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 585,
+        "height": 819,
+        "group": 1
+      },
+      "intent": {
+        "widthMm": 63.229787234042554,
+        "heightMm": 88.52170212765957,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "icc:warn",
+          "resolution:fail"
+        ],
+        "ppi": 235,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H011",
+      "sourceGroup": "art-03",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 854,
+        "height": 610,
+        "group": 2
+      },
+      "intent": {
+        "widthMm": 67.78625,
+        "heightMm": 48.41875,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H012",
+      "sourceGroup": "art-03",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-threshold",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 854,
+        "height": 610,
+        "group": 2
+      },
+      "intent": {
+        "widthMm": 72.30533333333332,
+        "heightMm": 51.64666666666667,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 300,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H013",
+      "sourceGroup": "art-03",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "sixteen-bit",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 16,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 854,
+        "height": 610,
+        "group": 2
+      },
+      "intent": {
+        "widthMm": 67.78625,
+        "heightMm": 48.41875,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "depth:fail"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H014",
+      "sourceGroup": "art-03",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "exact-ratio-mismatch",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 854,
+        "height": 610,
+        "group": 2
+      },
+      "intent": {
+        "widthMm": 67.78625,
+        "heightMm": 50.35549999999999,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "geometry:fail"
+        ],
+        "ppi": null,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H015",
+      "sourceGroup": "art-03",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "alpha-missing-profile",
+      "fixture": {
+        "format": "tiff",
+        "channels": 4,
+        "bits": 8,
+        "profile": "missing",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 854,
+        "height": 610,
+        "group": 2
+      },
+      "intent": {
+        "widthMm": 67.78625,
+        "heightMm": 48.41875,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "extra-channels:fail",
+          "icc:warn"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H016",
+      "sourceGroup": "art-04",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 635,
+        "height": 635,
+        "group": 3
+      },
+      "intent": {
+        "widthMm": 50.403125,
+        "heightMm": 50.403125,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H017",
+      "sourceGroup": "art-04",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-threshold",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 635,
+        "height": 635,
+        "group": 3
+      },
+      "intent": {
+        "widthMm": 53.763333333333335,
+        "heightMm": 53.763333333333335,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 300,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H018",
+      "sourceGroup": "art-04",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "png-export",
+      "fixture": {
+        "format": "png",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 635,
+        "height": 635,
+        "group": 3
+      },
+      "intent": {
+        "widthMm": 50.403125,
+        "heightMm": 50.403125,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "format:fail"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H019",
+      "sourceGroup": "art-04",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "fill-density-failure",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 635,
+        "height": 635,
+        "group": 3
+      },
+      "intent": {
+        "widthMm": 57.60357142857143,
+        "heightMm": 62.21185714285714,
+        "mode": "fill"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 259.25925925925924,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H020",
+      "sourceGroup": "art-04",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "compressed-tiff",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "packbits",
+        "width": 635,
+        "height": 635,
+        "group": 3
+      },
+      "intent": {
+        "widthMm": 50.403125,
+        "heightMm": 50.403125,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "needs-review",
+        "defects": [
+          "compression:warn"
+        ],
+        "ppi": 320,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H021",
+      "sourceGroup": "art-05",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 792,
+        "height": 660,
+        "group": 4
+      },
+      "intent": {
+        "widthMm": 62.864999999999995,
+        "heightMm": 52.3875,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H022",
+      "sourceGroup": "art-05",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-fit",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 792,
+        "height": 660,
+        "group": 4
+      },
+      "intent": {
+        "widthMm": 54.07741935483871,
+        "heightMm": 54.07741935483871,
+        "mode": "fit"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 310,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H023",
+      "sourceGroup": "art-05",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "greyscale-tiff",
+      "fixture": {
+        "format": "tiff",
+        "channels": 1,
+        "bits": 8,
+        "profile": "missing",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 792,
+        "height": 660,
+        "group": 4
+      },
+      "intent": {
+        "widthMm": 62.864999999999995,
+        "heightMm": 52.3875,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "colour:fail",
+          "icc:warn"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H024",
+      "sourceGroup": "art-05",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "low-density",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 792,
+        "height": 660,
+        "group": 4
+      },
+      "intent": {
+        "widthMm": 83.82,
+        "heightMm": 69.85,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 240,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H025",
+      "sourceGroup": "art-05",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "png-low-density",
+      "fixture": {
+        "format": "png",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 792,
+        "height": 660,
+        "group": 4
+      },
+      "intent": {
+        "widthMm": 80.46719999999999,
+        "heightMm": 67.056,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "format:fail",
+          "resolution:fail"
+        ],
+        "ppi": 250,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H026",
+      "sourceGroup": "art-06",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 685,
+        "height": 959,
+        "group": 5
+      },
+      "intent": {
+        "widthMm": 54.371875,
+        "heightMm": 76.12062499999999,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H027",
+      "sourceGroup": "art-06",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-fill",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 685,
+        "height": 959,
+        "group": 5
+      },
+      "intent": {
+        "widthMm": 78.57612903225807,
+        "heightMm": 78.57612903225807,
+        "mode": "fill"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 310,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H028",
+      "sourceGroup": "art-06",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "invalid-profile",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "invalid",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 685,
+        "height": 959,
+        "group": 5
+      },
+      "intent": {
+        "widthMm": 54.371875,
+        "heightMm": 76.12062499999999,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "icc:fail"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H029",
+      "sourceGroup": "art-06",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "misleading-600-ppi",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 600,
+        "compression": "none",
+        "width": 685,
+        "height": 959,
+        "group": 5
+      },
+      "intent": {
+        "widthMm": 79.08636363636364,
+        "heightMm": 110.72090909090909,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 220,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H030",
+      "sourceGroup": "art-06",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "missing-profile-low-density",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "missing",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 685,
+        "height": 959,
+        "group": 5
+      },
+      "intent": {
+        "widthMm": 74.03829787234042,
+        "heightMm": 103.65361702127659,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "icc:warn",
+          "resolution:fail"
+        ],
+        "ppi": 235,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H031",
+      "sourceGroup": "art-07",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 994,
+        "height": 710,
+        "group": 6
+      },
+      "intent": {
+        "widthMm": 78.89874999999999,
+        "heightMm": 56.35625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H032",
+      "sourceGroup": "art-07",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-threshold",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 994,
+        "height": 710,
+        "group": 6
+      },
+      "intent": {
+        "widthMm": 84.15866666666666,
+        "heightMm": 60.11333333333334,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 300,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H033",
+      "sourceGroup": "art-07",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "truncated-tiff",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 994,
+        "height": 710,
+        "group": 6,
+        "truncated": true
+      },
+      "intent": {
+        "widthMm": 78.89874999999999,
+        "heightMm": 56.35625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "needs-review",
+        "defects": [
+          "inspection:invalid-file"
+        ],
+        "ppi": null,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H034",
+      "sourceGroup": "art-07",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "exact-ratio-mismatch",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 994,
+        "height": 710,
+        "group": 6
+      },
+      "intent": {
+        "widthMm": 78.89874999999999,
+        "heightMm": 58.61049999999999,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "geometry:fail"
+        ],
+        "ppi": null,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H035",
+      "sourceGroup": "art-07",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "alpha-missing-profile",
+      "fixture": {
+        "format": "tiff",
+        "channels": 4,
+        "bits": 8,
+        "profile": "missing",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 994,
+        "height": 710,
+        "group": 6
+      },
+      "intent": {
+        "widthMm": 78.89874999999999,
+        "heightMm": 56.35625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "extra-channels:fail",
+          "icc:warn"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H036",
+      "sourceGroup": "art-08",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 735,
+        "height": 735,
+        "group": 7
+      },
+      "intent": {
+        "widthMm": 58.340625,
+        "heightMm": 58.340625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H037",
+      "sourceGroup": "art-08",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-threshold",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 735,
+        "height": 735,
+        "group": 7
+      },
+      "intent": {
+        "widthMm": 62.23,
+        "heightMm": 62.23,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 300,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H038",
+      "sourceGroup": "art-08",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "unsupported-ppm",
+      "fixture": {
+        "format": "ppm",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 735,
+        "height": 735,
+        "group": 7
+      },
+      "intent": {
+        "widthMm": 58.340625,
+        "heightMm": 58.340625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "needs-review",
+        "defects": [
+          "inspection:unsupported-format"
+        ],
+        "ppi": null,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H039",
+      "sourceGroup": "art-08",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "fill-density-failure",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 735,
+        "height": 735,
+        "group": 7
+      },
+      "intent": {
+        "widthMm": 66.675,
+        "heightMm": 72.009,
+        "mode": "fill"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 259.25925925925924,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H040",
+      "sourceGroup": "art-08",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "compressed-tiff",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "packbits",
+        "width": 735,
+        "height": 735,
+        "group": 7
+      },
+      "intent": {
+        "widthMm": 58.340625,
+        "heightMm": 58.340625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "needs-review",
+        "defects": [
+          "compression:warn"
+        ],
+        "ppi": 320,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H041",
+      "sourceGroup": "art-09",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 912,
+        "height": 760,
+        "group": 8
+      },
+      "intent": {
+        "widthMm": 72.39,
+        "heightMm": 60.325,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H042",
+      "sourceGroup": "art-09",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-fit",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 912,
+        "height": 760,
+        "group": 8
+      },
+      "intent": {
+        "widthMm": 62.270967741935486,
+        "heightMm": 62.270967741935486,
+        "mode": "fit"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 310,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H043",
+      "sourceGroup": "art-09",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "missing-profile",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "missing",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 912,
+        "height": 760,
+        "group": 8
+      },
+      "intent": {
+        "widthMm": 72.39,
+        "heightMm": 60.325,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "needs-review",
+        "defects": [
+          "icc:warn"
+        ],
+        "ppi": 320,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H044",
+      "sourceGroup": "art-09",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "low-density",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 912,
+        "height": 760,
+        "group": 8
+      },
+      "intent": {
+        "widthMm": 96.52,
+        "heightMm": 80.43333333333334,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 240,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H045",
+      "sourceGroup": "art-09",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "png-low-density",
+      "fixture": {
+        "format": "png",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 912,
+        "height": 760,
+        "group": 8
+      },
+      "intent": {
+        "widthMm": 92.6592,
+        "heightMm": 77.216,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "format:fail",
+          "resolution:fail"
+        ],
+        "ppi": 250,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H046",
+      "sourceGroup": "art-10",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 785,
+        "height": 1099,
+        "group": 9
+      },
+      "intent": {
+        "widthMm": 62.309375,
+        "heightMm": 87.233125,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H047",
+      "sourceGroup": "art-10",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-fill",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 785,
+        "height": 1099,
+        "group": 9
+      },
+      "intent": {
+        "widthMm": 90.04709677419355,
+        "heightMm": 90.04709677419355,
+        "mode": "fill"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 310,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H048",
+      "sourceGroup": "art-10",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "alpha-tiff",
+      "fixture": {
+        "format": "tiff",
+        "channels": 4,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 785,
+        "height": 1099,
+        "group": 9
+      },
+      "intent": {
+        "widthMm": 62.309375,
+        "heightMm": 87.233125,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "extra-channels:fail"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H049",
+      "sourceGroup": "art-10",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "misleading-600-ppi",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 600,
+        "compression": "none",
+        "width": 785,
+        "height": 1099,
+        "group": 9
+      },
+      "intent": {
+        "widthMm": 90.63181818181818,
+        "heightMm": 126.88454545454545,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 220,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H050",
+      "sourceGroup": "art-10",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "missing-profile-low-density",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "missing",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 785,
+        "height": 1099,
+        "group": 9
+      },
+      "intent": {
+        "widthMm": 84.8468085106383,
+        "heightMm": 118.78553191489361,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "icc:warn",
+          "resolution:fail"
+        ],
+        "ppi": 235,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H051",
+      "sourceGroup": "art-11",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1134,
+        "height": 810,
+        "group": 10
+      },
+      "intent": {
+        "widthMm": 90.01124999999999,
+        "heightMm": 64.29375,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H052",
+      "sourceGroup": "art-11",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-threshold",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1134,
+        "height": 810,
+        "group": 10
+      },
+      "intent": {
+        "widthMm": 96.012,
+        "heightMm": 68.58,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 300,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H053",
+      "sourceGroup": "art-11",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "sixteen-bit",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 16,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1134,
+        "height": 810,
+        "group": 10
+      },
+      "intent": {
+        "widthMm": 90.01124999999999,
+        "heightMm": 64.29375,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "depth:fail"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H054",
+      "sourceGroup": "art-11",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "exact-ratio-mismatch",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1134,
+        "height": 810,
+        "group": 10
+      },
+      "intent": {
+        "widthMm": 90.01124999999999,
+        "heightMm": 66.8655,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "geometry:fail"
+        ],
+        "ppi": null,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H055",
+      "sourceGroup": "art-11",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "alpha-missing-profile",
+      "fixture": {
+        "format": "tiff",
+        "channels": 4,
+        "bits": 8,
+        "profile": "missing",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1134,
+        "height": 810,
+        "group": 10
+      },
+      "intent": {
+        "widthMm": 90.01124999999999,
+        "heightMm": 64.29375,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "extra-channels:fail",
+          "icc:warn"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H056",
+      "sourceGroup": "art-12",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 835,
+        "height": 835,
+        "group": 11
+      },
+      "intent": {
+        "widthMm": 66.278125,
+        "heightMm": 66.278125,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H057",
+      "sourceGroup": "art-12",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-threshold",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 835,
+        "height": 835,
+        "group": 11
+      },
+      "intent": {
+        "widthMm": 70.69666666666667,
+        "heightMm": 70.69666666666667,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 300,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H058",
+      "sourceGroup": "art-12",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "png-export",
+      "fixture": {
+        "format": "png",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 835,
+        "height": 835,
+        "group": 11
+      },
+      "intent": {
+        "widthMm": 66.278125,
+        "heightMm": 66.278125,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "format:fail"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H059",
+      "sourceGroup": "art-12",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "fill-density-failure",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 835,
+        "height": 835,
+        "group": 11
+      },
+      "intent": {
+        "widthMm": 75.74642857142857,
+        "heightMm": 81.80614285714286,
+        "mode": "fill"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 259.25925925925924,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H060",
+      "sourceGroup": "art-12",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "compressed-tiff",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "packbits",
+        "width": 835,
+        "height": 835,
+        "group": 11
+      },
+      "intent": {
+        "widthMm": 66.278125,
+        "heightMm": 66.278125,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "needs-review",
+        "defects": [
+          "compression:warn"
+        ],
+        "ppi": 320,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H061",
+      "sourceGroup": "art-13",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1032,
+        "height": 860,
+        "group": 12
+      },
+      "intent": {
+        "widthMm": 81.91499999999999,
+        "heightMm": 68.2625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H062",
+      "sourceGroup": "art-13",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-fit",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1032,
+        "height": 860,
+        "group": 12
+      },
+      "intent": {
+        "widthMm": 70.46451612903226,
+        "heightMm": 70.46451612903226,
+        "mode": "fit"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 310,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H063",
+      "sourceGroup": "art-13",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "greyscale-tiff",
+      "fixture": {
+        "format": "tiff",
+        "channels": 1,
+        "bits": 8,
+        "profile": "missing",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1032,
+        "height": 860,
+        "group": 12
+      },
+      "intent": {
+        "widthMm": 81.91499999999999,
+        "heightMm": 68.2625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "colour:fail",
+          "icc:warn"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H064",
+      "sourceGroup": "art-13",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "low-density",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1032,
+        "height": 860,
+        "group": 12
+      },
+      "intent": {
+        "widthMm": 109.22,
+        "heightMm": 91.01666666666667,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 240,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H065",
+      "sourceGroup": "art-13",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "png-low-density",
+      "fixture": {
+        "format": "png",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1032,
+        "height": 860,
+        "group": 12
+      },
+      "intent": {
+        "widthMm": 104.85119999999999,
+        "heightMm": 87.376,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "format:fail",
+          "resolution:fail"
+        ],
+        "ppi": 250,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H066",
+      "sourceGroup": "art-14",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 885,
+        "height": 1239,
+        "group": 13
+      },
+      "intent": {
+        "widthMm": 70.246875,
+        "heightMm": 98.345625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H067",
+      "sourceGroup": "art-14",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-fill",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 885,
+        "height": 1239,
+        "group": 13
+      },
+      "intent": {
+        "widthMm": 101.51806451612903,
+        "heightMm": 101.51806451612903,
+        "mode": "fill"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 310,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H068",
+      "sourceGroup": "art-14",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "invalid-profile",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "invalid",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 885,
+        "height": 1239,
+        "group": 13
+      },
+      "intent": {
+        "widthMm": 70.246875,
+        "heightMm": 98.345625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "icc:fail"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H069",
+      "sourceGroup": "art-14",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "misleading-600-ppi",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 600,
+        "compression": "none",
+        "width": 885,
+        "height": 1239,
+        "group": 13
+      },
+      "intent": {
+        "widthMm": 102.17727272727272,
+        "heightMm": 143.0481818181818,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 220,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H070",
+      "sourceGroup": "art-14",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "missing-profile-low-density",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "missing",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 885,
+        "height": 1239,
+        "group": 13
+      },
+      "intent": {
+        "widthMm": 95.65531914893617,
+        "heightMm": 133.91744680851062,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "icc:warn",
+          "resolution:fail"
+        ],
+        "ppi": 235,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H071",
+      "sourceGroup": "art-15",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1274,
+        "height": 910,
+        "group": 14
+      },
+      "intent": {
+        "widthMm": 101.12375,
+        "heightMm": 72.23125,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H072",
+      "sourceGroup": "art-15",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-threshold",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1274,
+        "height": 910,
+        "group": 14
+      },
+      "intent": {
+        "widthMm": 107.86533333333333,
+        "heightMm": 77.04666666666667,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 300,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H073",
+      "sourceGroup": "art-15",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "truncated-tiff",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1274,
+        "height": 910,
+        "group": 14,
+        "truncated": true
+      },
+      "intent": {
+        "widthMm": 101.12375,
+        "heightMm": 72.23125,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "needs-review",
+        "defects": [
+          "inspection:invalid-file"
+        ],
+        "ppi": null,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H074",
+      "sourceGroup": "art-15",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "exact-ratio-mismatch",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1274,
+        "height": 910,
+        "group": 14
+      },
+      "intent": {
+        "widthMm": 101.12375,
+        "heightMm": 75.12049999999999,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "geometry:fail"
+        ],
+        "ppi": null,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H075",
+      "sourceGroup": "art-15",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "alpha-missing-profile",
+      "fixture": {
+        "format": "tiff",
+        "channels": 4,
+        "bits": 8,
+        "profile": "missing",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 1274,
+        "height": 910,
+        "group": 14
+      },
+      "intent": {
+        "widthMm": 101.12375,
+        "heightMm": 72.23125,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "extra-channels:fail",
+          "icc:warn"
+        ],
+        "ppi": 320,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H076",
+      "sourceGroup": "art-16",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-exact",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 935,
+        "height": 935,
+        "group": 15
+      },
+      "intent": {
+        "widthMm": 74.215625,
+        "heightMm": 74.215625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 320,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H077",
+      "sourceGroup": "art-16",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "clean-threshold",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 935,
+        "height": 935,
+        "group": 15
+      },
+      "intent": {
+        "widthMm": 79.16333333333333,
+        "heightMm": 79.16333333333333,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "pass",
+        "defects": [],
+        "ppi": 300,
+        "severity": "none",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H078",
+      "sourceGroup": "art-16",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "unsupported-ppm",
+      "fixture": {
+        "format": "ppm",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 935,
+        "height": 935,
+        "group": 15
+      },
+      "intent": {
+        "widthMm": 74.215625,
+        "heightMm": 74.215625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "needs-review",
+        "defects": [
+          "inspection:unsupported-format"
+        ],
+        "ppi": null,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H079",
+      "sourceGroup": "art-16",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "fill-density-failure",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "none",
+        "width": 935,
+        "height": 935,
+        "group": 15
+      },
+      "intent": {
+        "widthMm": 84.81785714285714,
+        "heightMm": 91.60328571428572,
+        "mode": "fill"
+      },
+      "reference": {
+        "decision": "fail",
+        "defects": [
+          "resolution:fail"
+        ],
+        "ppi": 259.25925925925924,
+        "severity": "blocking",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    },
+    {
+      "id": "H080",
+      "sourceGroup": "art-16",
+      "provenance": "Original procedural geometric artwork generated in this lab.",
+      "transformation": "compressed-tiff",
+      "fixture": {
+        "format": "tiff",
+        "channels": 3,
+        "bits": 8,
+        "profile": "reference",
+        "embeddedPpi": 300,
+        "compression": "packbits",
+        "width": 935,
+        "height": 935,
+        "group": 15
+      },
+      "intent": {
+        "widthMm": 74.215625,
+        "heightMm": 74.215625,
+        "mode": "exact"
+      },
+      "reference": {
+        "decision": "needs-review",
+        "defects": [
+          "compression:warn"
+        ],
+        "ppi": 320,
+        "severity": "review",
+        "reviewer": "Analytical reference by case design; no independent studio annotation."
+      }
+    }
+  ]
+}

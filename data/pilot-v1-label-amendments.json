@@ -1,0 +1,13 @@
+{
+  "baseCommit": "bb68bfd",
+  "status": "post-run exploratory audit",
+  "changes": [
+    {
+      "id": "psd-export",
+      "originalDefects": ["format:fail"],
+      "correctedDefects": ["format:fail", "icc:warn"],
+      "decision": "fail",
+      "reason": "The synthetic PSD generator receives no ICC image resource."
+    }
+  ]
+}

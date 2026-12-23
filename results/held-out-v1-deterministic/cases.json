@@ -1,0 +1,8382 @@
+[
+  {
+    "id": "H041",
+    "group": "art-09",
+    "fixtureSha256": "6c773c985141b897bd4c54156f4f3fc64718c9c20108cf4ea06b26eba0c25606",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 11.279567999999983,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 72.39,
+          "height": 60.325
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 72.39,
+          "height": 60.325
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H075",
+    "group": "art-15",
+    "fixtureSha256": "72cd8770ff23722a712fa527334c0a565113381ab9308ed77f4446667ced8f36",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "extra-channels:fail",
+        "icc:warn"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "icc:warn",
+        "extra-channels:fail"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 3.1243489999999383,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "fail"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 101.12375,
+          "height": 72.23125
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 101.12375,
+          "height": 72.23125
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H045",
+    "group": "art-09",
+    "fixtureSha256": "4455f42113b12a05d0276bec8ae715292fc26438b3da7747e666a9cf9a2f6deb",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "format:fail",
+        "resolution:fail"
+      ],
+      "ppi": 250,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "format:fail",
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 250
+    },
+    "elapsedMs": 0.7204649999999901,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "fail"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "unknown"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "warn"
+        },
+        {
+          "id": "icc",
+          "state": "unknown"
+        },
+        {
+          "id": "layers",
+          "state": "unknown"
+        },
+        {
+          "id": "paths",
+          "state": "unknown"
+        },
+        {
+          "id": "masks",
+          "state": "unknown"
+        },
+        {
+          "id": "extra-channels",
+          "state": "unknown"
+        },
+        {
+          "id": "compression",
+          "state": "unknown"
+        },
+        {
+          "id": "pages",
+          "state": "unknown"
+        },
+        {
+          "id": "image-data",
+          "state": "warn"
+        },
+        {
+          "id": "diagnostic:header-observations-only",
+          "state": "warn"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 92.6592,
+          "height": 77.216
+        },
+        "ppi": {
+          "x": 250,
+          "y": 250.00000000000003
+        },
+        "effectivePpi": 250,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 92.6592,
+          "height": 77.216
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H014",
+    "group": "art-03",
+    "fixtureSha256": "d89c1d2c78da2692544c93bea91e280a6f9054c85614a451a41987a9aab114fc",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "geometry:fail"
+      ],
+      "ppi": null,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "geometry:fail"
+      ],
+      "decision": "fail",
+      "ppi": null
+    },
+    "elapsedMs": 1.7784789999999475,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 67.78625,
+          "height": 50.35549999999999
+        },
+        "ppi": {
+          "x": 320,
+          "y": 307.69230769230774
+        },
+        "effectivePpi": null,
+        "aspectRatioMatches": false,
+        "imageMm": null,
+        "marginMm": null,
+        "cropMm": null,
+        "meetsResolution": true,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H077",
+    "group": "art-16",
+    "fixtureSha256": "1a1fa1bf40a3c99725949966a82e9152cdcadd328bf8ccfa3f8f10d7035c0cd5",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 300,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 300
+    },
+    "elapsedMs": 2.344110999999998,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 79.16333333333333,
+          "height": 79.16333333333333
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 79.16333333333333,
+          "height": 79.16333333333333
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H070",
+    "group": "art-14",
+    "fixtureSha256": "18d54521bd40370eb6f21bd87019cf2422b4fd67dec3d5aa82968b509017bcbf",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "icc:warn",
+        "resolution:fail"
+      ],
+      "ppi": 235,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "icc:warn",
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 235
+    },
+    "elapsedMs": 2.137662999999975,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 95.65531914893617,
+          "height": 133.91744680851062
+        },
+        "ppi": {
+          "x": 235,
+          "y": 235.00000000000003
+        },
+        "effectivePpi": 235,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 95.65531914893617,
+          "height": 133.91744680851062
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H029",
+    "group": "art-06",
+    "fixtureSha256": "2f8599f4d1335937fdc48e7e83168bd36bd78ecac1f0adf3b1d25e3df5d1a68f",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 220,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 219.99999999999997
+    },
+    "elapsedMs": 1.9926889999999275,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "warn"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 79.08636363636364,
+          "height": 110.72090909090909
+        },
+        "ppi": {
+          "x": 219.99999999999997,
+          "y": 220
+        },
+        "effectivePpi": 219.99999999999997,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 79.08636363636364,
+          "height": 110.72090909090909
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H042",
+    "group": "art-09",
+    "fixtureSha256": "6c773c985141b897bd4c54156f4f3fc64718c9c20108cf4ea06b26eba0c25606",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 310,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 372
+    },
+    "elapsedMs": 2.704815999999937,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "fit",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 62.270967741935486,
+          "height": 62.270967741935486
+        },
+        "ppi": {
+          "x": 372,
+          "y": 310
+        },
+        "effectivePpi": 372,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 62.27096774193548,
+          "height": 51.89247311827957
+        },
+        "marginMm": {
+          "horizontal": 3.552713678800501e-15,
+          "vertical": 5.189247311827959
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H074",
+    "group": "art-15",
+    "fixtureSha256": "62a6361f39769f3b8f74b890d140b0ae584bcc96aa9724d82e491c271b31f175",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "geometry:fail"
+      ],
+      "ppi": null,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "geometry:fail"
+      ],
+      "decision": "fail",
+      "ppi": null
+    },
+    "elapsedMs": 1.2306420000002163,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 101.12375,
+          "height": 75.12049999999999
+        },
+        "ppi": {
+          "x": 320,
+          "y": 307.69230769230774
+        },
+        "effectivePpi": null,
+        "aspectRatioMatches": false,
+        "imageMm": null,
+        "marginMm": null,
+        "cropMm": null,
+        "meetsResolution": true,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H001",
+    "group": "art-01",
+    "fixtureSha256": "c99bc3f02dd726deb5b07e9c678356eb5f239321b98fe373f3b9e170af1d718d",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 0.663682000000108,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 53.339999999999996,
+          "height": 44.45
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 53.339999999999996,
+          "height": 44.45
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H022",
+    "group": "art-05",
+    "fixtureSha256": "f5d0338d23ffce08303517692f0b3eb872c4a32d48b0583e0cfaa9e477ac8339",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 310,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 372
+    },
+    "elapsedMs": 1.106890999999905,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "fit",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 54.07741935483871,
+          "height": 54.07741935483871
+        },
+        "ppi": {
+          "x": 372,
+          "y": 310
+        },
+        "effectivePpi": 372,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 54.07741935483871,
+          "height": 45.064516129032256
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 4.506451612903227
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H067",
+    "group": "art-14",
+    "fixtureSha256": "d7fd79d5cb52247ccdfddb99914e87ecbbf443f25191c17a99e2e77e85b2c1db",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 310,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 221.42857142857144
+    },
+    "elapsedMs": 1.4133480000000418,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "fill",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 101.51806451612903,
+          "height": 101.51806451612903
+        },
+        "ppi": {
+          "x": 221.42857142857144,
+          "y": 310
+        },
+        "effectivePpi": 221.42857142857144,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 101.51806451612903,
+          "height": 142.12529032258064
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 20.303612903225805
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H049",
+    "group": "art-10",
+    "fixtureSha256": "6b49f8c87e7cfe2207af3945727722bb991cc76e236c3d622a18f5946e048dca",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 220,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 220
+    },
+    "elapsedMs": 1.6553049999999985,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "warn"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 90.63181818181818,
+          "height": 126.88454545454545
+        },
+        "ppi": {
+          "x": 220.00000000000003,
+          "y": 220
+        },
+        "effectivePpi": 220,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 90.63181818181818,
+          "height": 126.88454545454545
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H060",
+    "group": "art-12",
+    "fixtureSha256": "d529389e65d7f2aadc943e2d400c17c3abfcba3573ad392ac7995e846d333589",
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "compression:warn"
+      ],
+      "ppi": 320,
+      "severity": "review",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "compression:warn"
+      ],
+      "decision": "needs-review",
+      "ppi": 320
+    },
+    "elapsedMs": 1.4578089999999975,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "warn"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "warn"
+        },
+        {
+          "id": "diagnostic:compressed-data-unverified",
+          "state": "warn"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 66.278125,
+          "height": 66.278125
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 66.278125,
+          "height": 66.278125
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H016",
+    "group": "art-04",
+    "fixtureSha256": "199d5f1cba05321de1cf932d4626ac4f4eb7e48bd147e21eb4124740e374c7bc",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 0.7771070000001146,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 50.403125,
+          "height": 50.403125
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 50.403125,
+          "height": 50.403125
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H002",
+    "group": "art-01",
+    "fixtureSha256": "c99bc3f02dd726deb5b07e9c678356eb5f239321b98fe373f3b9e170af1d718d",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 310,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 372
+    },
+    "elapsedMs": 0.801823000000013,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "fit",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 45.883870967741935,
+          "height": 45.883870967741935
+        },
+        "ppi": {
+          "x": 372,
+          "y": 310
+        },
+        "effectivePpi": 372,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 45.883870967741935,
+          "height": 38.236559139784944
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 3.823655913978495
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H065",
+    "group": "art-13",
+    "fixtureSha256": "b8ca9bc3e98e19e6bed0c445ab698d2c70afdc491e2d3d52905d009769c40697",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "format:fail",
+        "resolution:fail"
+      ],
+      "ppi": 250,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "format:fail",
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 250
+    },
+    "elapsedMs": 0.19758600000000115,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "fail"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "unknown"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "warn"
+        },
+        {
+          "id": "icc",
+          "state": "unknown"
+        },
+        {
+          "id": "layers",
+          "state": "unknown"
+        },
+        {
+          "id": "paths",
+          "state": "unknown"
+        },
+        {
+          "id": "masks",
+          "state": "unknown"
+        },
+        {
+          "id": "extra-channels",
+          "state": "unknown"
+        },
+        {
+          "id": "compression",
+          "state": "unknown"
+        },
+        {
+          "id": "pages",
+          "state": "unknown"
+        },
+        {
+          "id": "image-data",
+          "state": "warn"
+        },
+        {
+          "id": "diagnostic:header-observations-only",
+          "state": "warn"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 104.85119999999999,
+          "height": 87.376
+        },
+        "ppi": {
+          "x": 250,
+          "y": 250
+        },
+        "effectivePpi": 250,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 104.85119999999999,
+          "height": 87.376
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H010",
+    "group": "art-02",
+    "fixtureSha256": "3ef80521483dd15c9bf6a3668f46cd3e01ddf364885aa5c64a6a9a8254f4142c",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "icc:warn",
+        "resolution:fail"
+      ],
+      "ppi": 235,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "icc:warn",
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 235
+    },
+    "elapsedMs": 0.39010000000007494,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 63.229787234042554,
+          "height": 88.52170212765957
+        },
+        "ppi": {
+          "x": 235,
+          "y": 235
+        },
+        "effectivePpi": 235,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 63.229787234042554,
+          "height": 88.52170212765957
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H032",
+    "group": "art-07",
+    "fixtureSha256": "635cef57fae17eb9e465930f77685e904a2a671a95dee549f598780023b0633f",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 300,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 300
+    },
+    "elapsedMs": 0.8625000000001819,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 84.15866666666666,
+          "height": 60.11333333333334
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 84.15866666666666,
+          "height": 60.11333333333334
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H073",
+    "group": "art-15",
+    "fixtureSha256": "18823c2d0e694e2f1e209a36bfcdc89540157bf39ff9bcf4bf398561aa7e53f8",
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "inspection:invalid-file"
+      ],
+      "ppi": null,
+      "severity": "review",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "inspection:invalid-file"
+      ],
+      "decision": "needs-review",
+      "ppi": null
+    },
+    "elapsedMs": 0.44478899999967325,
+    "error": "invalid-file",
+    "evidence": {
+      "checks": [],
+      "print": null
+    }
+  },
+  {
+    "id": "H033",
+    "group": "art-07",
+    "fixtureSha256": "06e86bdfe094e220b25b22c4eab06ca374898893acb323775d8c459dfe992178",
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "inspection:invalid-file"
+      ],
+      "ppi": null,
+      "severity": "review",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "inspection:invalid-file"
+      ],
+      "decision": "needs-review",
+      "ppi": null
+    },
+    "elapsedMs": 0.21147599999994782,
+    "error": "invalid-file",
+    "evidence": {
+      "checks": [],
+      "print": null
+    }
+  },
+  {
+    "id": "H030",
+    "group": "art-06",
+    "fixtureSha256": "acc247cf0ddcfc3bea732b61b7f3571a4951c8e3e0295fa307702ad324497705",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "icc:warn",
+        "resolution:fail"
+      ],
+      "ppi": 235,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "icc:warn",
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 235
+    },
+    "elapsedMs": 0.6253619999997682,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 74.03829787234042,
+          "height": 103.65361702127659
+        },
+        "ppi": {
+          "x": 235,
+          "y": 235
+        },
+        "effectivePpi": 235,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 74.03829787234042,
+          "height": 103.65361702127659
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H037",
+    "group": "art-08",
+    "fixtureSha256": "35f7e92463d61608c0638e7b51136506ac9a5078a28f76427d8333ed74005cf7",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 300,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 300
+    },
+    "elapsedMs": 1.39856299999974,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 62.23,
+          "height": 62.23
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 62.23,
+          "height": 62.23
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H064",
+    "group": "art-13",
+    "fixtureSha256": "654582f90315d6808bc5c9ef8d4ed493c344dfb97ff0cc3a98669366b995d2ef",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 240,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 240
+    },
+    "elapsedMs": 2.2836480000000847,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 109.22,
+          "height": 91.01666666666667
+        },
+        "ppi": {
+          "x": 240,
+          "y": 240
+        },
+        "effectivePpi": 240,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 109.22,
+          "height": 91.01666666666667
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H008",
+    "group": "art-02",
+    "fixtureSha256": "ab2dac5ac35334aa9db5c2997b18d88c336867c7d58ec579061c62694dda7abb",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "extra-channels:fail"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "extra-channels:fail"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 0.8768319999999221,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "fail"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 46.434375,
+          "height": 65.00812499999999
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 46.434375,
+          "height": 65.00812499999999
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H035",
+    "group": "art-07",
+    "fixtureSha256": "797072e24d438994497cde2a8ebb51e1036fbafeb186e303a7fad5a4310aed1d",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "extra-channels:fail",
+        "icc:warn"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "icc:warn",
+        "extra-channels:fail"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 0.8865829999999733,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "fail"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 78.89874999999999,
+          "height": 56.35625
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 78.89874999999999,
+          "height": 56.35625
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H004",
+    "group": "art-01",
+    "fixtureSha256": "c99bc3f02dd726deb5b07e9c678356eb5f239321b98fe373f3b9e170af1d718d",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 240,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 240
+    },
+    "elapsedMs": 0.5777180000000044,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 71.11999999999999,
+          "height": 59.266666666666666
+        },
+        "ppi": {
+          "x": 240.00000000000003,
+          "y": 240
+        },
+        "effectivePpi": 240,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 71.11999999999999,
+          "height": 59.266666666666666
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H027",
+    "group": "art-06",
+    "fixtureSha256": "3f94bd50e4255860c6a29f8bd5d5239c634d1b5cce576448e851f063cf9a0076",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 310,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 221.42857142857142
+    },
+    "elapsedMs": 0.7311760000002323,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "fill",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 78.57612903225807,
+          "height": 78.57612903225807
+        },
+        "ppi": {
+          "x": 221.42857142857142,
+          "y": 310
+        },
+        "effectivePpi": 221.42857142857142,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 78.57612903225807,
+          "height": 110.00658064516129
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 15.715225806451613
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H039",
+    "group": "art-08",
+    "fixtureSha256": "35f7e92463d61608c0638e7b51136506ac9a5078a28f76427d8333ed74005cf7",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 259.25925925925924,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 259.25925925925924
+    },
+    "elapsedMs": 0.6512120000002142,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "fill",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 66.675,
+          "height": 72.009
+        },
+        "ppi": {
+          "x": 280,
+          "y": 259.25925925925924
+        },
+        "effectivePpi": 259.25925925925924,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 72.009,
+          "height": 72.009
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 2.6670000000000016,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H026",
+    "group": "art-06",
+    "fixtureSha256": "3f94bd50e4255860c6a29f8bd5d5239c634d1b5cce576448e851f063cf9a0076",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 0.8366700000001401,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 54.371875,
+          "height": 76.12062499999999
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 54.371875,
+          "height": 76.12062499999999
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H043",
+    "group": "art-09",
+    "fixtureSha256": "db3c6441fafacdd4a44df3031d6432fb63bc1034068642f8a3f4b3d8bb665577",
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "icc:warn"
+      ],
+      "ppi": 320,
+      "severity": "review",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "icc:warn"
+      ],
+      "decision": "needs-review",
+      "ppi": 320
+    },
+    "elapsedMs": 1.280181999999968,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 72.39,
+          "height": 60.325
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 72.39,
+          "height": 60.325
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H024",
+    "group": "art-05",
+    "fixtureSha256": "f5d0338d23ffce08303517692f0b3eb872c4a32d48b0583e0cfaa9e477ac8339",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 240,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 240
+    },
+    "elapsedMs": 1.3628319999997984,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 83.82,
+          "height": 69.85
+        },
+        "ppi": {
+          "x": 240,
+          "y": 240.00000000000003
+        },
+        "effectivePpi": 240,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 83.82,
+          "height": 69.85
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H056",
+    "group": "art-12",
+    "fixtureSha256": "cf559ace7832f90b774095dcca697a3a161d5c94603db43cefa4ccf6b4981d98",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 1.4398820000001251,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 66.278125,
+          "height": 66.278125
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 66.278125,
+          "height": 66.278125
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H062",
+    "group": "art-13",
+    "fixtureSha256": "654582f90315d6808bc5c9ef8d4ed493c344dfb97ff0cc3a98669366b995d2ef",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 310,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 371.99999999999994
+    },
+    "elapsedMs": 0.9709439999996903,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "fit",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 70.46451612903226,
+          "height": 70.46451612903226
+        },
+        "ppi": {
+          "x": 371.99999999999994,
+          "y": 310
+        },
+        "effectivePpi": 371.99999999999994,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 70.46451612903226,
+          "height": 58.72043010752689
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 5.872043010752687
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H071",
+    "group": "art-15",
+    "fixtureSha256": "62a6361f39769f3b8f74b890d140b0ae584bcc96aa9724d82e491c271b31f175",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 2.339166000000205,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 101.12375,
+          "height": 72.23125
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 101.12375,
+          "height": 72.23125
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H055",
+    "group": "art-11",
+    "fixtureSha256": "c76f20e5f769838a87e97a7b4ef305d52b7bb2a92f39ce4ed7d7b1710ab3976c",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "extra-channels:fail",
+        "icc:warn"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "icc:warn",
+        "extra-channels:fail"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 2.003197,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "fail"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 90.01124999999999,
+          "height": 64.29375
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 90.01124999999999,
+          "height": 64.29375
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H017",
+    "group": "art-04",
+    "fixtureSha256": "199d5f1cba05321de1cf932d4626ac4f4eb7e48bd147e21eb4124740e374c7bc",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 300,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 300
+    },
+    "elapsedMs": 1.1848230000000513,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 53.763333333333335,
+          "height": 53.763333333333335
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 53.763333333333335,
+          "height": 53.763333333333335
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H068",
+    "group": "art-14",
+    "fixtureSha256": "f727be104b35027786acd3b73d2f2f9efc405280a70b3316e222b0e5a95c95cc",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "icc:fail"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "icc:fail"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 1.9780659999996715,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "fail"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 70.246875,
+          "height": 98.345625
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 70.246875,
+          "height": 98.345625
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H054",
+    "group": "art-11",
+    "fixtureSha256": "a5429f4d04bd4af2b6bff83875b138d6869e3c70165695c2ef5f2af9bc58c702",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "geometry:fail"
+      ],
+      "ppi": null,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "geometry:fail"
+      ],
+      "decision": "fail",
+      "ppi": null
+    },
+    "elapsedMs": 3.4501720000002933,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 90.01124999999999,
+          "height": 66.8655
+        },
+        "ppi": {
+          "x": 320,
+          "y": 307.6923076923077
+        },
+        "effectivePpi": null,
+        "aspectRatioMatches": false,
+        "imageMm": null,
+        "marginMm": null,
+        "cropMm": null,
+        "meetsResolution": true,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H050",
+    "group": "art-10",
+    "fixtureSha256": "0613e068098b28dd70d556c4c3edad61b0b14c5e2b7622df68f39ceed0736456",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "icc:warn",
+        "resolution:fail"
+      ],
+      "ppi": 235,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "icc:warn",
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 235
+    },
+    "elapsedMs": 0.7445770000003904,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 84.8468085106383,
+          "height": 118.78553191489361
+        },
+        "ppi": {
+          "x": 235,
+          "y": 235
+        },
+        "effectivePpi": 235,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 84.8468085106383,
+          "height": 118.78553191489361
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H038",
+    "group": "art-08",
+    "fixtureSha256": "3fd193f6f7ec2a916fcc9a299bcff99aab643f63d1851c5bc79200f6b9b8b52a",
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "inspection:unsupported-format"
+      ],
+      "ppi": null,
+      "severity": "review",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "inspection:unsupported-format"
+      ],
+      "decision": "needs-review",
+      "ppi": null
+    },
+    "elapsedMs": 0.31258100000013656,
+    "error": "unsupported-format",
+    "evidence": {
+      "checks": [],
+      "print": null
+    }
+  },
+  {
+    "id": "H021",
+    "group": "art-05",
+    "fixtureSha256": "f5d0338d23ffce08303517692f0b3eb872c4a32d48b0583e0cfaa9e477ac8339",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 0.6798859999998967,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 62.864999999999995,
+          "height": 52.3875
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 62.864999999999995,
+          "height": 52.3875
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H066",
+    "group": "art-14",
+    "fixtureSha256": "d7fd79d5cb52247ccdfddb99914e87ecbbf443f25191c17a99e2e77e85b2c1db",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 1.1353079999998954,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 70.246875,
+          "height": 98.345625
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 70.246875,
+          "height": 98.345625
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H034",
+    "group": "art-07",
+    "fixtureSha256": "635cef57fae17eb9e465930f77685e904a2a671a95dee549f598780023b0633f",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "geometry:fail"
+      ],
+      "ppi": null,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "geometry:fail"
+      ],
+      "decision": "fail",
+      "ppi": null
+    },
+    "elapsedMs": 1.4385459999998602,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 78.89874999999999,
+          "height": 58.61049999999999
+        },
+        "ppi": {
+          "x": 320,
+          "y": 307.69230769230774
+        },
+        "effectivePpi": null,
+        "aspectRatioMatches": false,
+        "imageMm": null,
+        "marginMm": null,
+        "cropMm": null,
+        "meetsResolution": true,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H069",
+    "group": "art-14",
+    "fixtureSha256": "956642474cebfa2e3a9408b72ec9abd5166d8bcbb6d14c7992b70561cc237e92",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 220,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 220
+    },
+    "elapsedMs": 1.629997000000003,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "warn"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 102.17727272727272,
+          "height": 143.0481818181818
+        },
+        "ppi": {
+          "x": 220,
+          "y": 220
+        },
+        "effectivePpi": 220,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 102.17727272727272,
+          "height": 143.0481818181818
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H047",
+    "group": "art-10",
+    "fixtureSha256": "a4ca62fdd9a87f7ea6b40ee952150479e620c50f2886a8b177437e5cc306ba3c",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 310,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 221.42857142857142
+    },
+    "elapsedMs": 1.4655860000002576,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "fill",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 90.04709677419355,
+          "height": 90.04709677419355
+        },
+        "ppi": {
+          "x": 221.42857142857142,
+          "y": 310
+        },
+        "effectivePpi": 221.42857142857142,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 90.04709677419355,
+          "height": 126.06593548387097
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 18.009419354838712
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H044",
+    "group": "art-09",
+    "fixtureSha256": "6c773c985141b897bd4c54156f4f3fc64718c9c20108cf4ea06b26eba0c25606",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 240,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 240
+    },
+    "elapsedMs": 3.180825999999797,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 96.52,
+          "height": 80.43333333333334
+        },
+        "ppi": {
+          "x": 240,
+          "y": 240
+        },
+        "effectivePpi": 240,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 96.52,
+          "height": 80.43333333333334
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H048",
+    "group": "art-10",
+    "fixtureSha256": "ee4c121ec67c382c6d58abcd706aedc6fbc711f09d560f3a595aea04f0eb5df9",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "extra-channels:fail"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "extra-channels:fail"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 2.7108739999994214,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "fail"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 62.309375,
+          "height": 87.233125
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 62.309375,
+          "height": 87.233125
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H015",
+    "group": "art-03",
+    "fixtureSha256": "2bf2a012aa137c4b68faa1e4c1fff085dfa881261b15e2f0d32d9d3b5990697f",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "extra-channels:fail",
+        "icc:warn"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "icc:warn",
+        "extra-channels:fail"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 1.9427649999997811,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "fail"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 67.78625,
+          "height": 48.41875
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 67.78625,
+          "height": 48.41875
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H072",
+    "group": "art-15",
+    "fixtureSha256": "62a6361f39769f3b8f74b890d140b0ae584bcc96aa9724d82e491c271b31f175",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 300,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 300
+    },
+    "elapsedMs": 2.7318230000000767,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 107.86533333333333,
+          "height": 77.04666666666667
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 107.86533333333333,
+          "height": 77.04666666666667
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H009",
+    "group": "art-02",
+    "fixtureSha256": "8ea926abf3c73d21beccb101d5984d9182cf8ba4a5a75fd135c69af4ae9418eb",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 220,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 219.99999999999997
+    },
+    "elapsedMs": 1.5615510000006907,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "warn"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 67.5409090909091,
+          "height": 94.55727272727272
+        },
+        "ppi": {
+          "x": 219.99999999999997,
+          "y": 220
+        },
+        "effectivePpi": 219.99999999999997,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 67.5409090909091,
+          "height": 94.55727272727272
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H007",
+    "group": "art-02",
+    "fixtureSha256": "a382a27ce50e309ca963a1a7fd5fbeac5b4a66208f4961dd08b7b402c92f76a6",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 310,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 221.42857142857147
+    },
+    "elapsedMs": 1.7701109999998152,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "fill",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 67.10516129032257,
+          "height": 67.10516129032257
+        },
+        "ppi": {
+          "x": 221.42857142857147,
+          "y": 310
+        },
+        "effectivePpi": 221.42857142857147,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 67.10516129032257,
+          "height": 93.94722580645158
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 13.421032258064507
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H031",
+    "group": "art-07",
+    "fixtureSha256": "635cef57fae17eb9e465930f77685e904a2a671a95dee549f598780023b0633f",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 2.0759170000001177,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 78.89874999999999,
+          "height": 56.35625
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 78.89874999999999,
+          "height": 56.35625
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H012",
+    "group": "art-03",
+    "fixtureSha256": "d89c1d2c78da2692544c93bea91e280a6f9054c85614a451a41987a9aab114fc",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 300,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 300
+    },
+    "elapsedMs": 2.568677999999636,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 72.30533333333332,
+          "height": 51.64666666666667
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 72.30533333333332,
+          "height": 51.64666666666667
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H061",
+    "group": "art-13",
+    "fixtureSha256": "654582f90315d6808bc5c9ef8d4ed493c344dfb97ff0cc3a98669366b995d2ef",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 1.1706589999994321,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 81.91499999999999,
+          "height": 68.2625
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 81.91499999999999,
+          "height": 68.2625
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H063",
+    "group": "art-13",
+    "fixtureSha256": "87932189dedaa03b03ccf814d63f212ff6b5aba38299c3873e58c6448fb48727",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "colour:fail",
+        "icc:warn"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "colour:fail",
+        "icc:warn"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 1.3129419999995662,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "fail"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 81.91499999999999,
+          "height": 68.2625
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 81.91499999999999,
+          "height": 68.2625
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H003",
+    "group": "art-01",
+    "fixtureSha256": "bb9bd91b2f0fedb0ac1bd20a4d3e771cf2359adfd7657f14bfcef03cdcda2693",
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "icc:warn"
+      ],
+      "ppi": 320,
+      "severity": "review",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "icc:warn"
+      ],
+      "decision": "needs-review",
+      "ppi": 320
+    },
+    "elapsedMs": 1.1174659999996948,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 53.339999999999996,
+          "height": 44.45
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 53.339999999999996,
+          "height": 44.45
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H028",
+    "group": "art-06",
+    "fixtureSha256": "989b7c52bcb9299a957dd2337ed0065254cf0755cf92224b8bfad4cd7f73a727",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "icc:fail"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "icc:fail"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 1.1244209999995292,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "fail"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 54.371875,
+          "height": 76.12062499999999
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 54.371875,
+          "height": 76.12062499999999
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H046",
+    "group": "art-10",
+    "fixtureSha256": "a4ca62fdd9a87f7ea6b40ee952150479e620c50f2886a8b177437e5cc306ba3c",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 2.6692450000000463,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 62.309375,
+          "height": 87.233125
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 62.309375,
+          "height": 87.233125
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H080",
+    "group": "art-16",
+    "fixtureSha256": "3bb50389aec918c85e6b8bc40f4ed46c3a9b704862a4433eee9c23dcd22f30c7",
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "compression:warn"
+      ],
+      "ppi": 320,
+      "severity": "review",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "compression:warn"
+      ],
+      "decision": "needs-review",
+      "ppi": 320
+    },
+    "elapsedMs": 2.0157540000000154,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "warn"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "warn"
+        },
+        {
+          "id": "diagnostic:compressed-data-unverified",
+          "state": "warn"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 74.215625,
+          "height": 74.215625
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 74.215625,
+          "height": 74.215625
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H079",
+    "group": "art-16",
+    "fixtureSha256": "1a1fa1bf40a3c99725949966a82e9152cdcadd328bf8ccfa3f8f10d7035c0cd5",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 259.25925925925924,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 259.25925925925924
+    },
+    "elapsedMs": 1.1151770000005854,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "fill",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 84.81785714285714,
+          "height": 91.60328571428572
+        },
+        "ppi": {
+          "x": 280,
+          "y": 259.25925925925924
+        },
+        "effectivePpi": 259.25925925925924,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 91.60328571428572,
+          "height": 91.60328571428572
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 3.392714285714291,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H005",
+    "group": "art-01",
+    "fixtureSha256": "d9aba15972245dc1ffa9f0108f6b45a84b40ea13aa06328eb27c336c4fcedb5e",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "format:fail",
+        "resolution:fail"
+      ],
+      "ppi": 250,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "format:fail",
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 250
+    },
+    "elapsedMs": 0.1949799999993047,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "fail"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "unknown"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "warn"
+        },
+        {
+          "id": "icc",
+          "state": "unknown"
+        },
+        {
+          "id": "layers",
+          "state": "unknown"
+        },
+        {
+          "id": "paths",
+          "state": "unknown"
+        },
+        {
+          "id": "masks",
+          "state": "unknown"
+        },
+        {
+          "id": "extra-channels",
+          "state": "unknown"
+        },
+        {
+          "id": "compression",
+          "state": "unknown"
+        },
+        {
+          "id": "pages",
+          "state": "unknown"
+        },
+        {
+          "id": "image-data",
+          "state": "warn"
+        },
+        {
+          "id": "diagnostic:header-observations-only",
+          "state": "warn"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 68.2752,
+          "height": 56.896
+        },
+        "ppi": {
+          "x": 250,
+          "y": 250
+        },
+        "effectivePpi": 250,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 68.2752,
+          "height": 56.896
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H057",
+    "group": "art-12",
+    "fixtureSha256": "cf559ace7832f90b774095dcca697a3a161d5c94603db43cefa4ccf6b4981d98",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 300,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 300
+    },
+    "elapsedMs": 2.352802999999767,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 70.69666666666667,
+          "height": 70.69666666666667
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 70.69666666666667,
+          "height": 70.69666666666667
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H076",
+    "group": "art-16",
+    "fixtureSha256": "1a1fa1bf40a3c99725949966a82e9152cdcadd328bf8ccfa3f8f10d7035c0cd5",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 0.831370999999308,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 74.215625,
+          "height": 74.215625
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 74.215625,
+          "height": 74.215625
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H018",
+    "group": "art-04",
+    "fixtureSha256": "030845506bf588a2ea59b0786b74b72e85a189fedc9ec95cb912ed95259163e6",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "format:fail"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "format:fail"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 0.17465600000014092,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "fail"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "unknown"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "warn"
+        },
+        {
+          "id": "icc",
+          "state": "unknown"
+        },
+        {
+          "id": "layers",
+          "state": "unknown"
+        },
+        {
+          "id": "paths",
+          "state": "unknown"
+        },
+        {
+          "id": "masks",
+          "state": "unknown"
+        },
+        {
+          "id": "extra-channels",
+          "state": "unknown"
+        },
+        {
+          "id": "compression",
+          "state": "unknown"
+        },
+        {
+          "id": "pages",
+          "state": "unknown"
+        },
+        {
+          "id": "image-data",
+          "state": "warn"
+        },
+        {
+          "id": "diagnostic:header-observations-only",
+          "state": "warn"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 50.403125,
+          "height": 50.403125
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 50.403125,
+          "height": 50.403125
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H020",
+    "group": "art-04",
+    "fixtureSha256": "f852fc29d6d53e59b3ca93c295e53209398390e91c9840ef8598b8edeb988bda",
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "compression:warn"
+      ],
+      "ppi": 320,
+      "severity": "review",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "compression:warn"
+      ],
+      "decision": "needs-review",
+      "ppi": 320
+    },
+    "elapsedMs": 0.7114639999999781,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "warn"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "warn"
+        },
+        {
+          "id": "diagnostic:compressed-data-unverified",
+          "state": "warn"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 50.403125,
+          "height": 50.403125
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 50.403125,
+          "height": 50.403125
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H051",
+    "group": "art-11",
+    "fixtureSha256": "a5429f4d04bd4af2b6bff83875b138d6869e3c70165695c2ef5f2af9bc58c702",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 1.0045460000001185,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 90.01124999999999,
+          "height": 64.29375
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 90.01124999999999,
+          "height": 64.29375
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H006",
+    "group": "art-02",
+    "fixtureSha256": "a382a27ce50e309ca963a1a7fd5fbeac5b4a66208f4961dd08b7b402c92f76a6",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 1.1822600000004968,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 46.434375,
+          "height": 65.00812499999999
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 46.434375,
+          "height": 65.00812499999999
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H052",
+    "group": "art-11",
+    "fixtureSha256": "a5429f4d04bd4af2b6bff83875b138d6869e3c70165695c2ef5f2af9bc58c702",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 300,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 300
+    },
+    "elapsedMs": 1.7709610000001703,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 96.012,
+          "height": 68.58
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 96.012,
+          "height": 68.58
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H078",
+    "group": "art-16",
+    "fixtureSha256": "567821b78edd4fd64d17fcaad80abb283bce1da1982be255e07588f440d7aeb1",
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "inspection:unsupported-format"
+      ],
+      "ppi": null,
+      "severity": "review",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "inspection:unsupported-format"
+      ],
+      "decision": "needs-review",
+      "ppi": null
+    },
+    "elapsedMs": 1.417978000000403,
+    "error": "unsupported-format",
+    "evidence": {
+      "checks": [],
+      "print": null
+    }
+  },
+  {
+    "id": "H059",
+    "group": "art-12",
+    "fixtureSha256": "cf559ace7832f90b774095dcca697a3a161d5c94603db43cefa4ccf6b4981d98",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 259.25925925925924,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 259.25925925925924
+    },
+    "elapsedMs": 1.8125850000005812,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "fill",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 75.74642857142857,
+          "height": 81.80614285714286
+        },
+        "ppi": {
+          "x": 280,
+          "y": 259.25925925925924
+        },
+        "effectivePpi": 259.25925925925924,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 81.80614285714286,
+          "height": 81.80614285714286
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 3.0298571428571464,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H013",
+    "group": "art-03",
+    "fixtureSha256": "1d05fc58b4274843c2858c6e8d6f8eacbd124ce6ec271a5638a8e2c4fa2a61f7",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "depth:fail"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "depth:fail"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 2.523849999999584,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "fail"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 67.78625,
+          "height": 48.41875
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 67.78625,
+          "height": 48.41875
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H053",
+    "group": "art-11",
+    "fixtureSha256": "4cb0522001fec8011d0058789a4e48f2ddbfd2aabe62eb4973d8dfeeed28f72d",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "depth:fail"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "depth:fail"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 4.2773409999999785,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "fail"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 90.01124999999999,
+          "height": 64.29375
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 90.01124999999999,
+          "height": 64.29375
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H025",
+    "group": "art-05",
+    "fixtureSha256": "2eb3434eefd594aca796cfc6e60cda07d18f94f172cf6e178e542792d5721ac1",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "format:fail",
+        "resolution:fail"
+      ],
+      "ppi": 250,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "format:fail",
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 250
+    },
+    "elapsedMs": 0.21129599999949278,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "fail"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "unknown"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "warn"
+        },
+        {
+          "id": "icc",
+          "state": "unknown"
+        },
+        {
+          "id": "layers",
+          "state": "unknown"
+        },
+        {
+          "id": "paths",
+          "state": "unknown"
+        },
+        {
+          "id": "masks",
+          "state": "unknown"
+        },
+        {
+          "id": "extra-channels",
+          "state": "unknown"
+        },
+        {
+          "id": "compression",
+          "state": "unknown"
+        },
+        {
+          "id": "pages",
+          "state": "unknown"
+        },
+        {
+          "id": "image-data",
+          "state": "warn"
+        },
+        {
+          "id": "diagnostic:header-observations-only",
+          "state": "warn"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 80.46719999999999,
+          "height": 67.056
+        },
+        "ppi": {
+          "x": 250.00000000000003,
+          "y": 250
+        },
+        "effectivePpi": 250,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 80.46719999999999,
+          "height": 67.056
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H036",
+    "group": "art-08",
+    "fixtureSha256": "35f7e92463d61608c0638e7b51136506ac9a5078a28f76427d8333ed74005cf7",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 2.055851000000075,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 58.340625,
+          "height": 58.340625
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 58.340625,
+          "height": 58.340625
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H023",
+    "group": "art-05",
+    "fixtureSha256": "25e13da2e2af3a14df2c4b0cbd1d60341075ef03cd6f7428ce916d861ecb904b",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "colour:fail",
+        "icc:warn"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "colour:fail",
+        "icc:warn"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 0.6398599999993166,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "fail"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 62.864999999999995,
+          "height": 52.3875
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 62.864999999999995,
+          "height": 52.3875
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H040",
+    "group": "art-08",
+    "fixtureSha256": "927e0b874b2e6fc89d5f423df2cc2603e3f51a4046eeeebd41231f94043a1980",
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "compression:warn"
+      ],
+      "ppi": 320,
+      "severity": "review",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "compression:warn"
+      ],
+      "decision": "needs-review",
+      "ppi": 320
+    },
+    "elapsedMs": 1.98294100000021,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "warn"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "warn"
+        },
+        {
+          "id": "diagnostic:compressed-data-unverified",
+          "state": "warn"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 58.340625,
+          "height": 58.340625
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 58.340625,
+          "height": 58.340625
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H058",
+    "group": "art-12",
+    "fixtureSha256": "4de7fe868132cdeb298e3c1b5064be91cbc9534bf87ea2ac282b788ba631ffdd",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "format:fail"
+      ],
+      "ppi": 320,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "format:fail"
+      ],
+      "decision": "fail",
+      "ppi": 320
+    },
+    "elapsedMs": 0.19146699999964767,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "fail"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "unknown"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "warn"
+        },
+        {
+          "id": "icc",
+          "state": "unknown"
+        },
+        {
+          "id": "layers",
+          "state": "unknown"
+        },
+        {
+          "id": "paths",
+          "state": "unknown"
+        },
+        {
+          "id": "masks",
+          "state": "unknown"
+        },
+        {
+          "id": "extra-channels",
+          "state": "unknown"
+        },
+        {
+          "id": "compression",
+          "state": "unknown"
+        },
+        {
+          "id": "pages",
+          "state": "unknown"
+        },
+        {
+          "id": "image-data",
+          "state": "warn"
+        },
+        {
+          "id": "diagnostic:header-observations-only",
+          "state": "warn"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 66.278125,
+          "height": 66.278125
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 66.278125,
+          "height": 66.278125
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  },
+  {
+    "id": "H019",
+    "group": "art-04",
+    "fixtureSha256": "199d5f1cba05321de1cf932d4626ac4f4eb7e48bd147e21eb4124740e374c7bc",
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 259.25925925925924,
+      "severity": "blocking",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [
+        "resolution:fail"
+      ],
+      "decision": "fail",
+      "ppi": 259.25925925925924
+    },
+    "elapsedMs": 0.7404089999999997,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "fill",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 57.60357142857143,
+          "height": 62.21185714285714
+        },
+        "ppi": {
+          "x": 280,
+          "y": 259.25925925925924
+        },
+        "effectivePpi": 259.25925925925924,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 62.21185714285715,
+          "height": 62.21185714285715
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 2.3041428571428604,
+          "vertical": 3.552713678800501e-15
+        },
+        "meetsResolution": false,
+        "compatible": false
+      }
+    }
+  },
+  {
+    "id": "H011",
+    "group": "art-03",
+    "fixtureSha256": "d89c1d2c78da2692544c93bea91e280a6f9054c85614a451a41987a9aab114fc",
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 320,
+      "severity": "none",
+      "reviewer": "Analytical reference by case design; no independent studio annotation."
+    },
+    "observed": {
+      "defects": [],
+      "decision": "pass",
+      "ppi": 320
+    },
+    "elapsedMs": 3.969586000000163,
+    "evidence": {
+      "checks": [
+        {
+          "id": "format",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "state": "unknown"
+        }
+      ],
+      "print": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 67.78625,
+          "height": 48.41875
+        },
+        "ppi": {
+          "x": 320,
+          "y": 320
+        },
+        "effectivePpi": 320,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 67.78625,
+          "height": 48.41875
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      }
+    }
+  }
+]
