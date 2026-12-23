@@ -1,0 +1,363 @@
+{
+  "label": "Fake model · synthetic metadata · real tool execution",
+  "note": "Recorded from the tested loop. No LLM request or artwork upload. Timing omitted for a reproducible example.",
+  "packet": {
+    "version": 1,
+    "consent": true,
+    "facts": {
+      "format": "TIFF",
+      "width": 2400,
+      "height": 3000,
+      "colourMode": "RGB",
+      "bitsPerSample": [
+        8,
+        8,
+        8
+      ],
+      "sampleFormats": [
+        1,
+        1,
+        1
+      ],
+      "samplesPerPixel": 3,
+      "extraSamples": [],
+      "layers": "not-detected",
+      "paths": "not-detected",
+      "masks": "unknown",
+      "pages": 1,
+      "imageData": "unverified",
+      "embeddedPpi": {
+        "x": null,
+        "y": null
+      },
+      "compression": "none",
+      "icc": null,
+      "diagnosticCodes": []
+    },
+    "intent": {
+      "widthMm": 420,
+      "heightMm": 594,
+      "mode": "fill"
+    }
+  },
+  "result": {
+    "status": "complete",
+    "stopReason": null,
+    "provenance": "browser-reported",
+    "requirementsVersion": "2026-11-16",
+    "requiresHumanReview": true,
+    "findings": [
+      {
+        "id": "format",
+        "label": "File format",
+        "value": "TIFF",
+        "state": "pass"
+      },
+      {
+        "id": "colour",
+        "label": "Colour mode",
+        "value": "RGB",
+        "state": "pass"
+      },
+      {
+        "id": "depth",
+        "label": "Bit depth",
+        "value": "8 bits per channel",
+        "state": "pass"
+      },
+      {
+        "id": "sample-format",
+        "label": "Sample type",
+        "value": "Unsigned integer",
+        "state": "pass"
+      },
+      {
+        "id": "embedded-resolution",
+        "label": "Embedded resolution",
+        "value": "Not established; choose a print size below",
+        "state": "warn"
+      },
+      {
+        "id": "icc",
+        "label": "Colour profile",
+        "value": "Not inspected",
+        "state": "unknown"
+      },
+      {
+        "id": "layers",
+        "label": "Layer data",
+        "value": "Not detected in inspected structures",
+        "state": "pass"
+      },
+      {
+        "id": "paths",
+        "label": "Paths",
+        "value": "Not detected in inspected structures",
+        "state": "pass"
+      },
+      {
+        "id": "masks",
+        "label": "Masks",
+        "value": "Not established — studio review",
+        "state": "unknown"
+      },
+      {
+        "id": "extra-channels",
+        "label": "Extra / alpha channels",
+        "value": "No extra samples declared",
+        "state": "pass"
+      },
+      {
+        "id": "compression",
+        "label": "Compression",
+        "value": "None",
+        "state": "pass"
+      },
+      {
+        "id": "pages",
+        "label": "Primary images",
+        "value": "1",
+        "state": "pass"
+      },
+      {
+        "id": "image-data",
+        "label": "Image-data inspection",
+        "value": "Headers only; image contents unverified",
+        "state": "warn"
+      },
+      {
+        "id": "human-review",
+        "label": "Final review",
+        "value": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling.",
+        "state": "unknown"
+      }
+    ],
+    "print": {
+      "mode": "fill",
+      "targetPpi": 300,
+      "targetMm": {
+        "width": 420,
+        "height": 594
+      },
+      "ppi": {
+        "x": 145.14285714285714,
+        "y": 128.2828282828283
+      },
+      "effectivePpi": 128.2828282828283,
+      "aspectRatioMatches": false,
+      "imageMm": {
+        "width": 475.2,
+        "height": 594
+      },
+      "marginMm": {
+        "horizontal": 0,
+        "vertical": 0
+      },
+      "cropMm": {
+        "horizontal": 27.599999999999994,
+        "vertical": 0
+      },
+      "meetsResolution": false,
+      "compatible": false
+    },
+    "recommendations": [
+      {
+        "id": "choose-smaller-size",
+        "text": "Consider a smaller size that meets the pixel requirement; review the tool's dimensions and placement."
+      },
+      {
+        "id": "confirm-profile",
+        "text": "Ask the studio to confirm the embedded colour profile and colour workflow."
+      },
+      {
+        "id": "keep-original",
+        "text": "Keep the original file. Adding pixels does not recover missing detail."
+      },
+      {
+        "id": "studio-review",
+        "text": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling."
+      }
+    ],
+    "questions": [],
+    "evidenceIds": [
+      "observation-1",
+      "observation-2",
+      "observation-3"
+    ],
+    "trace": [
+      {
+        "id": "observation-1",
+        "tool": "calculate_effective_ppi",
+        "args": {},
+        "result": {
+          "available": true,
+          "assessment": {
+            "mode": "fill",
+            "targetPpi": 300,
+            "targetMm": {
+              "width": 420,
+              "height": 594
+            },
+            "ppi": {
+              "x": 145.14285714285714,
+              "y": 128.2828282828283
+            },
+            "effectivePpi": 128.2828282828283,
+            "aspectRatioMatches": false,
+            "imageMm": {
+              "width": 475.2,
+              "height": 594
+            },
+            "marginMm": {
+              "horizontal": 0,
+              "vertical": 0
+            },
+            "cropMm": {
+              "horizontal": 27.599999999999994,
+              "vertical": 0
+            },
+            "meetsResolution": false,
+            "compatible": false
+          }
+        }
+      },
+      {
+        "id": "observation-2",
+        "tool": "identify_export_issues",
+        "args": {},
+        "result": {
+          "provenance": "browser-reported",
+          "findings": [
+            {
+              "id": "format",
+              "label": "File format",
+              "value": "TIFF",
+              "state": "pass"
+            },
+            {
+              "id": "colour",
+              "label": "Colour mode",
+              "value": "RGB",
+              "state": "pass"
+            },
+            {
+              "id": "depth",
+              "label": "Bit depth",
+              "value": "8 bits per channel",
+              "state": "pass"
+            },
+            {
+              "id": "sample-format",
+              "label": "Sample type",
+              "value": "Unsigned integer",
+              "state": "pass"
+            },
+            {
+              "id": "embedded-resolution",
+              "label": "Embedded resolution",
+              "value": "Not established; choose a print size below",
+              "state": "warn"
+            },
+            {
+              "id": "icc",
+              "label": "Colour profile",
+              "value": "Not inspected",
+              "state": "unknown"
+            },
+            {
+              "id": "layers",
+              "label": "Layer data",
+              "value": "Not detected in inspected structures",
+              "state": "pass"
+            },
+            {
+              "id": "paths",
+              "label": "Paths",
+              "value": "Not detected in inspected structures",
+              "state": "pass"
+            },
+            {
+              "id": "masks",
+              "label": "Masks",
+              "value": "Not established — studio review",
+              "state": "unknown"
+            },
+            {
+              "id": "extra-channels",
+              "label": "Extra / alpha channels",
+              "value": "No extra samples declared",
+              "state": "pass"
+            },
+            {
+              "id": "compression",
+              "label": "Compression",
+              "value": "None",
+              "state": "pass"
+            },
+            {
+              "id": "pages",
+              "label": "Primary images",
+              "value": "1",
+              "state": "pass"
+            },
+            {
+              "id": "image-data",
+              "label": "Image-data inspection",
+              "value": "Headers only; image contents unverified",
+              "state": "warn"
+            },
+            {
+              "id": "human-review",
+              "label": "Final review",
+              "value": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling.",
+              "state": "unknown"
+            }
+          ]
+        }
+      },
+      {
+        "id": "observation-3",
+        "tool": "find_compatible_print_sizes",
+        "args": {
+          "mode": "fill",
+          "orientation": "auto"
+        },
+        "result": {
+          "sizes": [
+            {
+              "mode": "fill",
+              "targetPpi": 300,
+              "targetMm": {
+                "width": 148,
+                "height": 210
+              },
+              "ppi": {
+                "x": 411.8918918918919,
+                "y": 362.85714285714283
+              },
+              "effectivePpi": 362.85714285714283,
+              "aspectRatioMatches": false,
+              "imageMm": {
+                "width": 168,
+                "height": 210
+              },
+              "marginMm": {
+                "horizontal": 0,
+                "vertical": 0
+              },
+              "cropMm": {
+                "horizontal": 10,
+                "vertical": 0
+              },
+              "meetsResolution": true,
+              "compatible": true,
+              "id": "A5",
+              "orientation": "portrait"
+            }
+          ],
+          "targetPpi": 300
+        }
+      }
+    ]
+  }
+}

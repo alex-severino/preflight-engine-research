@@ -1,0 +1,110 @@
+{
+  "cases": 12,
+  "matchedDecisions": 12,
+  "confusion": {
+    "pass": {
+      "pass": 2,
+      "fail": 0,
+      "needs-review": 0
+    },
+    "fail": {
+      "pass": 0,
+      "fail": 7,
+      "needs-review": 0
+    },
+    "needs-review": {
+      "pass": 0,
+      "fail": 0,
+      "needs-review": 3
+    }
+  },
+  "escalated": 3,
+  "cleanCases": 2,
+  "cleanFalseRejections": 0,
+  "expectedFailures": 7,
+  "failuresMarkedPass": 0,
+  "perDefect": {
+    "depth:fail": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 11,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "extra-channels:fail": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 11,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "format:fail": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 11,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "geometry:fail": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 11,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "icc:warn": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "tn": 10,
+      "precision": 0.5,
+      "recall": 1,
+      "f1": 0.6666666666666666
+    },
+    "inspection:invalid-file": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 11,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "inspection:unsupported-format": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 11,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "resolution:fail": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 8,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    }
+  },
+  "ppi": {
+    "compared": 9,
+    "missingPpi": 0,
+    "unexpectedPpi": 0,
+    "meanAbsoluteError": 0
+  },
+  "latencyMs": {
+    "median": 0.8595495,
+    "p95NearestRank": 6.494275999999985
+  }
+}

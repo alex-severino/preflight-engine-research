@@ -1,0 +1,1950 @@
+[
+  {
+    "id": "reference-rgb",
+    "group": "rgb-tiff",
+    "fixtureSha256": "913f177030397da18f49a77e71466caa28e3958dc3ecdb068ce8b01d77b24c89",
+    "intent": {
+      "widthMm": 25.4,
+      "heightMm": 20.32,
+      "mode": "exact"
+    },
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 300
+    },
+    "observed": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 300,
+      "findings": [
+        {
+          "id": "format",
+          "label": "File format",
+          "value": "TIFF",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "label": "Colour mode",
+          "value": "RGB",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "label": "Bit depth",
+          "value": "8 bits per channel",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "label": "Sample type",
+          "value": "Unsigned integer",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "label": "Embedded resolution",
+          "value": "300 × 300 PPI — metadata only",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "label": "Colour profile",
+          "value": "Reference sRGB profile identified",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "label": "Layer data",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "label": "Paths",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "label": "Masks",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "label": "Extra / alpha channels",
+          "value": "No extra samples declared",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "label": "Compression",
+          "value": "None",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "label": "Primary images",
+          "value": "1",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "label": "Image-data inspection",
+          "value": "Uncompressed byte ranges checked; pixels not decoded",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "label": "Final review",
+          "value": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling.",
+          "state": "unknown"
+        }
+      ],
+      "assessment": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 25.4,
+          "height": 20.32
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 25.4,
+          "height": 20.32
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      },
+      "metadata": {
+        "format": "TIFF",
+        "width": 300,
+        "height": 240,
+        "storedWidth": 300,
+        "storedHeight": 240,
+        "orientation": 1,
+        "colourMode": "RGB",
+        "bitsPerSample": [
+          8,
+          8,
+          8
+        ],
+        "sampleFormats": [
+          1,
+          1,
+          1
+        ],
+        "samplesPerPixel": 3,
+        "extraSamples": [],
+        "compression": {
+          "code": 1,
+          "label": "None",
+          "kind": "none"
+        },
+        "embeddedPpi": {
+          "x": 300,
+          "y": 300,
+          "unit": "inch"
+        },
+        "icc": {
+          "status": "identified",
+          "description": "sRGB2014",
+          "version": 2,
+          "colourSpace": "RGB",
+          "profileClass": "mntr",
+          "pcs": "XYZ",
+          "sha256": "384b832de3412066743b52a75ee906b6fb9fb8d9e09e936fc2c43223815c6e0a",
+          "family": "srgb",
+          "acceptable": true,
+          "validation": "reference-match",
+          "message": null
+        },
+        "layers": "not-detected",
+        "layerCount": null,
+        "paths": "not-detected",
+        "masks": "not-detected",
+        "pages": 1,
+        "imageData": "uncompressed-ranges-checked",
+        "diagnostics": []
+      }
+    },
+    "elapsedMs": 6.494275999999985
+  },
+  {
+    "id": "low-density",
+    "group": "rgb-tiff",
+    "fixtureSha256": "913f177030397da18f49a77e71466caa28e3958dc3ecdb068ce8b01d77b24c89",
+    "intent": {
+      "widthMm": 50.8,
+      "heightMm": 40.64,
+      "mode": "exact"
+    },
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 150
+    },
+    "observed": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 150,
+      "findings": [
+        {
+          "id": "format",
+          "label": "File format",
+          "value": "TIFF",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "label": "Colour mode",
+          "value": "RGB",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "label": "Bit depth",
+          "value": "8 bits per channel",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "label": "Sample type",
+          "value": "Unsigned integer",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "label": "Embedded resolution",
+          "value": "300 × 300 PPI — metadata only",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "label": "Colour profile",
+          "value": "Reference sRGB profile identified",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "label": "Layer data",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "label": "Paths",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "label": "Masks",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "label": "Extra / alpha channels",
+          "value": "No extra samples declared",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "label": "Compression",
+          "value": "None",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "label": "Primary images",
+          "value": "1",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "label": "Image-data inspection",
+          "value": "Uncompressed byte ranges checked; pixels not decoded",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "label": "Final review",
+          "value": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling.",
+          "state": "unknown"
+        }
+      ],
+      "assessment": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 50.8,
+          "height": 40.64
+        },
+        "ppi": {
+          "x": 150,
+          "y": 150
+        },
+        "effectivePpi": 150,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 50.8,
+          "height": 40.64
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      },
+      "metadata": {
+        "format": "TIFF",
+        "width": 300,
+        "height": 240,
+        "storedWidth": 300,
+        "storedHeight": 240,
+        "orientation": 1,
+        "colourMode": "RGB",
+        "bitsPerSample": [
+          8,
+          8,
+          8
+        ],
+        "sampleFormats": [
+          1,
+          1,
+          1
+        ],
+        "samplesPerPixel": 3,
+        "extraSamples": [],
+        "compression": {
+          "code": 1,
+          "label": "None",
+          "kind": "none"
+        },
+        "embeddedPpi": {
+          "x": 300,
+          "y": 300,
+          "unit": "inch"
+        },
+        "icc": {
+          "status": "identified",
+          "description": "sRGB2014",
+          "version": 2,
+          "colourSpace": "RGB",
+          "profileClass": "mntr",
+          "pcs": "XYZ",
+          "sha256": "384b832de3412066743b52a75ee906b6fb9fb8d9e09e936fc2c43223815c6e0a",
+          "family": "srgb",
+          "acceptable": true,
+          "validation": "reference-match",
+          "message": null
+        },
+        "layers": "not-detected",
+        "layerCount": null,
+        "paths": "not-detected",
+        "masks": "not-detected",
+        "pages": 1,
+        "imageData": "uncompressed-ranges-checked",
+        "diagnostics": []
+      }
+    },
+    "elapsedMs": 1.0061060000000168
+  },
+  {
+    "id": "high-embedded-density",
+    "group": "rgb-tiff",
+    "fixtureSha256": "439518bd22298cc13fc876d28222720a002863d51e85a6b62a83121156026b7e",
+    "intent": {
+      "widthMm": 50.8,
+      "heightMm": 40.64,
+      "mode": "exact"
+    },
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 150
+    },
+    "observed": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 150,
+      "findings": [
+        {
+          "id": "format",
+          "label": "File format",
+          "value": "TIFF",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "label": "Colour mode",
+          "value": "RGB",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "label": "Bit depth",
+          "value": "8 bits per channel",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "label": "Sample type",
+          "value": "Unsigned integer",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "label": "Embedded resolution",
+          "value": "600 × 600 PPI — metadata only",
+          "state": "warn"
+        },
+        {
+          "id": "icc",
+          "label": "Colour profile",
+          "value": "Reference sRGB profile identified",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "label": "Layer data",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "label": "Paths",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "label": "Masks",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "label": "Extra / alpha channels",
+          "value": "No extra samples declared",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "label": "Compression",
+          "value": "None",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "label": "Primary images",
+          "value": "1",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "label": "Image-data inspection",
+          "value": "Uncompressed byte ranges checked; pixels not decoded",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "label": "Final review",
+          "value": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling.",
+          "state": "unknown"
+        }
+      ],
+      "assessment": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 50.8,
+          "height": 40.64
+        },
+        "ppi": {
+          "x": 150,
+          "y": 150
+        },
+        "effectivePpi": 150,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 50.8,
+          "height": 40.64
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      },
+      "metadata": {
+        "format": "TIFF",
+        "width": 300,
+        "height": 240,
+        "storedWidth": 300,
+        "storedHeight": 240,
+        "orientation": 1,
+        "colourMode": "RGB",
+        "bitsPerSample": [
+          8,
+          8,
+          8
+        ],
+        "sampleFormats": [
+          1,
+          1,
+          1
+        ],
+        "samplesPerPixel": 3,
+        "extraSamples": [],
+        "compression": {
+          "code": 1,
+          "label": "None",
+          "kind": "none"
+        },
+        "embeddedPpi": {
+          "x": 600,
+          "y": 600,
+          "unit": "inch"
+        },
+        "icc": {
+          "status": "identified",
+          "description": "sRGB2014",
+          "version": 2,
+          "colourSpace": "RGB",
+          "profileClass": "mntr",
+          "pcs": "XYZ",
+          "sha256": "384b832de3412066743b52a75ee906b6fb9fb8d9e09e936fc2c43223815c6e0a",
+          "family": "srgb",
+          "acceptable": true,
+          "validation": "reference-match",
+          "message": null
+        },
+        "layers": "not-detected",
+        "layerCount": null,
+        "paths": "not-detected",
+        "masks": "not-detected",
+        "pages": 1,
+        "imageData": "uncompressed-ranges-checked",
+        "diagnostics": []
+      }
+    },
+    "elapsedMs": 1.215184999999991
+  },
+  {
+    "id": "wrong-exact-ratio",
+    "group": "rgb-tiff",
+    "fixtureSha256": "913f177030397da18f49a77e71466caa28e3958dc3ecdb068ce8b01d77b24c89",
+    "intent": {
+      "widthMm": 25.4,
+      "heightMm": 25.4,
+      "mode": "exact"
+    },
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "geometry:fail",
+        "resolution:fail"
+      ],
+      "ppi": null
+    },
+    "observed": {
+      "decision": "fail",
+      "defects": [
+        "geometry:fail",
+        "resolution:fail"
+      ],
+      "ppi": null,
+      "findings": [
+        {
+          "id": "format",
+          "label": "File format",
+          "value": "TIFF",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "label": "Colour mode",
+          "value": "RGB",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "label": "Bit depth",
+          "value": "8 bits per channel",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "label": "Sample type",
+          "value": "Unsigned integer",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "label": "Embedded resolution",
+          "value": "300 × 300 PPI — metadata only",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "label": "Colour profile",
+          "value": "Reference sRGB profile identified",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "label": "Layer data",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "label": "Paths",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "label": "Masks",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "label": "Extra / alpha channels",
+          "value": "No extra samples declared",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "label": "Compression",
+          "value": "None",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "label": "Primary images",
+          "value": "1",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "label": "Image-data inspection",
+          "value": "Uncompressed byte ranges checked; pixels not decoded",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "label": "Final review",
+          "value": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling.",
+          "state": "unknown"
+        }
+      ],
+      "assessment": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 25.4,
+          "height": 25.4
+        },
+        "ppi": {
+          "x": 300,
+          "y": 240
+        },
+        "effectivePpi": null,
+        "aspectRatioMatches": false,
+        "imageMm": null,
+        "marginMm": null,
+        "cropMm": null,
+        "meetsResolution": false,
+        "compatible": false
+      },
+      "metadata": {
+        "format": "TIFF",
+        "width": 300,
+        "height": 240,
+        "storedWidth": 300,
+        "storedHeight": 240,
+        "orientation": 1,
+        "colourMode": "RGB",
+        "bitsPerSample": [
+          8,
+          8,
+          8
+        ],
+        "sampleFormats": [
+          1,
+          1,
+          1
+        ],
+        "samplesPerPixel": 3,
+        "extraSamples": [],
+        "compression": {
+          "code": 1,
+          "label": "None",
+          "kind": "none"
+        },
+        "embeddedPpi": {
+          "x": 300,
+          "y": 300,
+          "unit": "inch"
+        },
+        "icc": {
+          "status": "identified",
+          "description": "sRGB2014",
+          "version": 2,
+          "colourSpace": "RGB",
+          "profileClass": "mntr",
+          "pcs": "XYZ",
+          "sha256": "384b832de3412066743b52a75ee906b6fb9fb8d9e09e936fc2c43223815c6e0a",
+          "family": "srgb",
+          "acceptable": true,
+          "validation": "reference-match",
+          "message": null
+        },
+        "layers": "not-detected",
+        "layerCount": null,
+        "paths": "not-detected",
+        "masks": "not-detected",
+        "pages": 1,
+        "imageData": "uncompressed-ranges-checked",
+        "diagnostics": []
+      }
+    },
+    "elapsedMs": 0.5340280000000064
+  },
+  {
+    "id": "fit-square",
+    "group": "rgb-tiff",
+    "fixtureSha256": "913f177030397da18f49a77e71466caa28e3958dc3ecdb068ce8b01d77b24c89",
+    "intent": {
+      "widthMm": 25.4,
+      "heightMm": 25.4,
+      "mode": "fit"
+    },
+    "expected": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 300
+    },
+    "observed": {
+      "decision": "pass",
+      "defects": [],
+      "ppi": 300,
+      "findings": [
+        {
+          "id": "format",
+          "label": "File format",
+          "value": "TIFF",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "label": "Colour mode",
+          "value": "RGB",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "label": "Bit depth",
+          "value": "8 bits per channel",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "label": "Sample type",
+          "value": "Unsigned integer",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "label": "Embedded resolution",
+          "value": "300 × 300 PPI — metadata only",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "label": "Colour profile",
+          "value": "Reference sRGB profile identified",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "label": "Layer data",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "label": "Paths",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "label": "Masks",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "label": "Extra / alpha channels",
+          "value": "No extra samples declared",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "label": "Compression",
+          "value": "None",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "label": "Primary images",
+          "value": "1",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "label": "Image-data inspection",
+          "value": "Uncompressed byte ranges checked; pixels not decoded",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "label": "Final review",
+          "value": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling.",
+          "state": "unknown"
+        }
+      ],
+      "assessment": {
+        "mode": "fit",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 25.4,
+          "height": 25.4
+        },
+        "ppi": {
+          "x": 300,
+          "y": 240
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 25.4,
+          "height": 20.32
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 2.539999999999999
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      },
+      "metadata": {
+        "format": "TIFF",
+        "width": 300,
+        "height": 240,
+        "storedWidth": 300,
+        "storedHeight": 240,
+        "orientation": 1,
+        "colourMode": "RGB",
+        "bitsPerSample": [
+          8,
+          8,
+          8
+        ],
+        "sampleFormats": [
+          1,
+          1,
+          1
+        ],
+        "samplesPerPixel": 3,
+        "extraSamples": [],
+        "compression": {
+          "code": 1,
+          "label": "None",
+          "kind": "none"
+        },
+        "embeddedPpi": {
+          "x": 300,
+          "y": 300,
+          "unit": "inch"
+        },
+        "icc": {
+          "status": "identified",
+          "description": "sRGB2014",
+          "version": 2,
+          "colourSpace": "RGB",
+          "profileClass": "mntr",
+          "pcs": "XYZ",
+          "sha256": "384b832de3412066743b52a75ee906b6fb9fb8d9e09e936fc2c43223815c6e0a",
+          "family": "srgb",
+          "acceptable": true,
+          "validation": "reference-match",
+          "message": null
+        },
+        "layers": "not-detected",
+        "layerCount": null,
+        "paths": "not-detected",
+        "masks": "not-detected",
+        "pages": 1,
+        "imageData": "uncompressed-ranges-checked",
+        "diagnostics": []
+      }
+    },
+    "elapsedMs": 0.650338000000005
+  },
+  {
+    "id": "fill-square",
+    "group": "rgb-tiff",
+    "fixtureSha256": "913f177030397da18f49a77e71466caa28e3958dc3ecdb068ce8b01d77b24c89",
+    "intent": {
+      "widthMm": 25.4,
+      "heightMm": 25.4,
+      "mode": "fill"
+    },
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 240
+    },
+    "observed": {
+      "decision": "fail",
+      "defects": [
+        "resolution:fail"
+      ],
+      "ppi": 240,
+      "findings": [
+        {
+          "id": "format",
+          "label": "File format",
+          "value": "TIFF",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "label": "Colour mode",
+          "value": "RGB",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "label": "Bit depth",
+          "value": "8 bits per channel",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "label": "Sample type",
+          "value": "Unsigned integer",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "label": "Embedded resolution",
+          "value": "300 × 300 PPI — metadata only",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "label": "Colour profile",
+          "value": "Reference sRGB profile identified",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "label": "Layer data",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "label": "Paths",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "label": "Masks",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "label": "Extra / alpha channels",
+          "value": "No extra samples declared",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "label": "Compression",
+          "value": "None",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "label": "Primary images",
+          "value": "1",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "label": "Image-data inspection",
+          "value": "Uncompressed byte ranges checked; pixels not decoded",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "label": "Final review",
+          "value": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling.",
+          "state": "unknown"
+        }
+      ],
+      "assessment": {
+        "mode": "fill",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 25.4,
+          "height": 25.4
+        },
+        "ppi": {
+          "x": 300,
+          "y": 240
+        },
+        "effectivePpi": 240,
+        "aspectRatioMatches": false,
+        "imageMm": {
+          "width": 31.75,
+          "height": 25.4
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 3.1750000000000007,
+          "vertical": 0
+        },
+        "meetsResolution": false,
+        "compatible": false
+      },
+      "metadata": {
+        "format": "TIFF",
+        "width": 300,
+        "height": 240,
+        "storedWidth": 300,
+        "storedHeight": 240,
+        "orientation": 1,
+        "colourMode": "RGB",
+        "bitsPerSample": [
+          8,
+          8,
+          8
+        ],
+        "sampleFormats": [
+          1,
+          1,
+          1
+        ],
+        "samplesPerPixel": 3,
+        "extraSamples": [],
+        "compression": {
+          "code": 1,
+          "label": "None",
+          "kind": "none"
+        },
+        "embeddedPpi": {
+          "x": 300,
+          "y": 300,
+          "unit": "inch"
+        },
+        "icc": {
+          "status": "identified",
+          "description": "sRGB2014",
+          "version": 2,
+          "colourSpace": "RGB",
+          "profileClass": "mntr",
+          "pcs": "XYZ",
+          "sha256": "384b832de3412066743b52a75ee906b6fb9fb8d9e09e936fc2c43223815c6e0a",
+          "family": "srgb",
+          "acceptable": true,
+          "validation": "reference-match",
+          "message": null
+        },
+        "layers": "not-detected",
+        "layerCount": null,
+        "paths": "not-detected",
+        "masks": "not-detected",
+        "pages": 1,
+        "imageData": "uncompressed-ranges-checked",
+        "diagnostics": []
+      }
+    },
+    "elapsedMs": 0.7503089999999872
+  },
+  {
+    "id": "sixteen-bit",
+    "group": "rgb-tiff",
+    "fixtureSha256": "0c8d0a5eacf0607176f5c0fd7e5282f78c661dfd0f722d8207dbd95e6ef7df00",
+    "intent": {
+      "widthMm": 25.4,
+      "heightMm": 20.32,
+      "mode": "exact"
+    },
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "depth:fail"
+      ],
+      "ppi": 300
+    },
+    "observed": {
+      "decision": "fail",
+      "defects": [
+        "depth:fail"
+      ],
+      "ppi": 300,
+      "findings": [
+        {
+          "id": "format",
+          "label": "File format",
+          "value": "TIFF",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "label": "Colour mode",
+          "value": "RGB",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "label": "Bit depth",
+          "value": "16 bits per channel",
+          "state": "fail"
+        },
+        {
+          "id": "sample-format",
+          "label": "Sample type",
+          "value": "Unsigned integer",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "label": "Embedded resolution",
+          "value": "300 × 300 PPI — metadata only",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "label": "Colour profile",
+          "value": "Reference sRGB profile identified",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "label": "Layer data",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "label": "Paths",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "label": "Masks",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "label": "Extra / alpha channels",
+          "value": "No extra samples declared",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "label": "Compression",
+          "value": "None",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "label": "Primary images",
+          "value": "1",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "label": "Image-data inspection",
+          "value": "Uncompressed byte ranges checked; pixels not decoded",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "label": "Final review",
+          "value": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling.",
+          "state": "unknown"
+        }
+      ],
+      "assessment": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 25.4,
+          "height": 20.32
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 25.4,
+          "height": 20.32
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      },
+      "metadata": {
+        "format": "TIFF",
+        "width": 300,
+        "height": 240,
+        "storedWidth": 300,
+        "storedHeight": 240,
+        "orientation": 1,
+        "colourMode": "RGB",
+        "bitsPerSample": [
+          16,
+          16,
+          16
+        ],
+        "sampleFormats": [
+          1,
+          1,
+          1
+        ],
+        "samplesPerPixel": 3,
+        "extraSamples": [],
+        "compression": {
+          "code": 1,
+          "label": "None",
+          "kind": "none"
+        },
+        "embeddedPpi": {
+          "x": 300,
+          "y": 300,
+          "unit": "inch"
+        },
+        "icc": {
+          "status": "identified",
+          "description": "sRGB2014",
+          "version": 2,
+          "colourSpace": "RGB",
+          "profileClass": "mntr",
+          "pcs": "XYZ",
+          "sha256": "384b832de3412066743b52a75ee906b6fb9fb8d9e09e936fc2c43223815c6e0a",
+          "family": "srgb",
+          "acceptable": true,
+          "validation": "reference-match",
+          "message": null
+        },
+        "layers": "not-detected",
+        "layerCount": null,
+        "paths": "not-detected",
+        "masks": "not-detected",
+        "pages": 1,
+        "imageData": "uncompressed-ranges-checked",
+        "diagnostics": []
+      }
+    },
+    "elapsedMs": 0.9748299999999972
+  },
+  {
+    "id": "extra-alpha",
+    "group": "rgb-tiff",
+    "fixtureSha256": "09ced26576ab8e7e694e316c230ecc81cf5d339d3c26b6c57d69cc2bdc2b8d5e",
+    "intent": {
+      "widthMm": 25.4,
+      "heightMm": 20.32,
+      "mode": "exact"
+    },
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "extra-channels:fail"
+      ],
+      "ppi": 300
+    },
+    "observed": {
+      "decision": "fail",
+      "defects": [
+        "extra-channels:fail"
+      ],
+      "ppi": 300,
+      "findings": [
+        {
+          "id": "format",
+          "label": "File format",
+          "value": "TIFF",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "label": "Colour mode",
+          "value": "RGB",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "label": "Bit depth",
+          "value": "8 bits per channel",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "label": "Sample type",
+          "value": "Unsigned integer",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "label": "Embedded resolution",
+          "value": "300 × 300 PPI — metadata only",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "label": "Colour profile",
+          "value": "Reference sRGB profile identified",
+          "state": "pass"
+        },
+        {
+          "id": "layers",
+          "label": "Layer data",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "label": "Paths",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "label": "Masks",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "label": "Extra / alpha channels",
+          "value": "1 extra sample(s) — remove before export",
+          "state": "fail"
+        },
+        {
+          "id": "compression",
+          "label": "Compression",
+          "value": "None",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "label": "Primary images",
+          "value": "1",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "label": "Image-data inspection",
+          "value": "Uncompressed byte ranges checked; pixels not decoded",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "label": "Final review",
+          "value": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling.",
+          "state": "unknown"
+        }
+      ],
+      "assessment": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 25.4,
+          "height": 20.32
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 25.4,
+          "height": 20.32
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      },
+      "metadata": {
+        "format": "TIFF",
+        "width": 300,
+        "height": 240,
+        "storedWidth": 300,
+        "storedHeight": 240,
+        "orientation": 1,
+        "colourMode": "RGB",
+        "bitsPerSample": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "sampleFormats": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "samplesPerPixel": 4,
+        "extraSamples": [
+          2
+        ],
+        "compression": {
+          "code": 1,
+          "label": "None",
+          "kind": "none"
+        },
+        "embeddedPpi": {
+          "x": 300,
+          "y": 300,
+          "unit": "inch"
+        },
+        "icc": {
+          "status": "identified",
+          "description": "sRGB2014",
+          "version": 2,
+          "colourSpace": "RGB",
+          "profileClass": "mntr",
+          "pcs": "XYZ",
+          "sha256": "384b832de3412066743b52a75ee906b6fb9fb8d9e09e936fc2c43223815c6e0a",
+          "family": "srgb",
+          "acceptable": true,
+          "validation": "reference-match",
+          "message": null
+        },
+        "layers": "not-detected",
+        "layerCount": null,
+        "paths": "not-detected",
+        "masks": "not-detected",
+        "pages": 1,
+        "imageData": "uncompressed-ranges-checked",
+        "diagnostics": []
+      }
+    },
+    "elapsedMs": 1.02262300000001
+  },
+  {
+    "id": "missing-icc",
+    "group": "rgb-tiff",
+    "fixtureSha256": "cd81179ff38d7d62962e88bd68930e7dcea6da5bbe4651c9ee6fcf00870be200",
+    "intent": {
+      "widthMm": 25.4,
+      "heightMm": 20.32,
+      "mode": "exact"
+    },
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "icc:warn"
+      ],
+      "ppi": 300
+    },
+    "observed": {
+      "decision": "needs-review",
+      "defects": [
+        "icc:warn"
+      ],
+      "ppi": 300,
+      "findings": [
+        {
+          "id": "format",
+          "label": "File format",
+          "value": "TIFF",
+          "state": "pass"
+        },
+        {
+          "id": "colour",
+          "label": "Colour mode",
+          "value": "RGB",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "label": "Bit depth",
+          "value": "8 bits per channel",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "label": "Sample type",
+          "value": "Unsigned integer",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "label": "Embedded resolution",
+          "value": "300 × 300 PPI — metadata only",
+          "state": "pass"
+        },
+        {
+          "id": "icc",
+          "label": "Colour profile",
+          "value": "None embedded",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "label": "Layer data",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "label": "Paths",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "label": "Masks",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "label": "Extra / alpha channels",
+          "value": "No extra samples declared",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "label": "Compression",
+          "value": "None",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "label": "Primary images",
+          "value": "1",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "label": "Image-data inspection",
+          "value": "Uncompressed byte ranges checked; pixels not decoded",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "label": "Final review",
+          "value": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling.",
+          "state": "unknown"
+        }
+      ],
+      "assessment": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 25.4,
+          "height": 20.32
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 25.4,
+          "height": 20.32
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      },
+      "metadata": {
+        "format": "TIFF",
+        "width": 300,
+        "height": 240,
+        "storedWidth": 300,
+        "storedHeight": 240,
+        "orientation": 1,
+        "colourMode": "RGB",
+        "bitsPerSample": [
+          8,
+          8,
+          8
+        ],
+        "sampleFormats": [
+          1,
+          1,
+          1
+        ],
+        "samplesPerPixel": 3,
+        "extraSamples": [],
+        "compression": {
+          "code": 1,
+          "label": "None",
+          "kind": "none"
+        },
+        "embeddedPpi": {
+          "x": 300,
+          "y": 300,
+          "unit": "inch"
+        },
+        "icc": {
+          "status": "missing",
+          "description": null,
+          "version": null,
+          "colourSpace": null,
+          "profileClass": null,
+          "pcs": null,
+          "sha256": null,
+          "family": null,
+          "acceptable": false,
+          "validation": "none",
+          "message": "No colour profile is embedded."
+        },
+        "layers": "not-detected",
+        "layerCount": null,
+        "paths": "not-detected",
+        "masks": "not-detected",
+        "pages": 1,
+        "imageData": "uncompressed-ranges-checked",
+        "diagnostics": []
+      }
+    },
+    "elapsedMs": 0.27039700000000266
+  },
+  {
+    "id": "psd-export",
+    "group": "psd",
+    "fixtureSha256": "f6c8cedffb1553ae80c82ad1cf10a813fe9183be888eb2697fdf0331f80a89cc",
+    "intent": {
+      "widthMm": 25.4,
+      "heightMm": 20.32,
+      "mode": "exact"
+    },
+    "expected": {
+      "decision": "fail",
+      "defects": [
+        "format:fail"
+      ],
+      "ppi": 300
+    },
+    "observed": {
+      "decision": "fail",
+      "defects": [
+        "format:fail",
+        "icc:warn"
+      ],
+      "ppi": 300,
+      "findings": [
+        {
+          "id": "format",
+          "label": "File format",
+          "value": "PSD — export as TIFF",
+          "state": "fail"
+        },
+        {
+          "id": "colour",
+          "label": "Colour mode",
+          "value": "RGB",
+          "state": "pass"
+        },
+        {
+          "id": "depth",
+          "label": "Bit depth",
+          "value": "8 bits per channel",
+          "state": "pass"
+        },
+        {
+          "id": "sample-format",
+          "label": "Sample type",
+          "value": "Unsigned integer",
+          "state": "pass"
+        },
+        {
+          "id": "embedded-resolution",
+          "label": "Embedded resolution",
+          "value": "Not established; choose a print size below",
+          "state": "warn"
+        },
+        {
+          "id": "icc",
+          "label": "Colour profile",
+          "value": "None embedded",
+          "state": "warn"
+        },
+        {
+          "id": "layers",
+          "label": "Layer data",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "paths",
+          "label": "Paths",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "masks",
+          "label": "Masks",
+          "value": "Not detected in inspected structures",
+          "state": "pass"
+        },
+        {
+          "id": "extra-channels",
+          "label": "Extra / alpha channels",
+          "value": "No extra samples declared",
+          "state": "pass"
+        },
+        {
+          "id": "compression",
+          "label": "Compression",
+          "value": "None",
+          "state": "pass"
+        },
+        {
+          "id": "pages",
+          "label": "Primary images",
+          "value": "1",
+          "state": "pass"
+        },
+        {
+          "id": "image-data",
+          "label": "Image-data inspection",
+          "value": "Uncompressed byte ranges checked; pixels not decoded",
+          "state": "pass"
+        },
+        {
+          "id": "human-review",
+          "label": "Final review",
+          "value": "Studio review is required. Metadata cannot establish sharpness, colour accuracy, original detail, safe-area content or absence of upscaling.",
+          "state": "unknown"
+        }
+      ],
+      "assessment": {
+        "mode": "exact",
+        "targetPpi": 300,
+        "targetMm": {
+          "width": 25.4,
+          "height": 20.32
+        },
+        "ppi": {
+          "x": 300,
+          "y": 300
+        },
+        "effectivePpi": 300,
+        "aspectRatioMatches": true,
+        "imageMm": {
+          "width": 25.4,
+          "height": 20.32
+        },
+        "marginMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "cropMm": {
+          "horizontal": 0,
+          "vertical": 0
+        },
+        "meetsResolution": true,
+        "compatible": true
+      },
+      "metadata": {
+        "format": "PSD",
+        "width": 300,
+        "height": 240,
+        "storedWidth": 300,
+        "storedHeight": 240,
+        "orientation": 1,
+        "colourMode": "RGB",
+        "bitsPerSample": [
+          8,
+          8,
+          8
+        ],
+        "sampleFormats": [
+          1,
+          1,
+          1
+        ],
+        "samplesPerPixel": 3,
+        "extraSamples": [],
+        "compression": {
+          "code": 0,
+          "label": "None",
+          "kind": "none"
+        },
+        "embeddedPpi": {
+          "x": null,
+          "y": null,
+          "unit": "unknown"
+        },
+        "icc": {
+          "status": "missing",
+          "description": null,
+          "version": null,
+          "colourSpace": null,
+          "profileClass": null,
+          "pcs": null,
+          "sha256": null,
+          "family": null,
+          "acceptable": false,
+          "validation": "none",
+          "message": "No colour profile is embedded."
+        },
+        "layers": "not-detected",
+        "layerCount": 0,
+        "paths": "not-detected",
+        "masks": "not-detected",
+        "pages": 1,
+        "imageData": "uncompressed-ranges-checked",
+        "diagnostics": []
+      }
+    },
+    "elapsedMs": 0.9687900000000127
+  },
+  {
+    "id": "truncated-tiff",
+    "group": "rgb-tiff",
+    "fixtureSha256": "495b715d7e1ccb222a6ea4ab987777e4c81756b3dd26423584683eaf8c98a528",
+    "intent": {
+      "widthMm": 25.4,
+      "heightMm": 20.32,
+      "mode": "exact"
+    },
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "inspection:invalid-file"
+      ],
+      "ppi": null
+    },
+    "observed": {
+      "decision": "needs-review",
+      "defects": [
+        "inspection:invalid-file"
+      ],
+      "ppi": null,
+      "error": {
+        "code": "invalid-file",
+        "message": "The file contains an incomplete or invalid metadata range."
+      }
+    },
+    "elapsedMs": 0.33722499999998945
+  },
+  {
+    "id": "unsupported-text",
+    "group": "text",
+    "fixtureSha256": "7a24a2b87418d8df5a5e01c2673b2c98141ccdde31b6acf2d65bd1ca8b9b8439",
+    "intent": {
+      "widthMm": 25.4,
+      "heightMm": 20.32,
+      "mode": "exact"
+    },
+    "expected": {
+      "decision": "needs-review",
+      "defects": [
+        "inspection:unsupported-format"
+      ],
+      "ppi": null
+    },
+    "observed": {
+      "decision": "needs-review",
+      "defects": [
+        "inspection:unsupported-format"
+      ],
+      "ppi": null,
+      "error": {
+        "code": "unsupported-format",
+        "message": "This format is not supported locally. Export a TIFF, contact the studio, or enter pixel dimensions for a size estimate."
+      }
+    },
+    "elapsedMs": 0.04949999999999477
+  }
+]

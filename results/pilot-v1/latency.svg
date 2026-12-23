@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="430" viewBox="0 0 680 430" role="img" aria-labelledby="title desc">
+  <title id="title">Deterministic pilot latency per case</title>
+  <desc id="desc">Milliseconds for one in-memory run per synthetic case. Exact values are also stored in cases.json.</desc>
+  <rect width="680" height="430" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="13" fill="#233139">
+  <text x="20" y="29" font-size="18" font-weight="600">Deterministic pilot latency (ms)</text>
+  <line x1="220" x2="220" y1="53" y2="383" stroke="#afb8bd"/>
+  <text x="204" y="69" text-anchor="end">reference-rgb</text>
+  <rect x="220" y="57" width="352.54641142857054" height="14" rx="2" fill="#1d6f72"/>
+  <text x="580.5464114285705" y="69">6.49</text>
+  <text x="204" y="97" text-anchor="end">low-density</text>
+  <rect x="220" y="85" width="54.617182857143746" height="14" rx="2" fill="#1d6f72"/>
+  <text x="282.61718285714375" y="97">1.01</text>
+  <text x="204" y="125" text-anchor="end">high-embedded-density</text>
+  <rect x="220" y="113" width="65.96718571428522" height="14" rx="2" fill="#1d6f72"/>
+  <text x="293.9671857142852" y="125">1.22</text>
+  <text x="204" y="153" text-anchor="end">wrong-exact-ratio</text>
+  <rect x="220" y="141" width="28.990091428571787" height="14" rx="2" fill="#1d6f72"/>
+  <text x="256.99009142857176" y="153">0.53</text>
+  <text x="204" y="181" text-anchor="end">fit-square</text>
+  <rect x="220" y="169" width="35.30406285714312" height="14" rx="2" fill="#1d6f72"/>
+  <text x="263.3040628571431" y="181">0.65</text>
+  <text x="204" y="209" text-anchor="end">fill-square</text>
+  <rect x="220" y="197" width="40.73105999999933" height="14" rx="2" fill="#1d6f72"/>
+  <text x="268.73105999999933" y="209">0.75</text>
+  <text x="204" y="237" text-anchor="end">sixteen-bit</text>
+  <rect x="220" y="225" width="52.91934285714268" height="14" rx="2" fill="#1d6f72"/>
+  <text x="280.9193428571427" y="237">0.97</text>
+  <text x="204" y="265" text-anchor="end">extra-alpha</text>
+  <rect x="220" y="253" width="55.51382000000052" height="14" rx="2" fill="#1d6f72"/>
+  <text x="283.5138200000005" y="265">1.02</text>
+  <text x="204" y="293" text-anchor="end">missing-icc</text>
+  <rect x="220" y="281" width="14.678694285714442" height="14" rx="2" fill="#1d6f72"/>
+  <text x="242.67869428571444" y="293">0.27</text>
+  <text x="204" y="321" text-anchor="end">psd-export</text>
+  <rect x="220" y="309" width="52.59145714285785" height="14" rx="2" fill="#1d6f72"/>
+  <text x="280.59145714285785" y="321">0.97</text>
+  <text x="204" y="349" text-anchor="end">truncated-tiff</text>
+  <rect x="220" y="337" width="18.30649999999943" height="14" rx="2" fill="#1d6f72"/>
+  <text x="246.30649999999943" y="349">0.34</text>
+  <text x="204" y="377" text-anchor="end">unsupported-text</text>
+  <rect x="220" y="365" width="2.687142857142561" height="14" rx="2" fill="#1d6f72"/>
+  <text x="230.68714285714256" y="377">0.05</text>
+  </g>
+</svg>

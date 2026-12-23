@@ -1,0 +1,10 @@
+{
+  "name": "preflight-engine-research",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "pilot": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/run-pilot.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
