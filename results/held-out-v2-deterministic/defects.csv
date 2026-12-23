@@ -1,0 +1,12 @@
+defect,tp,fp,fn,tn,precision,recall,f1
+colour:fail,2,0,0,78,1,1,1
+compression:warn,4,0,0,76,1,1,1
+depth:fail,2,0,0,78,1,1,1
+extra-channels:fail,6,0,0,74,1,1,1
+format:fail,6,0,0,74,1,1,1
+geometry:fail,4,0,0,76,1,1,1
+icc:fail,2,0,0,78,1,1,1
+icc:warn,12,0,0,68,1,1,1
+inspection:invalid-file,2,0,0,78,1,1,1
+inspection:unsupported-format,2,0,0,78,1,1,1
+resolution:fail,20,0,0,60,1,1,1
