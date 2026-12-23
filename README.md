@@ -1,6 +1,20 @@
-# Preflight Engine Research
+# Preflight Evaluation Lab
 
-An offline research lab that exercises the existing Giclée Club print preflight engine. The first pilot measures how well its metadata checks and print geometry agree with reference labels on synthetic files.
+Can an automated preflight engine route fine-art print files as reliably as a studio specialist, and what does a live LLM add? This lab benchmarks the production Giclée Club preflight engine, a live GPT-6 Luna hybrid and a blinded studio specialist on the same frozen files.
+
+**[Read the final report](FINAL_REPORT.md)**
+
+| | Deterministic | Live AI hybrid | Studio specialist |
+| --- | ---: | ---: | ---: |
+| Defects found | 62/62, 0 false | 62/62, 0 false | 20/20 files |
+| Routing, frozen reference | 80/80 | 80/80 | 15/20 |
+| Routing, studio policy | 80/80* | 80/80* | 19/20 |
+| Median time per file | 1.9 ms | 1.9 s | 28.6 s |
+| Model cost, full run | none | USD 0.035 | none |
+
+\* Studio policy applied to the engine's findings; the current production configuration agrees on 72/80, with all differences conservative.
+
+## Pilot
 
 - [Pilot report](REPORT.md)
 - [Protocol and engine audit](PROTOCOL.md)
