@@ -24,11 +24,11 @@ export function design() {
   const cases = [];
   for (let group = 0; group < 16; group++) {
     const [x, y] = [[6, 5], [5, 7], [7, 5], [5, 5]][group % 4];
-    const unit = 112 + 5 * group;
+    const unit = 129 + 7 * group;
     const width = unit * x;
     const height = unit * y;
     const base = { format: "tiff", channels: 3, bits: 8, profile: "reference", embeddedPpi: 300,
-      compression: "none", width, height, group };
+      compression: "none", width, height, group: group + 16 };
     const mm = (pixels, ppi) => pixels * 25.4 / ppi;
     const target = (ppi, mode = "exact", targetWidth = width, targetHeight = height) => (
       { widthMm: mm(targetWidth, ppi), heightMm: mm(targetHeight, ppi), mode }
@@ -37,7 +37,7 @@ export function design() {
       const decision = defects.some(value => value.endsWith(":fail")) ? "fail" : defects.length ? "needs-review" : "pass";
       cases.push({
         id: `H${String(cases.length + 1).padStart(3, "0")}`,
-        sourceGroup: `art-${String(group + 1).padStart(2, "0")}`,
+        sourceGroup: `art-${String(group + 17).padStart(2, "0")}`,
         provenance: "Original procedural geometric artwork generated in this lab.",
         transformation, fixture: { ...base, ...overrides }, intent,
         reference: { decision, defects, ppi, severity: decision === "fail" ? "blocking" : decision === "needs-review" ? "review" : "none",
@@ -47,8 +47,8 @@ export function design() {
     add("clean-exact", {}, target(320), [], 320);
     const short = Math.min(width, height);
     const long = Math.max(width, height);
-    if (group % 4 === 0) add("clean-fit", {}, target(310, "fit", short, short), [], 310);
-    else if (group % 4 === 1) add("clean-fill", {}, target(310, "fill", long, long), [], 310);
+    if (group % 4 === 0) add("clean-fit", {}, target(310, "fit", long, long), [], 310);
+    else if (group % 4 === 1) add("clean-fill", {}, target(310, "fill", short, short), [], 310);
     else add("clean-threshold", {}, target(300), [], 300);
 
     const [formatName, file, fileDefects] = files[group % files.length];
@@ -62,7 +62,7 @@ export function design() {
     const [mixedName, overrides, compoundDefects, ppi] = mixed[group % mixed.length];
     add(mixedName, overrides, target(ppi), compoundDefects, ppi);
   }
-  return { version: "held-out-v1", policyVersion: "2026-11-16", profile, cases };
+  return { version: "held-out-v2", policyVersion: "2026-11-16", profile, cases };
 }
 
 if (import.meta.main) process.stdout.write(JSON.stringify(design(), null, 2) + "\n");

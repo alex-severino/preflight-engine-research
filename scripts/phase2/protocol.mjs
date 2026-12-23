@@ -4,7 +4,7 @@ import { sha256 } from "./fixtures.mjs";
 
 const root = new URL("../../", import.meta.url);
 export const frozenFiles = [
-  "data/held-out-v1.json", "scripts/phase2/design.mjs", "scripts/phase2/fixtures.mjs",
+  "data/held-out-v2.json", "scripts/phase2/design.mjs", "scripts/phase2/fixtures.mjs",
   "scripts/phase2/protocol.mjs", "scripts/phase2/score.mjs", "scripts/phase2/run.mjs",
   "scripts/evaluate.mjs", "PHASE2_PROTOCOL.md",
 ];
@@ -15,11 +15,11 @@ export async function freeze() {
 }
 
 export async function loadBenchmark() {
-  const bytes = await readFile(new URL("data/held-out-v1.json", root));
+  const bytes = await readFile(new URL("data/held-out-v2.json", root));
   const manifest = JSON.parse(bytes);
   const regenerated = JSON.stringify(design(), null, 2) + "\n";
   if (bytes.toString() !== regenerated) throw new Error("Manifest differs from the reproducible design.");
-  const frozen = JSON.parse(await readFile(new URL("data/held-out-v1.freeze.json", root)));
+  const frozen = JSON.parse(await readFile(new URL("data/held-out-v2.freeze.json", root)));
   if (JSON.stringify(frozen.files) !== JSON.stringify(await freeze())) throw new Error("Frozen benchmark hash mismatch.");
   return { manifest, frozen, manifestHash: sha256(bytes) };
 }
@@ -44,6 +44,6 @@ export function project(observation) {
 }
 
 if (import.meta.main) {
-  process.stdout.write(JSON.stringify({ version: "held-out-v1", frozenAt: new Date().toISOString(),
+  process.stdout.write(JSON.stringify({ version: "held-out-v2", frozenAt: new Date().toISOString(),
     files: await freeze() }, null, 2) + "\n");
 }

@@ -1,0 +1,14 @@
+{
+  "version": "held-out-v2",
+  "frozenAt": "2026-12-23T11:43:01.983Z",
+  "files": {
+    "data/held-out-v2.json": "20199ace97f65083c128aa72defdb81f23f35d73645bbc15a96bbcaa5da01ee4",
+    "scripts/phase2/design.mjs": "4dac5d23efdc5561761df30f99d613d2b3c338075d98ce031715842761079a13",
+    "scripts/phase2/fixtures.mjs": "b32744f9e9524ad4388a71b9e1711709230fefdb3a31cedaa92cc38de9ee270a",
+    "scripts/phase2/protocol.mjs": "859e2c244c8a1bf2474aa73dabd581bc8f44fa9d96ea6c9f91b1972e684e4206",
+    "scripts/phase2/score.mjs": "26e2eedf7ae4db8b7cf8ce642c0f987c01329f64a4db19707305e34d201c5d49",
+    "scripts/phase2/run.mjs": "8d089a89f5e030230417bab1904f116f73eed0ec8702fec6b91a7c535f93f830",
+    "scripts/evaluate.mjs": "cf319d6df91956119d932f950521223dae08f825b00353951896b32f18d2a3ea",
+    "PHASE2_PROTOCOL.md": "0ffccd0744e8010003092e93aedb5e8336bcd5570b9a861f49267f0181dbc407"
+  }
+}
