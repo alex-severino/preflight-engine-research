@@ -26,20 +26,25 @@ export function readCsv(text) {
   return rows;
 }
 
-async function create(directory, keyPath) {
+export async function create(directory, keyPath, { ids, prefix = "R" } = {}) {
   const { manifest, manifestHash } = await loadBenchmark();
   const profile = await loadProfile(process.env.PREFLIGHT_ICC, manifest.profile);
   const seed = process.env.PREFLIGHT_MANUAL_SEED;
   if (!seed) throw new Error("Set PREFLIGHT_MANUAL_SEED to a retained local random seed.");
+  const selection = ids ? new Set(ids) : null;
+  const cases = manifest.cases.filter(item => !selection || selection.has(item.id));
+  if (!cases.length || (selection && (selection.size !== ids.length || cases.length !== selection.size))) {
+    throw new Error("Invalid manual case selection.");
+  }
   await mkdir(directory);
   await mkdir(resolve(directory, "artwork"));
   const key = {};
-  const order = [...manifest.cases].sort((a, b) =>
+  const order = cases.sort((a, b) =>
     sha256(`order:${seed}:${a.id}`).localeCompare(sha256(`order:${seed}:${b.id}`)));
   const rows = [columns.join(",")];
   for (let index = 0; index < order.length; index++) {
     const item = order[index];
-    const alias = `R${String(index + 1).padStart(3, "0")}`;
+    const alias = `${prefix}${String(index + 1).padStart(3, "0")}`;
     const name = `artwork/${alias}.${extension(item.fixture)}`;
     const bytes = fixture(item.fixture, profile);
     await writeFile(resolve(directory, name), bytes, { flag: "wx" });
@@ -60,7 +65,7 @@ function metric(raw, allowMissing = false) {
   return value;
 }
 
-async function evaluateManual(worksheetPath, keyPath, deterministicPath, outputPath) {
+export async function evaluateManual(worksheetPath, keyPath, deterministicPath, outputPath) {
   const worksheet = readCsv((await readFile(worksheetPath, "utf8")).replace(/^\uFEFF/, ""));
   const key = JSON.parse(await readFile(keyPath, "utf8"));
   const { manifestHash } = await loadBenchmark();

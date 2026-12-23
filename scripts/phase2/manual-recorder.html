@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blinded print preflight review</title>
+<style>
+  :root { font: 16px/1.5 system-ui, sans-serif; color: #1b3037; background: #f1f5f4; }
+  body { margin: 0; }
+  main { max-width: 740px; margin: auto; padding: 24px 16px 40px; }
+  h1 { font-size: 1.75rem; margin: 0 0 8px; }
+  h2 { margin: 0 0 8px; font-size: 1.25rem; }
+  p { margin: 6px 0 14px; }
+  section, form { background: #fff; border: 1px solid #aabbb8; border-radius: 8px; margin: 14px 0; padding: 16px; }
+  label, legend { font-weight: 600; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  input[type="text"], input[type="number"], textarea, select { padding: 7px; border: 1px solid #778b89; border-radius: 4px; box-sizing: border-box; }
+  input[type="text"], textarea { width: 100%; }
+  button { border: 1px solid #396461; border-radius: 4px; padding: 7px 12px; background: #f0f7f6; cursor: pointer; }
+  button:disabled { opacity: .55; cursor: default; }
+  button.primary { background: #174e49; color: white; }
+  :focus-visible { outline: 3px solid #327883; outline-offset: 3px; }
+  .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin-top: 12px; }
+  output { font-size: 1.3rem; font-variant-numeric: tabular-nums; padding-right: 7px; }
+  fieldset { border: 0; padding: 0; margin: 15px 0; }
+  fieldset label { display: inline-flex; align-items: center; gap: 5px; font-weight: 400; padding: 3px 10px 3px 0; }
+  .defects { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 3px; }
+  #status { min-height: 1.5em; }
+</style>
+<main>
+  <h1>Blinded print preflight review</h1>
+  <p>Work in your usual desktop tools. Start the timer just before opening each file, then stop when you decide.</p>
+  <p><a href="START_HERE.md">Review rubric and defect codes</a></p>
+  <label for="tool">Desktop tools used</label>
+  <input id="tool" type="text" placeholder="Tool names and versions if practical">
+  <section aria-labelledby="case-title">
+    <h2 id="case-title"></h2>
+    <p id="assignment"></p>
+    <div class="actions" id="timing">
+      <output id="clock" aria-label="Active seconds">0.0 s</output>
+      <button type="button" id="start">Start</button>
+      <button type="button" id="pause">Pause</button>
+      <button type="button" id="stop">Stop</button>
+    </div>
+  </section>
+  <form id="review">
+    <fieldset>
+      <legend>Decision</legend>
+      <label><input type="radio" name="decision" value="pass" required> Pass</label>
+      <label><input type="radio" name="decision" value="fail"> Fail</label>
+      <label><input type="radio" name="decision" value="needs-review"> Needs review</label>
+    </fieldset>
+    <fieldset>
+      <legend>Observed defects</legend>
+      <div class="defects" id="codes"></div>
+    </fieldset>
+    <p><label for="ppi">Effective PPI, if established</label><br><input id="ppi" type="number" step="any" min="0.000001"></p>
+    <p><label for="notes">Notes, optional</label><br><textarea id="notes" rows="2"></textarea></p>
+    <button class="primary" id="save">Save and next</button>
+  </form>
+  <div class="actions">
+    <button type="button" id="export">Export worksheet</button>
+    <label for="jump">Review saved case</label>
+    <select id="jump"></select>
+  </div>
+  <p id="status" role="status"></p>
+</main>
+<script>
+"use strict";
+const data = /* PACKET */;
+const [header, ...assignments] = data.assignments;
+const codes = [
+  ["format:fail", "Non-TIFF format"], ["colour:fail", "Non-RGB colour"],
+  ["depth:fail", "Bit depth differs from 8"], ["extra-channels:fail", "Extra alpha channels"],
+  ["icc:fail", "Invalid ICC profile"], ["icc:warn", "Missing or unrecognised ICC"],
+  ["compression:warn", "Compressed TIFF"], ["geometry:fail", "Exact aspect-ratio mismatch"],
+  ["resolution:fail", "Insufficient effective PPI"], ["inspection:invalid-file", "Invalid or truncated file"],
+  ["inspection:unsupported-format", "Unsupported for studio triage"],
+  ["inspection:inspection-limit", "Inspection limit"], ["inspection:unreadable-file", "Unexplained unreadable input"],
+];
+const pick = id => document.getElementById(id);
+const form = pick("review");
+const storageKey = "preflight-manual-" + data.packet;
+const storageWarning = "Browser storage is unavailable. Keep this page open and export your worksheet before closing it.";
+let state = { saved: {}, tool: "" }, message = "";
+try {
+  const saved = localStorage.getItem(storageKey);
+  if (saved) state = JSON.parse(saved);
+} catch { message = storageWarning; }
+for (const [value, text] of codes) {
+  const label = document.createElement("label");
+  const box = document.createElement("input");
+  box.type = "checkbox";
+  box.name = "defect";
+  box.value = value;
+  label.append(box, text);
+  pick("codes").append(label);
+}
+let index, started = null, accumulated = 0, finished = false;
+const showMessage = text => { pick("status").textContent = text; };
+const nextCase = () => assignments.findIndex(row => !state.saved[row[0]]);
+const activeMs = () => accumulated + (started === null ? 0 : performance.now() - started);
+const showTime = () => { pick("clock").textContent = (activeMs() / 1000).toFixed(1) + " s"; };
+function controls() {
+  pick("start").disabled = started !== null || finished;
+  pick("start").textContent = accumulated ? "Resume" : "Start";
+  pick("pause").disabled = started === null;
+  pick("stop").disabled = finished || (started === null && !accumulated);
+  pick("save").disabled = !finished;
+  pick("jump").disabled = started !== null;
+  showTime();
+}
+function render(next) {
+  index = next;
+  const done = Object.keys(state.saved).length;
+  pick("export").disabled = !done;
+  const options = [new Option("Next unreviewed", "-1")];
+  for (const [i, row] of assignments.entries()) if (state.saved[row[0]]) options.push(new Option(row[0], i));
+  pick("jump").replaceChildren(...options);
+  pick("jump").value = String(next >= 0 && state.saved[assignments[next][0]] ? next : -1);
+  pick("tool").value = state.tool;
+  form.hidden = next < 0;
+  pick("timing").hidden = next < 0;
+  pick("timing").style.display = next < 0 ? "none" : "";
+  pick("case-title").textContent = next < 0 ? "All cases saved" : assignments[next][0] + " · " + done + " of " + assignments.length + " saved";
+  if (next < 0) {
+    pick("assignment").textContent = "Export the completed worksheet.";
+    return;
+  }
+  form.reset();
+  const [id, artwork, width, height, placement] = assignments[next];
+  pick("assignment").textContent = artwork + " · " + Number(width).toFixed(3) + " × " + Number(height).toFixed(3) + " mm · " + placement;
+  pick("assignment").title = width + " × " + height + " mm";
+  const result = state.saved[id];
+  started = null;
+  finished = Boolean(result);
+  accumulated = result ? Number(result[3]) * 1000 : 0;
+  if (result) {
+    for (const radio of form.elements.decision) radio.checked = radio.value === result[0];
+    for (const box of form.querySelectorAll("[name=defect]")) box.checked = result[1].split("|").includes(box.value);
+    pick("ppi").value = result[2];
+    pick("notes").value = result[5];
+    pick("tool").value = result[4];
+  }
+  controls();
+}
+const pause = () => {
+  accumulated = activeMs();
+  started = null;
+};
+pick("start").addEventListener("click", () => { started = performance.now(); controls(); });
+pick("pause").addEventListener("click", () => { pause(); controls(); });
+pick("stop").addEventListener("click", () => { pause(); finished = true; controls(); pick("review").querySelector("input").focus(); });
+pick("jump").addEventListener("change", () => {
+  if (accumulated && !state.saved[assignments[index]?.[0]]) {
+    pick("jump").value = "-1";
+    showMessage("Save the current timed case before switching.");
+    return;
+  }
+  const next = Number(pick("jump").value);
+  render(next < 0 ? nextCase() : next);
+});
+form.addEventListener("submit", event => {
+  event.preventDefault();
+  if (!finished) return;
+  const tool = pick("tool").value.trim();
+  if (!tool) { showMessage("Enter the desktop tool used before saving."); pick("tool").focus(); return; }
+  const fields = new FormData(form);
+  const response = [fields.get("decision"), fields.getAll("defect").join("|"), pick("ppi").value,
+    (accumulated / 1000).toFixed(3), tool, pick("notes").value];
+  const id = assignments[index][0];
+  const updating = Boolean(state.saved[id]);
+  state.saved[id] = response;
+  if (!updating) state.tool = tool;
+  try { localStorage.setItem(storageKey, JSON.stringify(state)); message = ""; }
+  catch { message = storageWarning; }
+  render(nextCase());
+  showMessage(id + " saved. " + message);
+});
+pick("export").addEventListener("click", () => {
+  const escape = cell => '"' + String(cell ?? "").replaceAll('"', '""') + '"';
+  const rows = [header, ...assignments.map(row => [...row.slice(0, 5), ...(state.saved[row[0]] ?? row.slice(5))])];
+  const blob = new Blob([rows.map(row => row.map(escape).join(",")).join("\r\n") + "\r\n"], { type: "text/csv" });
+  const url = URL.createObjectURL(blob), anchor = document.createElement("a");
+  anchor.href = url;
+  anchor.download = "manual-review-20.csv";
+  anchor.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+window.addEventListener("beforeunload", event => {
+  if ((started !== null || accumulated) && !state.saved[assignments[index]?.[0]]) event.preventDefault();
+});
+setInterval(showTime, 200);
+render(nextCase());
+showMessage(message);
+</script>
+</html>
